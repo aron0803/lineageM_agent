@@ -557,7 +557,7 @@ hiddenDragonPlace   <- com/lineagem/botv3/service/FloatingViewService.java
 hiddenForest   <- com/lineagem/botv3/service/FloatingViewService.java
 hide   <- com/lineagem/botv3/service/FloatingViewService.java
 holyStuffExpedition   <- com/lineagem/botv3/service/FloatingViewService.java
-https://api.telegram.org/bot<REDACTED>/sendMessage   <- p099/C2071.java
+https://api.telegram.org/bot7886388160:AAHrNn3_7hqyc9HfaA6q90wDjGM-i0VjB-I/sendMessage   <- p099/C2071.java
 https://linkapi.gdlmg.net/api/autodown/getversionlink?id=2   <- p138/AsyncTaskC2633.java
 https://linkapi.gdlmg.net/api/autodown/getversionlink?id=3   <- p138/AsyncTaskC2633.java
 inPlaceMode   <- com/lineagem/botv3/service/FloatingViewService.java
