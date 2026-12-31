@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@+id/chk_enabled"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/margin_between_widget"
+        android:text="@string/normal_hotkey"/>
+    <EditText
+        android:id="@+id/edt_second_value"
+        android:layout_width="@dimen/edittext_width"
+        android:layout_height="@dimen/edittext_height"
+        android:layout_marginRight="@dimen/margin_between_widget"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/margin_between_widget"
+        android:text="@string/normal_hotkey_1"/>
+    <androidx.appcompat.widget.AppCompatSpinner
+        android:entries="@array/normal_hotkey_list"
+        android:id="@+id/spn_hotkey_index"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/edittext_height"
+        android:layout_marginRight="@dimen/margin_between_widget"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_remove"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/normal_attack_skill_remove"/>
+</LinearLayout>

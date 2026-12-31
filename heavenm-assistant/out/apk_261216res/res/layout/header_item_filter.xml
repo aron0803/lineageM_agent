@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/popup_item_filter_label_item_name" android:layout_weight="1.0" />
+    <TextView android:textStyle="bold" android:gravity="center_horizontal" android:layout_width="250.0px" android:layout_height="wrap_content" android:text="@string/popup_item_filter_label_reserve_amount" />
+    <TextView android:textStyle="bold" android:gravity="center_horizontal" android:layout_width="150.0px" android:layout_height="wrap_content" android:text="@string/popup_item_filter_label_delete" />
+</LinearLayout>

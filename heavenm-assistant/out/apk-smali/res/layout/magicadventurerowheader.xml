@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/ListColumn0" android:layout_width="35.0sp" android:layout_height="30.0sp" android:text="生效" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/ListColumn1" android:layout_width="fill_parent" android:layout_height="30.0sp" android:text="" android:layout_weight="1.0" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/ListColumn2" android:layout_width="fill_parent" android:layout_height="30.0sp" android:text="" android:layout_weight="1.0" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/ListColumn3" android:layout_width="50.0sp" android:layout_height="30.0sp" android:text="" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/ListColumn4" android:layout_width="50.0sp" android:layout_height="30.0sp" android:text="" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/ListColumn5" android:layout_width="60.0sp" android:layout_height="30.0sp" android:text="刪除" android:textAlignment="center" />
+</LinearLayout>

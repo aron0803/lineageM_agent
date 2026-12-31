@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:paddingLeft="24dp"
+    android:paddingTop="16dp"
+    android:paddingRight="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <EditText
+        android:id="@android:id/input"
+        android:background="@drawable/bg_dialog_edittext"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/margin_between_widget"
+        android:minHeight="@dimen/edittext_height"
+        android:layout_weight="1"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_gravity="center_vertical"
+        android:id="@+id/btn_party_member_read"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/party_read_member_name"/>
+</LinearLayout>

@@ -1,0 +1,1718 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="assist_enchant_status_list">
+        <item>附魔強化(卷軸)</item>
+        <item>附魔強化(技能)</item>
+    </string-array>
+    <string-array name="assist_magic_shield_list">
+        <item>魔法屏障(卷軸)</item>
+        <item>魔法屏障(技能)</item>
+    </string-array>
+    <string-array name="assist_petrified_potion_list">
+        <item>聖潔之光(卷軸)</item>
+        <item>聖潔之光(技能)</item>
+    </string-array>
+    <string-array name="assist_poison_potion_list">
+        <item>解毒劑</item>
+        <item>解毒術</item>
+        <item>聖潔之光(卷軸)</item>
+        <item>聖潔之光(技能)</item>
+    </string-array>
+    <string-array name="buff_skill_list">
+        <item>冥想術</item>
+        <item>聖結界</item>
+        <item>覺醒:安塔瑞斯</item>
+        <item>覺醒:法利昂</item>
+        <item>覺醒:林德拜爾</item>
+        <item>覺醒:巴拉卡斯</item>
+        <item>水之元氣</item>
+        <item>力量之血</item>
+        <item>狂暴術</item>
+        <item>魔法大師</item>
+        <item>附魔武器:狂襲</item>
+        <item>附魔武器:混亂</item>
+        <item>神聖保護</item>
+        <item>神聖恩典</item>
+    </string-array>
+    <string-array name="day_list">
+        <item>週日</item>
+        <item>週一</item>
+        <item>週二</item>
+        <item>週三</item>
+        <item>週四</item>
+        <item>週五</item>
+        <item>週六</item>
+    </string-array>
+    <string-array name="dialog_backup_mode_list">
+        <item>本地備份</item>
+        <item>雲端備份</item>
+    </string-array>
+    <string-array name="global_backup_list">
+        <item>設定 1</item>
+        <item>設定 2</item>
+        <item>設定 3</item>
+        <item>設定 4</item>
+        <item>設定 5</item>
+        <item>設定 6</item>
+        <item>設定 7</item>
+        <item>設定 8</item>
+        <item>設定 9</item>
+        <item>設定 10</item>
+        <item>設定 11</item>
+        <item>設定 12</item>
+        <item>設定 13</item>
+        <item>設定 14</item>
+        <item>設定 15</item>
+        <item>設定 16</item>
+        <item>設定 17</item>
+        <item>設定 18</item>
+        <item>設定 19</item>
+        <item>設定 20</item>
+        <item>設定 21</item>
+        <item>設定 22</item>
+        <item>設定 23</item>
+        <item>設定 24</item>
+        <item>設定 25</item>
+        <item>設定 26</item>
+        <item>設定 27</item>
+        <item>設定 28</item>
+        <item>設定 29</item>
+        <item>設定 30</item>
+        <item>設定 31</item>
+        <item>設定 32</item>
+        <item>設定 33</item>
+        <item>設定 34</item>
+        <item>設定 35</item>
+        <item>設定 36</item>
+        <item>設定 37</item>
+        <item>設定 38</item>
+        <item>設定 39</item>
+        <item>設定 40</item>
+        <item>設定 41</item>
+        <item>設定 42</item>
+        <item>設定 43</item>
+        <item>設定 44</item>
+        <item>設定 45</item>
+        <item>設定 46</item>
+        <item>設定 47</item>
+        <item>設定 48</item>
+        <item>設定 49</item>
+        <item>設定 50</item>
+        <item>設定 51</item>
+        <item>設定 52</item>
+        <item>設定 53</item>
+        <item>設定 54</item>
+        <item>設定 55</item>
+        <item>設定 56</item>
+        <item>設定 57</item>
+        <item>設定 58</item>
+        <item>設定 59</item>
+        <item>設定 60</item>
+        <item>設定 61</item>
+        <item>設定 62</item>
+        <item>設定 63</item>
+        <item>設定 64</item>
+        <item>設定 65</item>
+        <item>設定 66</item>
+        <item>設定 67</item>
+        <item>設定 68</item>
+        <item>設定 69</item>
+        <item>設定 70</item>
+        <item>設定 71</item>
+        <item>設定 72</item>
+        <item>設定 73</item>
+        <item>設定 74</item>
+        <item>設定 75</item>
+        <item>設定 76</item>
+        <item>設定 77</item>
+        <item>設定 78</item>
+        <item>設定 79</item>
+        <item>設定 80</item>
+        <item>設定 81</item>
+        <item>設定 82</item>
+        <item>設定 83</item>
+        <item>設定 84</item>
+        <item>設定 85</item>
+        <item>設定 86</item>
+        <item>設定 87</item>
+        <item>設定 88</item>
+        <item>設定 89</item>
+        <item>設定 90</item>
+        <item>設定 91</item>
+        <item>設定 92</item>
+        <item>設定 93</item>
+        <item>設定 94</item>
+        <item>設定 95</item>
+        <item>設定 96</item>
+        <item>設定 97</item>
+        <item>設定 98</item>
+        <item>設定 99</item>
+        <item>設定 100</item>
+        <item>設定 101</item>
+        <item>設定 102</item>
+        <item>設定 103</item>
+        <item>設定 104</item>
+        <item>設定 105</item>
+        <item>設定 106</item>
+        <item>設定 107</item>
+        <item>設定 108</item>
+        <item>設定 109</item>
+        <item>設定 110</item>
+        <item>設定 111</item>
+        <item>設定 112</item>
+        <item>設定 113</item>
+        <item>設定 114</item>
+        <item>設定 115</item>
+        <item>設定 116</item>
+        <item>設定 117</item>
+        <item>設定 118</item>
+        <item>設定 119</item>
+        <item>設定 120</item>
+        <item>設定 121</item>
+        <item>設定 122</item>
+        <item>設定 123</item>
+        <item>設定 124</item>
+        <item>設定 125</item>
+        <item>設定 126</item>
+        <item>設定 127</item>
+        <item>設定 128</item>
+        <item>設定 129</item>
+        <item>設定 130</item>
+        <item>設定 131</item>
+        <item>設定 132</item>
+        <item>設定 133</item>
+        <item>設定 134</item>
+        <item>設定 135</item>
+        <item>設定 136</item>
+        <item>設定 137</item>
+        <item>設定 138</item>
+        <item>設定 139</item>
+        <item>設定 140</item>
+        <item>設定 141</item>
+        <item>設定 142</item>
+        <item>設定 143</item>
+        <item>設定 144</item>
+        <item>設定 145</item>
+        <item>設定 146</item>
+        <item>設定 147</item>
+        <item>設定 148</item>
+        <item>設定 149</item>
+        <item>設定 150</item>
+        <item>設定 151</item>
+        <item>設定 152</item>
+        <item>設定 153</item>
+        <item>設定 154</item>
+        <item>設定 155</item>
+        <item>設定 156</item>
+        <item>設定 157</item>
+        <item>設定 158</item>
+        <item>設定 159</item>
+        <item>設定 160</item>
+        <item>設定 161</item>
+        <item>設定 162</item>
+        <item>設定 163</item>
+        <item>設定 164</item>
+        <item>設定 165</item>
+        <item>設定 166</item>
+        <item>設定 167</item>
+        <item>設定 168</item>
+        <item>設定 169</item>
+        <item>設定 170</item>
+        <item>設定 171</item>
+        <item>設定 172</item>
+        <item>設定 173</item>
+        <item>設定 174</item>
+        <item>設定 175</item>
+        <item>設定 176</item>
+        <item>設定 177</item>
+        <item>設定 178</item>
+        <item>設定 179</item>
+        <item>設定 180</item>
+        <item>設定 181</item>
+        <item>設定 182</item>
+        <item>設定 183</item>
+        <item>設定 184</item>
+        <item>設定 185</item>
+        <item>設定 186</item>
+        <item>設定 187</item>
+        <item>設定 188</item>
+        <item>設定 189</item>
+        <item>設定 190</item>
+        <item>設定 191</item>
+        <item>設定 192</item>
+        <item>設定 193</item>
+        <item>設定 194</item>
+        <item>設定 195</item>
+        <item>設定 196</item>
+        <item>設定 197</item>
+        <item>設定 198</item>
+        <item>設定 199</item>
+        <item>設定 200</item>
+    </string-array>
+    <string-array name="global_batch_backup_type">
+        <item>掛機排程列表</item>
+        <item>試煉及組隊副本</item>
+        <item>魔法娃娃探險</item>
+        <item>聖物聖靈收集</item>
+        <item>變身傭兵派遣</item>
+        <item>切換角色設定</item>
+        <item>怪物過濾設定</item>
+        <item>道具過濾設定</item>
+        <item>遊戲活動設定</item>
+        <item>黑名單設定</item>
+        <item>試煉之塔設定</item>
+        <item>自動開啟寶箱</item>
+        <item>血盟任務設定</item>
+        <item>每日製作及合成卡片設定</item>
+        <item>血盟簽到及捐獻</item>
+        <item>回城補給道具列表</item>
+        <item>商城購物設定</item>
+        <item>通知服務設定</item>
+        <item>世界首領設定</item>
+    </string-array>
+    <string-array name="global_fishing_size_list">
+        <item>只有大魚（!!!）</item>
+        <item>中魚以上（!!）</item>
+        <item>小魚以上（!）</item>
+    </string-array>
+    <string-array name="global_hide_particles_option">
+        <item>完全關閉</item>
+        <item>減半</item>
+    </string-array>
+    <string-array name="global_initial_action_list">
+        <item>自動判斷當前地圖</item>
+        <item>先進行補給</item>
+        <item>直接進行掛機</item>
+    </string-array>
+    <string-array name="global_login_server_list">
+        <item>太陽神</item>
+        <item>愛神</item>
+        <item>勝利女神</item>
+        <item>美神</item>
+        <item>天神</item>
+        <item>天后</item>
+        <item>戰神</item>
+        <item>月亮女神</item>
+        <item>海神</item>
+        <item>冥王</item>
+        <item>火神</item>
+        <item>收穫女神</item>
+        <item>蛇髮女</item>
+        <item>半人馬</item>
+        <item>牛人</item>
+        <item>地獄犬</item>
+        <item>獨眼巨人</item>
+        <item>獅子</item>
+        <item>飛馬</item>
+        <item>水蛇</item>
+        <item>公牛</item>
+        <item>女妖</item>
+        <item>巨龍</item>
+        <item>百眼怪</item>
+        <item>大地之神</item>
+        <item>天使</item>
+        <item>泰坦女神</item>
+        <item>白晝女神</item>
+        <item>冥后</item>
+        <item>青春女神</item>
+        <item>夜精靈</item>
+        <item>英雄</item>
+        <item>神使</item>
+        <item>酒神</item>
+        <item>命運女神</item>
+        <item>夜神</item>
+        <item>海洋女神</item>
+        <item>彩虹女神</item>
+        <item>金牛座</item>
+        <item>雙子座</item>
+        <item>光明之神</item>
+        <item>雷神</item>
+        <item>時光女神</item>
+        <item>百臂巨人</item>
+        <item>風暴之神</item>
+        <item>飆風之神</item>
+        <item>死亡騎士</item>
+        <item>不死鳥</item>
+        <item>克特</item>
+        <item>黑騎士</item>
+        <item>紅騎士</item>
+        <item>力量之神</item>
+        <item>死亡之神</item>
+        <item>黎明女神</item>
+        <item>戰爭之神</item>
+        <item>吉爾塔斯</item>
+        <item>安塔瑞斯</item>
+        <item>法利昂</item>
+        <item>林德拜爾</item>
+        <item>巴拉卡斯</item>
+        <item>殷海薩</item>
+        <item>格蘭肯</item>
+        <item>伊娃</item>
+        <item>席琳</item>
+        <item>甘特</item>
+        <item>布魯迪卡</item>
+        <item>絲莉安</item>
+        <item>(認證)丹特斯</item>
+        <item>(認證)反王肯恩</item>
+        <item>賽尼斯</item>
+        <item>卡士柏</item>
+        <item>巴土瑟</item>
+        <item>西瑪</item>
+        <item>暗影神殿</item>
+        <item>歐林</item>
+        <item>巴蘭卡</item>
+        <item>巴風特</item>
+        <item>巴列斯</item>
+        <item>黑長者</item>
+        <item>飛龍</item>
+        <item>帕拉丁</item>
+        <item>哈爾巴斯</item>
+        <item>(經典)巨蟻女皇</item>
+        <item>(經典)海露拜</item>
+        <item>(重生)鐮刀死神</item>
+        <item>(重生)閃電之神</item>
+        <item>(新篇章)說話之島</item>
+        <item>(新篇章)銀騎士村</item>
+        <item>(新篇章)風木城</item>
+        <item>(新篇章)肯特城</item>
+        <item>(新篇章)妖精之森</item>
+        <item>(新篇章)奇岩城</item>
+        <item>(新篇章)古魯丁</item>
+        <item>(新篇章)死亡廢墟</item>
+        <item>(新篇章)邪惡神殿</item>
+        <item>(新篇章)亡者的墓穴</item>
+        <item>(新篇章)正義神殿</item>
+        <item>(新篇章)格勒西亞</item>
+        <item>(新篇章)龍之谷</item>
+        <item>(新篇章)伊娃王國</item>
+        <item>(新篇章)火龍窟</item>
+        <item>(新篇章)冰鏡湖</item>
+        <item>(新篇章)象牙塔</item>
+        <item>(新篇章)遺忘之島</item>
+        <item>(新篇章)古龍聖地</item>
+        <item>(新篇章)佩特拉綠洲</item>
+        <item>(新篇章)黃昏山脈</item>
+        <item>(新篇章)海賊島</item>
+        <item>(新篇章)傲慢之塔</item>
+        <item>(新篇章)信念之塔</item>
+    </string-array>
+    <string-array name="global_nightmare_island_unicorn_skill_list">
+        <item>守護者的聖水(刻印)</item>
+    </string-array>
+    <string-array name="global_path_list">
+        <item>路徑 1</item>
+        <item>路徑 2</item>
+        <item>路徑 3</item>
+        <item>路徑 4</item>
+        <item>路徑 5</item>
+        <item>路徑 6</item>
+        <item>路徑 7</item>
+        <item>路徑 8</item>
+        <item>路徑 9</item>
+        <item>路徑 10</item>
+        <item>路徑 11</item>
+        <item>路徑 12</item>
+        <item>路徑 13</item>
+        <item>路徑 14</item>
+        <item>路徑 15</item>
+        <item>路徑 16</item>
+        <item>路徑 17</item>
+        <item>路徑 18</item>
+        <item>路徑 19</item>
+        <item>路徑 20</item>
+        <item>路徑 21</item>
+        <item>路徑 22</item>
+        <item>路徑 23</item>
+        <item>路徑 24</item>
+        <item>路徑 25</item>
+        <item>路徑 26</item>
+        <item>路徑 27</item>
+        <item>路徑 28</item>
+        <item>路徑 29</item>
+        <item>路徑 30</item>
+        <item>路徑 31</item>
+        <item>路徑 32</item>
+        <item>路徑 33</item>
+        <item>路徑 34</item>
+        <item>路徑 35</item>
+        <item>路徑 36</item>
+        <item>路徑 37</item>
+        <item>路徑 38</item>
+        <item>路徑 39</item>
+        <item>路徑 40</item>
+        <item>路徑 41</item>
+        <item>路徑 42</item>
+        <item>路徑 43</item>
+        <item>路徑 44</item>
+        <item>路徑 45</item>
+        <item>路徑 46</item>
+        <item>路徑 47</item>
+        <item>路徑 48</item>
+        <item>路徑 49</item>
+        <item>路徑 50</item>
+        <item>路徑 51</item>
+        <item>路徑 52</item>
+        <item>路徑 53</item>
+        <item>路徑 54</item>
+        <item>路徑 55</item>
+        <item>路徑 56</item>
+        <item>路徑 57</item>
+        <item>路徑 58</item>
+        <item>路徑 59</item>
+        <item>路徑 60</item>
+        <item>路徑 61</item>
+        <item>路徑 62</item>
+        <item>路徑 63</item>
+        <item>路徑 64</item>
+        <item>路徑 65</item>
+        <item>路徑 66</item>
+        <item>路徑 67</item>
+        <item>路徑 68</item>
+        <item>路徑 69</item>
+        <item>路徑 70</item>
+        <item>路徑 71</item>
+        <item>路徑 72</item>
+        <item>路徑 73</item>
+        <item>路徑 74</item>
+        <item>路徑 75</item>
+        <item>路徑 76</item>
+        <item>路徑 77</item>
+        <item>路徑 78</item>
+        <item>路徑 79</item>
+        <item>路徑 80</item>
+        <item>路徑 81</item>
+        <item>路徑 82</item>
+        <item>路徑 83</item>
+        <item>路徑 84</item>
+        <item>路徑 85</item>
+        <item>路徑 86</item>
+        <item>路徑 87</item>
+        <item>路徑 88</item>
+        <item>路徑 89</item>
+        <item>路徑 90</item>
+        <item>路徑 91</item>
+        <item>路徑 92</item>
+        <item>路徑 93</item>
+        <item>路徑 94</item>
+        <item>路徑 95</item>
+        <item>路徑 96</item>
+        <item>路徑 97</item>
+        <item>路徑 98</item>
+        <item>路徑 99</item>
+        <item>路徑 100</item>
+        <item>路徑 101</item>
+        <item>路徑 102</item>
+        <item>路徑 103</item>
+        <item>路徑 104</item>
+        <item>路徑 105</item>
+        <item>路徑 106</item>
+        <item>路徑 107</item>
+        <item>路徑 108</item>
+        <item>路徑 109</item>
+        <item>路徑 110</item>
+        <item>路徑 111</item>
+        <item>路徑 112</item>
+        <item>路徑 113</item>
+        <item>路徑 114</item>
+        <item>路徑 115</item>
+        <item>路徑 116</item>
+        <item>路徑 117</item>
+        <item>路徑 118</item>
+        <item>路徑 119</item>
+        <item>路徑 120</item>
+        <item>路徑 121</item>
+        <item>路徑 122</item>
+        <item>路徑 123</item>
+        <item>路徑 124</item>
+        <item>路徑 125</item>
+        <item>路徑 126</item>
+        <item>路徑 127</item>
+        <item>路徑 128</item>
+        <item>路徑 129</item>
+        <item>路徑 130</item>
+        <item>路徑 131</item>
+        <item>路徑 132</item>
+        <item>路徑 133</item>
+        <item>路徑 134</item>
+        <item>路徑 135</item>
+        <item>路徑 136</item>
+        <item>路徑 137</item>
+        <item>路徑 138</item>
+        <item>路徑 139</item>
+        <item>路徑 140</item>
+        <item>路徑 141</item>
+        <item>路徑 142</item>
+        <item>路徑 143</item>
+        <item>路徑 144</item>
+        <item>路徑 145</item>
+        <item>路徑 146</item>
+        <item>路徑 147</item>
+        <item>路徑 148</item>
+        <item>路徑 149</item>
+        <item>路徑 150</item>
+        <item>路徑 151</item>
+        <item>路徑 152</item>
+        <item>路徑 153</item>
+        <item>路徑 154</item>
+        <item>路徑 155</item>
+        <item>路徑 156</item>
+        <item>路徑 157</item>
+        <item>路徑 158</item>
+        <item>路徑 159</item>
+        <item>路徑 160</item>
+        <item>路徑 161</item>
+        <item>路徑 162</item>
+        <item>路徑 163</item>
+        <item>路徑 164</item>
+        <item>路徑 165</item>
+        <item>路徑 166</item>
+        <item>路徑 167</item>
+        <item>路徑 168</item>
+        <item>路徑 169</item>
+        <item>路徑 170</item>
+        <item>路徑 171</item>
+        <item>路徑 172</item>
+        <item>路徑 173</item>
+        <item>路徑 174</item>
+        <item>路徑 175</item>
+        <item>路徑 176</item>
+        <item>路徑 177</item>
+        <item>路徑 178</item>
+        <item>路徑 179</item>
+        <item>路徑 180</item>
+        <item>路徑 181</item>
+        <item>路徑 182</item>
+        <item>路徑 183</item>
+        <item>路徑 184</item>
+        <item>路徑 185</item>
+        <item>路徑 186</item>
+        <item>路徑 187</item>
+        <item>路徑 188</item>
+        <item>路徑 189</item>
+        <item>路徑 190</item>
+        <item>路徑 191</item>
+        <item>路徑 192</item>
+        <item>路徑 193</item>
+        <item>路徑 194</item>
+        <item>路徑 195</item>
+        <item>路徑 196</item>
+        <item>路徑 197</item>
+        <item>路徑 198</item>
+        <item>路徑 199</item>
+        <item>路徑 200</item>
+    </string-array>
+    <string-array name="global_script_speed_list">
+        <item>快</item>
+        <item>普通</item>
+        <item>慢</item>
+    </string-array>
+    <string-array name="global_use_auto_potion_list">
+        <item>強力治癒藥水(刻印)</item>
+        <item>終極治癒藥水(刻印)</item>
+    </string-array>
+    <string-array name="heal_skill_list">
+        <item>高級治癒術</item>
+        <item>全部治癒術</item>
+        <item>生命的祝福</item>
+        <item>元素治癒</item>
+        <item>緊急治療</item>
+        <item>龍之力</item>
+        <item>不朽者</item>
+        <item>體力回復術</item>
+        <item>幽魂之軀</item>
+        <item>等離子電場</item>
+        <item>獅子心</item>
+        <item>蓋亞</item>
+        <item>生命流</item>
+        <item>暗影恢復</item>
+        <item>幻覺</item>
+    </string-array>
+    <string-array name="hour_list">
+        <item>00</item>
+        <item>01</item>
+        <item>02</item>
+        <item>03</item>
+        <item>04</item>
+        <item>05</item>
+        <item>06</item>
+        <item>07</item>
+        <item>08</item>
+        <item>09</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+    </string-array>
+    <string-array name="job_list">
+        <item>王族</item>
+        <item>騎士</item>
+        <item>妖精</item>
+        <item>法師</item>
+        <item>黑暗妖精</item>
+        <item>龍鬥士</item>
+        <item>狂戰士</item>
+        <item>槍手</item>
+        <item>暗黑騎士</item>
+        <item>神聖劍士</item>
+        <item>死神</item>
+    </string-array>
+    <string-array name="minute_list">
+        <item>00</item>
+        <item>05</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>35</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+    </string-array>
+    <string-array name="mp_recover_skill_list">
+        <item>魂體轉換</item>
+        <item>魔力轉換</item>
+        <item>魔力奪取</item>
+    </string-array>
+    <string-array name="normal_berserker_dragon_mastery_list">
+        <item>覺醒:巴拉卡斯</item>
+        <item>覺醒:法利昂</item>
+        <item>覺醒:林德拜爾</item>
+        <item>覺醒:安塔瑞斯</item>
+    </string-array>
+    <string-array name="normal_buff_skill_condition_hp">
+        <item>HP &lt;</item>
+        <item>HP ≥</item>
+    </string-array>
+    <string-array name="normal_buff_skill_condition_mp">
+        <item>MP &lt;</item>
+        <item>MP ≥</item>
+    </string-array>
+    <string-array name="normal_equip_projectile">
+        <item>裝備發射物</item>
+        <item>卸下發射物</item>
+    </string-array>
+    <string-array name="normal_equip_set_list">
+        <item>1 SET</item>
+        <item>2 SET</item>
+        <item>3 SET</item>
+    </string-array>
+    <string-array name="normal_gunner_magic_bullet_list">
+        <item>魔法射擊:捕捉</item>
+        <item>魔法射擊:魔法相消術</item>
+        <item>魔法射擊:恐怖</item>
+        <item>魔法射擊:衝擊之暈</item>
+    </string-array>
+    <string-array name="normal_hotkey_list">
+        <item>鍵位 1</item>
+        <item>鍵位 2</item>
+        <item>鍵位 3</item>
+        <item>鍵位 4</item>
+        <item>鍵位 5</item>
+        <item>鍵位 6</item>
+        <item>鍵位 7</item>
+        <item>鍵位 8</item>
+        <item>鍵位 9</item>
+        <item>鍵位 10</item>
+    </string-array>
+    <string-array name="normal_lock_skilltree_atune_list">
+        <item>減免攻擊</item>
+        <item>減免襲擊</item>
+        <item>減免傷害</item>
+        <item>全面減免</item>
+        <item>恢復負重</item>
+        <item>恢復體能</item>
+        <item>全面恢復</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="normal_lock_skilltree_crister_list">
+        <item>致命射擊</item>
+        <item>致命能量</item>
+        <item>致命衝擊</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="normal_lock_skilltree_ecilote_list">
+        <item>天鵝炸彈</item>
+        <item>天鵝波動</item>
+        <item>天鵝展翅</item>
+        <item>減益狀態</item>
+        <item>減益能力</item>
+        <item>幻影心靈</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="normal_lock_skilltree_kerenis_list">
+        <item>黑暗末日</item>
+        <item>黑暗之矛</item>
+        <item>黑暗地獄之門</item>
+        <item>暗黑詛咒</item>
+        <item>暗黑降臨</item>
+        <item>暗黑呼喚</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="normal_lock_skilltree_zoewoo_list">
+        <item>大地炸彈</item>
+        <item>烈焰炸彈</item>
+        <item>終極炸彈</item>
+        <item>寒冰擊</item>
+        <item>寒冰術</item>
+        <item>烈焰術</item>
+        <item>七彩爆擊</item>
+        <item>降低迴避率(ER)</item>
+        <item>破盾</item>
+        <item>致命恐慌</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="normal_on_off_skill_list">
+        <item>暗黑之劍</item>
+        <item>鎖鏈閃光</item>
+        <item>審判</item>
+        <item>投擲</item>
+        <item>盛世之劍</item>
+        <item>神聖風暴</item>
+        <item>化身</item>
+        <item>熾天使</item>
+        <item>黑暗浪潮</item>
+        <item>神聖十字架</item>
+        <item>帝國盔甲(大師)</item>
+        <item>三重矢</item>
+        <item>旋風</item>
+        <item>流星</item>
+        <item>烈焰武器</item>
+    </string-array>
+    <string-array name="normal_petrified_potion_list">
+        <item>聖潔之光(卷軸)</item>
+        <item>聖潔之光(技能)</item>
+    </string-array>
+    <string-array name="normal_poison_potion_list">
+        <item>解毒劑</item>
+        <item>解毒術</item>
+        <item>聖潔之光(卷軸)</item>
+        <item>聖潔之光(技能)</item>
+    </string-array>
+    <string-array name="normal_projectile_list">
+        <item>銀箭</item>
+        <item>米索莉箭</item>
+        <item>奧里哈魯根箭</item>
+        <item>銀彈</item>
+        <item>米索莉彈</item>
+        <item>奧里哈魯根子彈</item>
+        <item>高級奧里哈魯根子彈</item>
+    </string-array>
+    <string-array name="normal_range_on_off_skill_list">
+        <item>大屠殺</item>
+        <item>鎖鏈閃光</item>
+        <item>鎖鏈襲擊</item>
+        <item>鎖鏈火焰</item>
+        <item>尊嚴</item>
+        <item>沙子風暴</item>
+        <item>嘲諷</item>
+        <item>超級聲波</item>
+        <item>腥血利爪</item>
+        <item>多重射擊</item>
+        <item>絕對零度</item>
+        <item>靜態場</item>
+        <item>神聖風暴</item>
+        <item>化身</item>
+        <item>熾天使</item>
+        <item>黑暗浪潮</item>
+        <item>神聖十字架</item>
+        <item>帝國盔甲(大師)</item>
+        <item>三重矢</item>
+        <item>旋風</item>
+        <item>流星</item>
+        <item>烈焰武器</item>
+    </string-array>
+    <string-array name="normal_skill_tree_zillian_list">
+        <item>重生之身</item>
+        <item>重生之心</item>
+        <item>全面重生</item>
+        <item>全面重生 Lv.1</item>
+        <item>全面重生 Lv.2</item>
+        <item>全面重生 Lv.3</item>
+    </string-array>
+    <string-array name="normal_summoner_list">
+        <item>守護者熊</item>
+        <item>守護者巨大鱷魚</item>
+        <item>守護者黑豹</item>
+        <item>精靈守護者</item>
+        <item>守護者烏格奴斯</item>
+        <item>守護者月靈</item>
+        <item>守護者炎魔</item>
+        <item>守護者火焰之影</item>
+    </string-array>
+    <string-array name="normal_target_skill_condition_list">
+        <item>HP &lt;</item>
+        <item>HP ≥</item>
+        <item>MP &lt;</item>
+        <item>MP ≥</item>
+    </string-array>
+    <string-array name="other_activity_quest_20230614_item_list">
+        <item>龍之寶石箱</item>
+        <item>潘朵拉的抽卡券箱</item>
+        <item>高級祝福粉末箱</item>
+        <item>潘朵拉的硬幣箱</item>
+    </string-array>
+    <string-array name="other_activity_quest_20261028_item_list_1">
+        <item>隨機</item>
+        <item>魔法娃娃製作硬幣</item>
+        <item>變身製作硬幣</item>
+        <item>聖物製作硬幣</item>
+        <item>名譽金幣</item>
+    </string-array>
+    <string-array name="other_activity_quest_20261028_item_list_2">
+        <item>隨機</item>
+        <item>神秘的綜合小包選擇箱</item>
+        <item>龍之鑽石</item>
+        <item>祝福賦予卷軸</item>
+        <item>高級祝福粉末</item>
+    </string-array>
+    <string-array name="other_attendance_reward_timeslots">
+        <item>09:05</item>
+        <item>12:05</item>
+        <item>13:05</item>
+        <item>18:05</item>
+        <item>21:05</item>
+        <item>23:55</item>
+        <item>04:50</item>
+        <item>05:05</item>
+    </string-array>
+    <string-array name="other_broken_island_entry_list">
+        <item>隨機入口</item>
+        <item>東邊入口</item>
+        <item>南邊入口</item>
+        <item>西邊入口</item>
+        <item>北邊入口</item>
+    </string-array>
+    <string-array name="other_guild_donation_list">
+        <item>1 次</item>
+        <item>2 次</item>
+        <item>3 次</item>
+        <item>4 次</item>
+        <item>5 次</item>
+    </string-array>
+    <string-array name="other_guild_donation_timeslots">
+        <item>09:05</item>
+        <item>12:05</item>
+        <item>13:05</item>
+        <item>18:05</item>
+        <item>21:05</item>
+        <item>23:55</item>
+        <item>04:50</item>
+        <item>05:05</item>
+    </string-array>
+    <string-array name="other_guild_raid_auto_open_order">
+        <item>從低階突襲開始</item>
+        <item>從高階突襲開始</item>
+    </string-array>
+    <string-array name="other_guild_raid_level_list">
+        <item>地獄監督官</item>
+        <item>亞克魔</item>
+        <item>地獄炎魔</item>
+        <item>安塔瑞斯的分身</item>
+        <item>法利昂的分身</item>
+        <item>林德拜爾的分身</item>
+        <item>巴拉卡斯的分身</item>
+    </string-array>
+    <string-array name="other_guild_raid_magic_shield_list">
+        <item>魔法屏障(卷軸)</item>
+        <item>魔法屏障(技能)</item>
+    </string-array>
+    <string-array name="other_guild_raid_mode_list">
+        <item>定時執行</item>
+        <item>啟動時執行</item>
+    </string-array>
+    <string-array name="other_party_dungeon_death_knight_difficulty">
+        <item>一般</item>
+        <item>困難</item>
+        <item>地獄</item>
+    </string-array>
+    <string-array name="other_quest_craft_list">
+        <item>高級原石</item>
+        <item>高級布</item>
+        <item>高級皮革</item>
+        <item>高級金屬板</item>
+        <item>皮帶(刻印)</item>
+        <item>祝福聖水(小)</item>
+        <item>風龍的寶箱(刻印)</item>
+    </string-array>
+    <string-array name="other_trial_tower_trap_floor_list">
+        <item>魔法屏障(卷軸)</item>
+        <item>魔法屏障(技能)</item>
+    </string-array>
+    <string-array name="party_heal_skill_list">
+        <item>高級治癒術</item>
+        <item>生命的祝福</item>
+        <item>體力回復術</item>
+        <item>全部治癒術</item>
+        <item>聖結界</item>
+        <item>集體聖結界</item>
+    </string-array>
+    <string-array name="party_leader_item_distribution_mode_list">
+        <item>一般</item>
+        <item>自動</item>
+    </string-array>
+    <string-array name="party_member_following_mode_list">
+        <item>跟隨但不打怪</item>
+        <item>跟隨並集火攻擊</item>
+        <item>各自掛機</item>
+        <item>定點幫補</item>
+        <item>定點集火</item>
+    </string-array>
+    <string-array name="party_mode_list">
+        <item>隊長</item>
+        <item>隊員</item>
+    </string-array>
+    <string-array name="party_petrified_potion_skill_list">
+        <item>聖潔之光</item>
+    </string-array>
+    <string-array name="party_poison_potion_skill_list">
+        <item>解毒術</item>
+        <item>聖潔之光</item>
+    </string-array>
+    <string-array name="popup_class_expedition_area_list">
+        <item>妖魔城</item>
+        <item>肯特城堡</item>
+        <item>風木城</item>
+        <item>海音城</item>
+        <item>侏儒城</item>
+        <item>奇岩城</item>
+    </string-array>
+    <string-array name="popup_holy_stuff_expedition_area_list">
+        <item>守護的祭壇</item>
+        <item>勇猛的祭壇</item>
+        <item>聖君的祭壇</item>
+        <item>霸王的祭壇</item>
+        <item>伊娃的祭壇</item>
+        <item>帕拉葛里歐的祭壇</item>
+        <item>馬普勒的祭壇</item>
+        <item>沙哈的祭壇</item>
+        <item>席琳的祭壇</item>
+        <item>殷海薩的祭壇</item>
+        <item>格蘭肯的祭壇</item>
+    </string-array>
+    <string-array name="popup_magic_doll_expedition_area_list">
+        <item>說話之島地監</item>
+        <item>古魯丁地監</item>
+        <item>巨蟻洞穴</item>
+        <item>奇岩地監</item>
+        <item>伊娃王國</item>
+        <item>龍之谷地監</item>
+        <item>烈焰地監</item>
+        <item>古龍的聖地</item>
+        <item>傲慢之塔</item>
+        <item>特勞雷迪</item>
+        <item>佩特拉沙漠</item>
+        <item>黑暗妖精聖地</item>
+    </string-array>
+    <string-array name="popup_magic_doll_list_expired">
+        <item>阿魯巴(藍)</item>
+        <item>拉拉</item>
+        <item>榭莉</item>
+        <item>丹迪</item>
+        <item>葛林</item>
+        <item>騎士帕克</item>
+        <item>阿勒尼亞</item>
+        <item>樹精</item>
+        <item>巨大守護螞蟻</item>
+        <item>力卡溫</item>
+        <item>海洋哈維</item>
+        <item>達伊諾思打者</item>
+        <item>達伊諾思投手</item>
+        <item>老虎</item>
+        <item>阿魯巴</item>
+        <item>巨人</item>
+        <item>曼波兔</item>
+        <item>黑長者</item>
+        <item>思克巴女皇</item>
+        <item>飛龍</item>
+        <item>食人妖精王</item>
+        <item>鑽石高崙</item>
+        <item>阿努比斯</item>
+        <item>巴克休</item>
+        <item>幻象眼魔</item>
+        <item>騎士范德</item>
+        <item>狂風的夏斯奇</item>
+        <item>疾風的夏斯奇</item>
+        <item>浮士德</item>
+        <item>大腳瑪幽</item>
+        <item>獨眼巨人</item>
+        <item>巫妖</item>
+        <item>巴風特</item>
+        <item>伊弗利特</item>
+        <item>艾莉絲</item>
+        <item>木乃伊王</item>
+        <item>吸血鬼</item>
+        <item>阿魯巴(紅)</item>
+        <item>克特</item>
+        <item>不死鳥</item>
+        <item>死亡騎士</item>
+        <item>暗黑長者</item>
+        <item>冰之女王</item>
+        <item>惡魔</item>
+        <item>巴蘭卡</item>
+        <item>獨角獸</item>
+        <item>墮落</item>
+        <item>安塔瑞斯</item>
+        <item>哈維(藍)</item>
+        <item>黃金騎士</item>
+        <item>黃金安迪斯</item>
+        <item>賽尼斯</item>
+        <item>傑克吳燈籠</item>
+        <item>歐吉王</item>
+        <item>甘特</item>
+        <item>帕拉丁</item>
+        <item>黑暗之星 宙斯</item>
+        <item>依詩蒂</item>
+        <item>艾依爾</item>
+        <item>暗黑騎士 莉爾利</item>
+        <item>黃金巡守</item>
+        <item>法令軍王蕾雅</item>
+        <item>法利昂</item>
+        <item>唐三藏</item>
+        <item>千年九尾狐</item>
+        <item>傑尼斯女王</item>
+        <item>殭屍王</item>
+        <item>黑豹</item>
+        <item>烏格奴斯</item>
+        <item>鐮刀死神</item>
+    </string-array>
+    <string-array name="popup_monster_filter_mode_list">
+        <item>優先攻擊</item>
+        <item>只反擊</item>
+        <item>不反擊</item>
+    </string-array>
+    <string-array name="protect_counterattack_hp_action_list">
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+    </string-array>
+    <string-array name="protect_counterattack_timeout_action_list">
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+    </string-array>
+    <string-array name="protect_escape_guild_quest_action_list">
+        <item>回城休息後恢復任務</item>
+        <item>回城後暫停血盟任務</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_escape_other_action_list">
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_escape_skill_list">
+        <item>不朽者</item>
+        <item>幽魂之軀</item>
+        <item>等離子電場</item>
+        <item>緊急治療</item>
+        <item>蓋亞</item>
+        <item>元素治癒</item>
+        <item>暗影恢復</item>
+        <item>龍之力</item>
+        <item>神聖恩典</item>
+        <item>幻覺</item>
+        <item>帝國屏障</item>
+        <item>生命流</item>
+        <item>絕對屏障</item>
+    </string-array>
+    <string-array name="protect_escape_teleportable_action_list">
+        <item>瞬移</item>
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_hp_enchant_status_list">
+        <item>附魔強化(卷軸)</item>
+        <item>附魔強化(技能)</item>
+    </string-array>
+    <string-array name="protect_hp_magic_shield_list">
+        <item>魔法屏障(卷軸)</item>
+        <item>魔法屏障(技能)</item>
+    </string-array>
+    <string-array name="protect_monster_blacklist_action_list">
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+    </string-array>
+    <string-array name="protect_mp_recover_skill_list">
+        <item>魂體轉換</item>
+        <item>魔力轉換</item>
+        <item>魔力奪取</item>
+    </string-array>
+    <string-array name="protect_react_action_list">
+        <item>瞬移</item>
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>反擊</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_react_guild_quest_action_list">
+        <item>回城休息後恢復任務</item>
+        <item>回城後暫停血盟任務</item>
+        <item>反擊</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_react_move_action_list">
+        <item>瞬移</item>
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>反擊</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_react_other_action_list">
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>反擊</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="protect_react_teleportable_action_list">
+        <item>瞬移</item>
+        <item>回城休息後恢復掛機</item>
+        <item>回城切換掛機地圖</item>
+        <item>反擊</item>
+        <item>無動作</item>
+    </string-array>
+    <string-array name="replenish_action_list">
+        <item>購買及取倉</item>
+        <item>只存倉</item>
+        <item>只取倉</item>
+        <item>製作道具</item>
+    </string-array>
+    <string-array name="replenish_city_list">
+        <item>全地圖</item>
+        <item>說話之島村莊</item>
+        <item>亞丁村莊</item>
+        <item>古魯丁村莊</item>
+        <item>奇岩村莊</item>
+        <item>妖精森林村莊</item>
+        <item>威頓村莊</item>
+        <item>歐瑞村莊</item>
+        <item>海音村莊</item>
+        <item>燃柳村莊</item>
+        <item>肯特村莊</item>
+        <item>銀騎士村莊</item>
+        <item>風木村莊</item>
+        <item>雪壁營地</item>
+    </string-array>
+    <string-array name="replenish_item_list">
+        <item>金幣</item>
+        <item>治癒藥水(刻印)</item>
+        <item>強力治癒藥水(刻印)</item>
+        <item>終極治癒藥水(刻印)</item>
+        <item>自我加速藥水(刻印)</item>
+        <item>強化自我加速藥水(刻印)</item>
+        <item>精靈餅乾(刻印)</item>
+        <item>勇敢藥水(刻印)</item>
+        <item>強化勇敢藥水(刻印)</item>
+        <item>惡魔之血(刻印)</item>
+        <item>慎重藥水(刻印)</item>
+        <item>魔力回復藥水(刻印)</item>
+        <item>變身卷軸(刻印)</item>
+        <item>魔法娃娃召喚卷軸(刻印)</item>
+        <item>聖物召喚卷軸(刻印)</item>
+        <item>傳送回家的卷軸(刻印)</item>
+        <item>瞬間移動卷軸(刻印)</item>
+        <item>魔法寶石(刻印)</item>
+        <item>精靈玉(刻印)</item>
+        <item>二級黑魔石(刻印)</item>
+        <item>提煉石 (刻印)</item>
+        <item>血晶石 (刻印)</item>
+        <item>印章石(刻印)</item>
+        <item>靈魂石(刻印)</item>
+        <item>黑魔法結晶體 (刻印)</item>
+        <item>閃電石(刻印)</item>
+        <item>神聖石(刻印)</item>
+        <item>以太結晶體(刻印)</item>
+        <item>強壯牛排(刻印)</item>
+        <item>敏捷的煎鮭魚(刻印)</item>
+        <item>炭烤的火雞(刻印)</item>
+        <item>溶解劑(刻印)</item>
+        <item>磨刀石(刻印)</item>
+        <item>伊娃的祝福(刻印)</item>
+        <item>傳送回家的卷軸(血盟)(刻印)</item>
+        <item>解毒劑(刻印)</item>
+        <item>銀箭(刻印)</item>
+        <item>米索莉箭(刻印)</item>
+        <item>奧里哈魯根箭(刻印)</item>
+        <item>高級奧里哈魯根箭(刻印)</item>
+        <item>銀彈(刻印)</item>
+        <item>米索莉彈(刻印)</item>
+        <item>奧里哈魯根子彈(刻印)</item>
+        <item>高級奧里哈魯根子彈(刻印)</item>
+        <item>銀光飛刀(刻印)</item>
+        <item>魔法卷軸(無所遁形術)(刻印)</item>
+        <item>魔法卷軸(鎧甲護持)(刻印)</item>
+        <item>魔法卷軸(負重強化)(刻印)</item>
+        <item>魔法卷軸(魔法屏障)(刻印)</item>
+        <item>魔法卷軸(聖潔之光)(刻印)</item>
+        <item>魔法卷軸(附魔強化)(刻印)</item>
+        <item>魔法卷軸(強力無所遁形術)(刻印)</item>
+        <item>魔法卷軸(附魔武器)(刻印)</item>
+        <item>龍之珍珠</item>
+        <item>強化戰鬥卷軸(刻印)</item>
+        <item>高級龍之鑽石(活動)</item>
+        <item>龍之鑽石(活動)</item>
+        <item>龍之紅寶石(活動)</item>
+        <item>龍之藍寶石(活動)</item>
+        <item>覺醒的粉末</item>
+        <item>倫提斯耳環選擇箱</item>
+        <item>光之皮夾克選擇箱</item>
+        <item>史奈普戒指選擇箱</item>
+        <item>光之肩甲選擇箱</item>
+        <item>印章選擇箱</item>
+        <item>光之手環選擇箱</item>
+        <item>徽章選擇箱</item>
+        <item>龍之水晶選擇箱</item>
+        <item>催化石選擇箱</item>
+    </string-array>
+    <string-array name="replenish_purchase_weight_list">
+        <item>49.9%</item>
+        <item>82.9%</item>
+    </string-array>
+    <string-array name="replenish_weight_list">
+        <item>≥ 50%</item>
+        <item>≥ 83%</item>
+    </string-array>
+    <string-array name="schedule_aden_list">
+        <item>01. 乾枯的不毛之地</item>
+        <item>02. 乾枯的沙漠地帶</item>
+        <item>03. 亞丁吉普賽村</item>
+        <item>04. 亞丁村莊</item>
+        <item>05. 亡者的墓穴</item>
+        <item>06. 伊娃王國入口</item>
+        <item>07. 佩特拉後裔村</item>
+        <item>08. 佩特拉盜賊團野營地</item>
+        <item>09. 佩特拉綠洲</item>
+        <item>10. 侏儒城村莊</item>
+        <item>11. 侏儒部落</item>
+        <item>12. 冰湖</item>
+        <item>13. 凝固的熔岩地帶</item>
+        <item>14. 北部沙漠地帶</item>
+        <item>15. 南部地區</item>
+        <item>16. 南部沙漠地帶</item>
+        <item>17. 古魯丁地監入口</item>
+        <item>18. 古魯丁村莊</item>
+        <item>19. 古龍的聖地</item>
+        <item>20. 大熊原野</item>
+        <item>21. 奇岩村莊</item>
+        <item>22. 妖精森林村莊</item>
+        <item>23. 妖魔森林伐木區</item>
+        <item>24. 妖魔森林內部</item>
+        <item>25. 妖魔部落</item>
+        <item>26. 威頓村莊</item>
+        <item>27. 密林地帶</item>
+        <item>28. 崩塌的雪壁</item>
+        <item>29. 巨蟻洞穴入口</item>
+        <item>30. 平靜森林</item>
+        <item>31. 廢墟都市入口</item>
+        <item>32. 強盜巢穴</item>
+        <item>33. 慰靈所</item>
+        <item>34. 東部沙漠地帶</item>
+        <item>35. 枯燥的荒野</item>
+        <item>36. 歐瑞村莊</item>
+        <item>37. 正義神殿</item>
+        <item>38. 死亡廢墟</item>
+        <item>39. 沉靜的森林</item>
+        <item>40. 沙漠峽谷</item>
+        <item>41. 沙蟲的巢穴</item>
+        <item>42. 海市蜃樓結界入口</item>
+        <item>43. 海音村莊</item>
+        <item>44. 海音沼澤</item>
+        <item>45. 火龍窟</item>
+        <item>46. 燃柳村莊</item>
+        <item>47. 猴麵包樹林</item>
+        <item>48. 異界裂縫入口</item>
+        <item>49. 眠龍洞穴入口</item>
+        <item>50. 綠洲</item>
+        <item>51. 羅瑟斯島</item>
+        <item>52. 翠綠原野</item>
+        <item>53. 肯特村莊</item>
+        <item>54. 艾爾摩前哨基地</item>
+        <item>55. 艾爾摩戰場</item>
+        <item>56. 葡萄田</item>
+        <item>57. 被雷擊中的枯樹</item>
+        <item>58. 西部沙漠地帶</item>
+        <item>59. 試煉森林</item>
+        <item>60. 象牙塔入口</item>
+        <item>61. 遺忘之島港口</item>
+        <item>62. 邪惡神殿</item>
+        <item>63. 野蠻的森林地帶</item>
+        <item>64. 銀騎士村莊</item>
+        <item>65. 銀騎士村莊北邊森林</item>
+        <item>66. 銀騎士村莊南邊森林</item>
+        <item>67. 銀騎士村莊東邊森林</item>
+        <item>68. 鏡子森林</item>
+        <item>69. 隱藏的結界森林</item>
+        <item>70. 隱藏的結界森林入口</item>
+        <item>71. 雪壁</item>
+        <item>72. 雪壁營地</item>
+        <item>73. 風木村莊</item>
+        <item>74. 風木荒蕪地</item>
+        <item>75. 風龍的傷痕</item>
+        <item>76. 風龍窟</item>
+        <item>77. 鬥犬牧場</item>
+        <item>78. 魔法師的研究室</item>
+        <item>79. 麥田</item>
+        <item>80. 黃昏山脈</item>
+        <item>81. 黑暗森林內部</item>
+        <item>82. 黑暗的修練地監入口</item>
+        <item>83. 黑騎士戰鬥基地</item>
+        <item>84. 龍之谷三岔路</item>
+        <item>85. 龍之谷地監中央入口</item>
+        <item>86. 龍之谷地監北邊入口</item>
+        <item>87. 龍之谷地監東邊入口</item>
+        <item>88. 龍之谷地監西邊入口</item>
+    </string-array>
+    <string-array name="schedule_castle_dungeon">
+        <item>肯特城地監 1 樓</item>
+        <item>肯特城地監 2 樓</item>
+        <item>肯特城地監 3 樓</item>
+        <item>肯特城地監 4 樓</item>
+        <item>奇岩城地監 1 樓</item>
+        <item>奇岩城地監 2 樓</item>
+        <item>奇岩城地監 3 樓</item>
+        <item>奇岩城地監 4 樓</item>
+    </string-array>
+    <string-array name="schedule_detail_activity_dragonbox_list">
+        <item>龍的沙漏箱(活動)</item>
+        <item>高級龍的沙漏箱(活動)</item>
+    </string-array>
+    <string-array name="schedule_detail_activity_scroll_list">
+        <item>仙后座的祝福卷軸</item>
+        <item>莫提斯的祝福卷軸</item>
+    </string-array>
+    <string-array name="schedule_detail_along_path_mode">
+        <item>來回移動</item>
+        <item>循環移動</item>
+    </string-array>
+    <string-array name="schedule_detail_blessed_armor_list">
+        <item>鎧甲護持(卷軸)</item>
+        <item>鎧甲護持(技能)</item>
+    </string-array>
+    <string-array name="schedule_detail_blessed_teleport_list">
+        <item>位置 1</item>
+        <item>位置 2</item>
+        <item>位置 3</item>
+        <item>位置 4</item>
+        <item>位置 5</item>
+        <item>位置 6</item>
+        <item>位置 7</item>
+        <item>位置 8</item>
+        <item>位置 9</item>
+        <item>位置 10</item>
+        <item>位置 11</item>
+        <item>位置 12</item>
+        <item>位置 13</item>
+        <item>位置 14</item>
+        <item>位置 15</item>
+        <item>位置 16</item>
+        <item>位置 17</item>
+        <item>位置 18</item>
+        <item>位置 19</item>
+        <item>位置 20</item>
+        <item>位置 21</item>
+        <item>位置 22</item>
+        <item>位置 23</item>
+        <item>位置 24</item>
+        <item>位置 25</item>
+        <item>位置 26</item>
+        <item>位置 27</item>
+        <item>位置 28</item>
+        <item>位置 29</item>
+        <item>位置 30</item>
+        <item>位置 31</item>
+        <item>位置 32</item>
+        <item>位置 33</item>
+        <item>位置 34</item>
+        <item>位置 35</item>
+        <item>位置 36</item>
+        <item>位置 37</item>
+        <item>位置 38</item>
+        <item>位置 39</item>
+        <item>位置 40</item>
+        <item>位置 41</item>
+        <item>位置 42</item>
+        <item>位置 43</item>
+        <item>位置 44</item>
+        <item>位置 45</item>
+        <item>位置 46</item>
+        <item>位置 47</item>
+        <item>位置 48</item>
+        <item>位置 49</item>
+        <item>位置 50</item>
+    </string-array>
+    <string-array name="schedule_detail_enchant_status_list">
+        <item>附魔強化(卷軸)</item>
+        <item>附魔強化(技能)</item>
+    </string-array>
+    <string-array name="schedule_detail_equip_projectile">
+        <item>裝備發射物</item>
+        <item>卸下發射物</item>
+    </string-array>
+    <string-array name="schedule_detail_equip_set_list">
+        <item>1 SET</item>
+        <item>2 SET</item>
+        <item>3 SET</item>
+    </string-array>
+    <string-array name="schedule_detail_food_list">
+        <item>強壯牛排</item>
+        <item>敏捷的煎鮭魚</item>
+        <item>炭烤的火雞</item>
+        <item>仙后座的料理</item>
+        <item>莫提斯的料理</item>
+    </string-array>
+    <string-array name="schedule_detail_hotkey_list">
+        <item>鍵位 1</item>
+        <item>鍵位 2</item>
+        <item>鍵位 3</item>
+        <item>鍵位 4</item>
+        <item>鍵位 5</item>
+        <item>鍵位 6</item>
+        <item>鍵位 7</item>
+        <item>鍵位 8</item>
+        <item>鍵位 9</item>
+        <item>鍵位 10</item>
+    </string-array>
+    <string-array name="schedule_detail_lock_pos_mode">
+        <item>定點尋怪</item>
+        <item>定點掛機</item>
+    </string-array>
+    <string-array name="schedule_detail_magic_shield_list">
+        <item>魔法屏障(卷軸)</item>
+        <item>魔法屏障(技能)</item>
+    </string-array>
+    <string-array name="schedule_fishing_dungeon">
+        <item>奇岩釣魚場</item>
+        <item>寶物島釣魚場</item>
+    </string-array>
+    <string-array name="schedule_limited_time_dungeon">
+        <item>伊娃王國地監 1 樓</item>
+        <item>伊娃王國地監 2 樓</item>
+        <item>伊娃王國地監 3 樓</item>
+        <item>伊娃王國</item>
+        <item>破滅的奇岩地監 1 樓</item>
+        <item>破滅的奇岩地監 2 樓</item>
+        <item>破滅的奇岩地監 3 樓</item>
+        <item>破滅的奇岩地監 4 樓</item>
+        <item>烈焰地監 1 樓</item>
+        <item>烈焰地監 2 樓</item>
+        <item>黑暗修煉地監 1 樓</item>
+        <item>黑暗修煉地監 2 樓</item>
+        <item>黑暗修煉地監 3 樓</item>
+        <item>黑暗修煉地監 4 樓</item>
+        <item>異界裂縫</item>
+        <item>龍之谷地監 1 樓</item>
+        <item>龍之谷地監 2 樓</item>
+        <item>龍之谷地監 3 樓</item>
+        <item>龍之谷地監 4 樓</item>
+        <item>龍之谷地監 5 樓</item>
+        <item>龍之谷地監 6 樓</item>
+        <item>龍之谷地監 7 樓</item>
+    </string-array>
+    <string-array name="schedule_map_type_list">
+        <item>亞丁大陸</item>
+        <item>說話之島</item>
+        <item>限時地監</item>
+        <item>特殊副本</item>
+        <item>世界副本</item>
+        <item>大師副本</item>
+        <item>西域副本</item>
+        <item>城堡地監</item>
+        <item>野外地監</item>
+        <item>攻城副本</item>
+        <item>釣魚副本</item>
+    </string-array>
+    <string-array name="schedule_master_dungeon">
+        <item>支配之塔頂端（移動卷軸）</item>
+        <item>支配之塔頂端（左邊傳送門）</item>
+        <item>支配之塔頂端（中央傳送門）</item>
+        <item>支配之塔頂端（右邊傳送門）</item>
+        <item>魔族之地（慾望洞穴左邊入口）</item>
+        <item>魔族之地（慾望洞穴中央入口）</item>
+        <item>魔族之地（慾望洞穴右邊入口）</item>
+        <item>魔族之地（暗影神殿左邊入口）</item>
+        <item>魔族之地（暗影神殿中央入口）</item>
+        <item>魔族之地（暗影神殿右邊入口）</item>
+        <item>納格巴斯的禮拜堂（入口）</item>
+        <item>納格巴斯的禮拜堂（1 區）</item>
+        <item>納格巴斯的禮拜堂（2 區）</item>
+        <item>納格巴斯的禮拜堂（3 區）</item>
+        <item>珞維黛宴會廳</item>
+    </string-array>
+    <string-array name="schedule_mode_list">
+        <item>限時地監優先</item>
+        <item>按順序掛機</item>
+    </string-array>
+    <string-array name="schedule_popup_menu">
+        <item>移動到最頂</item>
+        <item>移動到最底</item>
+        <item>複製排程</item>
+    </string-array>
+    <string-array name="schedule_siege_dungeon">
+        <item>肯特城地監</item>
+        <item>污濁祝福之地</item>
+        <item>風木之城地監</item>
+        <item>奇岩城地監</item>
+        <item>亞丁城地監</item>
+    </string-array>
+    <string-array name="schedule_special_dungeon">
+        <item>拋棄之地</item>
+        <item>夢幻之島</item>
+        <item>古代精靈墓穴</item>
+        <item>艾比諾盆地</item>
+        <item>艾比諾盆地（瀑布）</item>
+        <item>艾比諾盆地（硫磺）</item>
+        <item>艾比諾盆地（孢子林）</item>
+        <item>古代巨人墓穴</item>
+        <item>象牙塔 4 樓</item>
+        <item>象牙塔 5 樓</item>
+        <item>象牙塔 6 樓</item>
+        <item>象牙塔 7 樓</item>
+        <item>象牙塔 8 樓</item>
+        <item>暗影神殿 1 樓</item>
+        <item>暗影神殿 2 樓</item>
+        <item>暗影神殿 3 樓</item>
+        <item>暗影神殿 4 樓</item>
+        <item>昔日的說話之島</item>
+        <item>昔日的說話之島（黑騎士區域）</item>
+        <item>昔日的說話之島（新篇章2.0）</item>
+        <item>昔日的說話之島（黑騎士區域）（新篇章2.0）</item>
+        <item>昔日的說話之島（新篇章3.0）</item>
+        <item>昔日的說話之島（黑騎士區域）（新篇章3.0）</item>
+        <item>昔日的說話之島（新篇章4.0）</item>
+        <item>昔日的說話之島（黑騎士區域）（新篇章4.0）</item>
+        <item>神秘的天空島</item>
+        <item>馬戲團廣場</item>
+        <item>黑騎士秘密基地</item>
+        <item>萬年雪地</item>
+        <item>妖精森林村莊</item>
+        <item>討伐杜佩爾奈諾殘黨</item>
+        <item>隱藏的龍之地</item>
+        <item>銀騎士村莊周圍</item>
+        <item>白骸夫人的隱藏領地</item>
+    </string-array>
+    <string-array name="schedule_taiwan_dungeon">
+        <item>花果山</item>
+        <item>白骸雪谷</item>
+    </string-array>
+    <string-array name="schedule_talking_island_list">
+        <item>01. 侏儒部落(東)</item>
+        <item>02. 侏儒部落(西)</item>
+        <item>03. 北島</item>
+        <item>04. 吉倫之家</item>
+        <item>05. 妖魔瞭望塔</item>
+        <item>06. 妖魔部落</item>
+        <item>07. 甘特之家</item>
+        <item>08. 蜘蛛森林</item>
+        <item>09. 說話之島地監入口</item>
+        <item>10. 說話之島村莊</item>
+        <item>11. 遺棄的村莊</item>
+        <item>12. 黑騎士團港口</item>
+        <item>13. 黑騎士團野營區</item>
+    </string-array>
+    <string-array name="schedule_wild_dungeon">
+        <item>古魯丁地監 1 樓</item>
+        <item>古魯丁地監 2 樓</item>
+        <item>古魯丁地監 3 樓</item>
+        <item>古魯丁地監 4 樓</item>
+        <item>古魯丁地監 5 樓</item>
+        <item>古魯丁地監 6 樓</item>
+        <item>古魯丁地監 7 樓</item>
+        <item>巨蟻洞穴 1 樓</item>
+        <item>巨蟻洞穴 1 樓（2）</item>
+        <item>巨蟻洞穴 2 樓</item>
+        <item>巨蟻洞穴 3 樓</item>
+        <item>巨蟻洞穴 4 樓</item>
+        <item>說話之島地監 1 樓</item>
+        <item>說話之島地監 2 樓</item>
+    </string-array>
+    <string-array name="schedule_world_dungeon">
+        <item>傲慢之塔 1 樓</item>
+        <item>傲慢之塔 2 樓</item>
+        <item>傲慢之塔 3 樓</item>
+        <item>傲慢之塔 4 樓</item>
+        <item>傲慢之塔 5 樓</item>
+        <item>傲慢之塔 6 樓</item>
+        <item>傲慢之塔 7 樓</item>
+        <item>傲慢之塔 8 樓</item>
+        <item>傲慢之塔 9 樓</item>
+        <item>傲慢之塔 10 樓</item>
+        <item>信念之塔 1 樓</item>
+        <item>信念之塔 2 樓</item>
+        <item>信念之塔 3 樓</item>
+        <item>信念之塔 4 樓</item>
+        <item>拉斯塔巴德（中央廣場）</item>
+        <item>拉斯塔巴德（地下決鬥場）</item>
+        <item>拉斯塔巴德（馴獸室）</item>
+        <item>拉斯塔巴德（黑魔法修練場）</item>
+        <item>拉斯塔巴德（惡魔之路傭兵）</item>
+        <item>拉斯塔巴德（地下控制室）</item>
+        <item>拉斯塔巴德（野獸訓練場）</item>
+        <item>拉斯塔巴德（黑魔法研究室）</item>
+        <item>拉斯塔巴德（惡魔之路祭壇）</item>
+        <item>拉斯塔巴德（暗殺軍王的職務室）</item>
+        <item>拉斯塔巴德（魔獸軍王的職務室）</item>
+        <item>拉斯塔巴德（法令軍王的職務室）</item>
+        <item>拉斯塔巴德（冥法軍王的職務室）</item>
+        <item>埃斯卡洛斯</item>
+        <item>埃斯卡洛斯（人造物 I）</item>
+        <item>埃斯卡洛斯（人造物 II）</item>
+        <item>埃斯卡洛斯（人造物 III）</item>
+        <item>埃斯卡洛斯（人造物 IV）</item>
+        <item>埃斯卡洛斯（人造物 V）</item>
+        <item>遺忘之島</item>
+        <item>遺忘之島（東邊區域）</item>
+        <item>遺忘之島（南邊區域）</item>
+        <item>遺忘之島（西邊區域）</item>
+        <item>遺忘之島（北邊區域）</item>
+        <item>高崙研究所（東邊區域）</item>
+        <item>高崙研究所（南邊區域）</item>
+        <item>高崙研究所（西邊區域）</item>
+        <item>海賊島（拉巴本地區）</item>
+        <item>海賊島（蜥蜴人棲息地）</item>
+        <item>海賊島（海賊巢穴）</item>
+        <item>海賊島（野生之地）</item>
+        <item>海賊島（受詛咒的駐屯地）</item>
+        <item>海賊島（劇毒沼澤地）</item>
+        <item>海賊墳墓</item>
+        <item>底比斯沙漠</item>
+        <item>底比斯金字塔內部（左側）</item>
+        <item>底比斯金字塔內部（中央）</item>
+        <item>底比斯金字塔內部（右側）</item>
+        <item>金字塔地下室（左側）</item>
+        <item>金字塔地下室（中央）</item>
+        <item>金字塔地下室（右側）</item>
+        <item>提卡爾寺院</item>
+        <item>提卡爾寺院（左側）</item>
+        <item>提卡爾寺院（中央）</item>
+        <item>提卡爾寺院（右側）</item>
+        <item>夢魘之島（地屬性）</item>
+        <item>夢魘之島（水屬性）</item>
+        <item>夢魘之島（火屬性）</item>
+        <item>夢魘之島（風屬性）</item>
+        <item>亞特蘭提斯（智慧）</item>
+        <item>亞特蘭提斯（速度）</item>
+        <item>亞特蘭提斯（力量）</item>
+        <item>亞特蘭提斯（體力）</item>
+        <item>渾沌的巨蟻洞穴 1 樓（1 區域）</item>
+        <item>渾沌的巨蟻洞穴 1 樓（2 區域）</item>
+        <item>渾沌的巨蟻洞穴 1 樓（3 區域）</item>
+        <item>渾沌的巨蟻洞穴 2 樓（1 區域）</item>
+        <item>渾沌的巨蟻洞穴 2 樓（2 區域）</item>
+        <item>渾沌的巨蟻洞穴 3 樓</item>
+        <item>渾沌的巨蟻洞穴 4 樓</item>
+        <item>記憶之島（1 區）</item>
+    </string-array>
+    <string-array name="switch_condition_type">
+        <item>定時切換</item>
+    </string-array>
+</resources>

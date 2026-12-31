@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/SettingView.Default" android:background="@drawable/popupwindow_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/Makeheader" android:background="@drawable/progress_hori_light" android:layout_width="fill_parent" android:layout_height="35.0sp">
+        <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@android:color/black" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/製作道具Title" android:layout_width="wrap_content" android:layout_height="35.0sp" android:layout_marginLeft="8.0sp" android:text="製作道具設定" android:layout_weight="1.0" android:layout_alignParentLeft="true" />
+        <View android:background="@color/botColorEditTextText" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/儲存製作設定" android:paddingLeft="1.0dip" android:paddingTop="8.0sp" android:paddingRight="1.0dip" android:layout_width="70.0sp" android:layout_height="35.0sp" android:layout_marginLeft="2.0dip" android:layout_marginRight="2.0sp" android:text="@string/bot_save_setting" android:drawableLeft="@drawable/floppyd" android:drawablePadding="0.0dip" android:layout_alignParentRight="true" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/makefooter" android:background="@drawable/popupwindow_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="2.0dip">
+                <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="地圖:" android:layout_alignParentLeft="true" android:textAlignment="center" />
+                <com.framework.starlib.control.SpinnerEx android:textColor="@android:color/black" android:entries="@array/製作道具上方Tab列表" android:id="@id/製作道具上方TabList" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_weight="1.0" android:spinnerMode="dropdown" android:textAlignment="textStart" app:dialogMode="true" app:uniqueKey="製作道具上方TabList" />
+                <com.framework.starlib.control.SpinnerEx android:textColor="@android:color/black" android:id="@id/製作道具左方TabList" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_weight="1.0" android:spinnerMode="dropdown" android:textAlignment="textStart" app:defaultIndex="0" app:dialogMode="true" app:uniqueKey="製作道具左方TabList" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="道具:" android:layout_alignParentLeft="true" android:textAlignment="center" />
+                <com.framework.starlib.control.EditTextEx android:textColor="@color/FullBlack" android:id="@id/製作道具加入名稱" android:background="@drawable/shape2_bg" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="5.0sp" android:minWidth="80.0sp" android:hint="" android:layout_weight="1.0" app:defaultText="50" app:uniqueKey="製作道具加入名稱" style="?android:editTextStyle" />
+                <com.framework.starlib.control.SpinnerEx android:textColor="#ffffffff" android:id="@id/製作道具List" android:layout_width="30.0sp" android:layout_height="30.0dip" android:spinnerMode="dropdown" android:textAlignment="textStart" app:defaultIndex="0" app:dialogMode="true" app:uniqueKey="製作道具List" />
+                <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="數量:" android:layout_alignParentLeft="true" android:textAlignment="center" />
+                <com.framework.starlib.control.EditTextEx android:textColor="@color/FullBlack" android:id="@id/製作道具數量" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_margin="5.0dip" android:minWidth="60.0sp" android:hint="20" android:inputType="numberDecimal|numberSigned" app:defaultText="50" app:uniqueKey="製作道具數量" style="?android:editTextStyle" />
+                <Button android:textColor="@color/FullBlack" android:id="@id/製作道具設定加入" android:paddingTop="5.0dip" android:layout_width="55.0sp" android:layout_height="35.0dip" android:layout_marginLeft="2.0dip" android:layout_marginRight="5.0sp" android:text="加入" android:backgroundTint="@color/botlightgrey" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:id="@id/mListHeaderContents" android:layout_width="fill_parent" android:layout_height="30.0sp" android:layout_below="@id/Makeheader">
+        <LinearLayout android:gravity="left" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ListView android:id="@id/MakeItemListViewColumn" android:background="@color/FullBlack" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@color/colorWhite" android:dividerHeight="1.0dip" android:headerDividersEnabled="true" />
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/scrollableContents" android:background="@drawable/popupwindow_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/makefooter" android:layout_below="@id/mListHeaderContents">
+        <ListView android:id="@id/MakeItemListView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scrollingCache="true" android:horizontalSpacing="1.0sp" android:verticalSpacing="1.0dip" android:stretchMode="columnWidth" android:divider="@drawable/divider" android:dividerHeight="1.0dip" android:smoothScrollbar="true" />
+    </FrameLayout>
+</RelativeLayout>

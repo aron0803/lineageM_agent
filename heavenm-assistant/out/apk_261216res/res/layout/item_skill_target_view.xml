@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@id/edt_monster_name" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="144.0dip" android:hint="@string/normal_target_skill_monster_hint" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_monster_read" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_target_skill_monster_read" />
+    <androidx.appcompat.widget.AppCompatSpinner android:entries="@array/normal_target_skill_condition_list" android:id="@id/spn_condition" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" />
+    <EditText android:id="@id/edt_condition_value" android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_target_skill_1" />
+    <EditText android:id="@id/edt_second_value" android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_target_skill_2" />
+    <EditText android:id="@id/edt_skill_name" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="144.0dip" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_skill_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_attack_skill_read" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_remove" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/normal_target_skill_remove" />
+</LinearLayout>

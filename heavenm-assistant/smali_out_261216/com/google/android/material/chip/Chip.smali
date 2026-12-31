@@ -1,0 +1,14292 @@
+.class public Lcom/google/android/material/chip/Chip;
+.super Landroidx/appcompat/widget/AppCompatCheckBox;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/material/chip/ᝠ$ᝠ;
+.implements Lષ/ү;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/material/chip/Chip$ⵢ;
+    }
+.end annotation
+
+
+# static fields
+.field public static final ძ:[I
+
+.field public static final ᮄ:[I
+
+.field public static final ᵋ:I
+
+.field public static final 䈕:Landroid/graphics/Rect;
+
+
+# instance fields
+.field public ҝ:Lcom/google/android/material/chip/ᝠ;
+
+.field public ү:Z
+
+.field public final ي:Landroid/graphics/RectF;
+
+.field public ڃ:Z
+
+.field public ढ:Landroid/graphics/drawable/RippleDrawable;
+
+.field public ॷ:Z
+
+.field public ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+.field public ᢟ:I
+
+.field public final ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+.field public final ₼:Lზ/ҝ;
+
+.field public Ȿ:Landroid/view/View$OnClickListener;
+
+.field public ⵁ:Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+.field public ㅌ:Z
+
+.field public 㣕:Z
+
+.field public 㰚:I
+
+.field public final 㳰:Landroid/graphics/Rect;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    .line 1
+    sget v0, L㱦/ⵁ;->ڃ:I
+
+    .line 2
+    .line 3
+    sput v0, Lcom/google/android/material/chip/Chip;->ᵋ:I
+
+    .line 4
+    .line 5
+    new-instance v0, Landroid/graphics/Rect;
+
+    .line 6
+    .line 7
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    sput-object v0, Lcom/google/android/material/chip/Chip;->䈕:Landroid/graphics/Rect;
+
+    .line 11
+    .line 12
+    const v0, 0x10100a1
+
+    .line 13
+    .line 14
+    .line 15
+    filled-new-array {v0}, [I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    sput-object v0, Lcom/google/android/material/chip/Chip;->ᮄ:[I
+
+    .line 20
+    .line 21
+    const v0, 0x101009f
+
+    .line 22
+    .line 23
+    .line 24
+    filled-new-array {v0}, [I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    sput-object v0, Lcom/google/android/material/chip/Chip;->ძ:[I
+
+    .line 29
+    .line 30
+    return-void
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .registers 4
+
+    .line 1
+    sget v0, L㱦/ܟ;->䊑:I
+
+    invoke-direct {p0, p1, p2, v0}, Lcom/google/android/material/chip/Chip;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .registers 10
+
+    .line 2
+    sget v4, Lcom/google/android/material/chip/Chip;->ᵋ:I
+
+    invoke-static {p1, p2, p3, v4}, Lᩈ/ᝠ;->ⵢ(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1, p2, p3}, Landroidx/appcompat/widget/AppCompatCheckBox;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 3
+    new-instance p1, Landroid/graphics/Rect;
+
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->㳰:Landroid/graphics/Rect;
+
+    .line 4
+    new-instance p1, Landroid/graphics/RectF;
+
+    invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->ي:Landroid/graphics/RectF;
+
+    .line 5
+    new-instance p1, Lcom/google/android/material/chip/Chip$ᝠ;
+
+    invoke-direct {p1, p0}, Lcom/google/android/material/chip/Chip$ᝠ;-><init>(Lcom/google/android/material/chip/Chip;)V
+
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->₼:Lზ/ҝ;
+
+    .line 6
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    .line 7
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/Chip;->ᱞ(Landroid/util/AttributeSet;)V
+
+    .line 8
+    invoke-static {v0, p2, p3, v4}, Lcom/google/android/material/chip/ᝠ;->ᛁ(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/chip/ᝠ;
+
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p0, v0, p2, p3}, Lcom/google/android/material/chip/Chip;->㰚(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 10
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setChipDrawable(Lcom/google/android/material/chip/ᝠ;)V
+
+    .line 11
+    invoke-static {p0}, Lᤑ/ᇥ;->ي(Landroid/view/View;)F
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Lષ/ᙝ;->㙅(F)V
+
+    .line 12
+    sget-object v2, L㱦/ॷ;->㧀:[I
+
+    const/4 v1, 0x0
+
+    new-array v5, v1, [I
+
+    move-object v1, p2
+
+    move v3, p3
+
+    .line 13
+    invoke-static/range {v0 .. v5}, L䌂/Ȿ;->ढ(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+
+    move-result-object p2
+
+    .line 14
+    sget p3, L㱦/ॷ;->Ӽ:I
+
+    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result p3
+
+    .line 15
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 16
+    new-instance p2, Lcom/google/android/material/chip/Chip$ⵢ;
+
+    invoke-direct {p2, p0, p0}, Lcom/google/android/material/chip/Chip$ⵢ;-><init>(Lcom/google/android/material/chip/Chip;Lcom/google/android/material/chip/Chip;)V
+
+    iput-object p2, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 17
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ძ()V
+
+    if-nez p3, :cond_59
+
+    .line 18
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ᢟ()V
+
+    .line 19
+    :cond_59
+    iget-boolean p2, p0, Lcom/google/android/material/chip/Chip;->ॷ:Z
+
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/Chip;->setChecked(Z)V
+
+    .line 20
+    invoke-virtual {p1}, Lcom/google/android/material/chip/ᝠ;->䅺()Ljava/lang/CharSequence;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 21
+    invoke-virtual {p1}, Lcom/google/android/material/chip/ᝠ;->㚹()Landroid/text/TextUtils$TruncateAt;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    .line 22
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㚎()V
+
+    .line 23
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    invoke-virtual {p1}, Lcom/google/android/material/chip/ᝠ;->ᝌ()Z
+
+    move-result p1
+
+    if-nez p1, :cond_7e
+
+    const/4 p1, 0x1
+
+    .line 24
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setLines(I)V
+
+    .line 25
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setHorizontallyScrolling(Z)V
+
+    :cond_7e
+    const p1, 0x800013
+
+    .line 26
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setGravity(I)V
+
+    .line 27
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ቸ()V
+
+    .line 28
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->䈕()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_92
+
+    .line 29
+    iget p1, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 30
+    :cond_92
+    invoke-static {p0}, Lᤑ/ᇥ;->ძ(Landroid/view/View;)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/google/android/material/chip/Chip;->㰚:I
+
+    return-void
+.end method
+
+.method private getCloseIconTouchBounds()Landroid/graphics/RectF;
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ي:Landroid/graphics/RectF;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/graphics/RectF;->setEmpty()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣕()Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    if-eqz v0, :cond_12
+
+    .line 11
+    .line 12
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 13
+    .line 14
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ي:Landroid/graphics/RectF;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0, v1}, Lcom/google/android/material/chip/ᝠ;->㕚(Landroid/graphics/RectF;)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_12
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ي:Landroid/graphics/RectF;
+
+    .line 20
+    .line 21
+    return-object v0
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method private getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
+    .registers 6
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->㳰:Landroid/graphics/Rect;
+
+    .line 6
+    .line 7
+    iget v2, v0, Landroid/graphics/RectF;->left:F
+
+    .line 8
+    .line 9
+    float-to-int v2, v2
+
+    .line 10
+    iget v3, v0, Landroid/graphics/RectF;->top:F
+
+    .line 11
+    .line 12
+    float-to-int v3, v3
+
+    .line 13
+    iget v4, v0, Landroid/graphics/RectF;->right:F
+
+    .line 14
+    .line 15
+    float-to-int v4, v4
+
+    .line 16
+    iget v0, v0, Landroid/graphics/RectF;->bottom:F
+
+    .line 17
+    .line 18
+    float-to-int v0, v0
+
+    .line 19
+    invoke-virtual {v1, v2, v3, v4, v0}, Landroid/graphics/Rect;->set(IIII)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->㳰:Landroid/graphics/Rect;
+
+    .line 23
+    .line 24
+    return-object v0
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method private getTextAppearance()Lზ/䀂;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->䆩()Lზ/䀂;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method private setCloseIconHovered(Z)V
+    .registers 3
+
+    .line 1
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->ㅌ:Z
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_9
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Lcom/google/android/material/chip/Chip;->ㅌ:Z
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/view/View;->refreshDrawableState()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_9
+    return-void
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method private setCloseIconPressed(Z)V
+    .registers 3
+
+    .line 1
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_9
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/view/View;->refreshDrawableState()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_9
+    return-void
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public static synthetic ҝ(Lcom/google/android/material/chip/Chip;)Landroid/view/View$OnClickListener;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->Ȿ:Landroid/view/View$OnClickListener;
+
+    .line 2
+    .line 3
+    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public static synthetic ܟ(Lcom/google/android/material/chip/Chip;)Lcom/google/android/material/chip/ᝠ;
+    .registers 1
+
+    .line 1
+    iget-object p0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    return-object p0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public static synthetic ढ(Lcom/google/android/material/chip/Chip;)Landroid/graphics/Rect;
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public static synthetic ᙝ(Lcom/google/android/material/chip/Chip;Z)Z
+    .registers 2
+
+    .line 1
+    iput-boolean p1, p0, Lcom/google/android/material/chip/Chip;->ү:Z
+
+    .line 2
+    .line 3
+    return p1
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+.end method
+
+.method public static synthetic Ȿ()Landroid/graphics/Rect;
+    .registers 1
+
+    .line 1
+    sget-object v0, Lcom/google/android/material/chip/Chip;->䈕:Landroid/graphics/Rect;
+
+    .line 2
+    .line 3
+    return-object v0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public static synthetic 䀂(Lcom/google/android/material/chip/Chip;)Z
+    .registers 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣕()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public static synthetic 䊑(Lcom/google/android/material/chip/Chip;)Landroid/graphics/RectF;
+    .registers 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+
+# virtual methods
+.method public dispatchHoverEvent(Landroid/view/MotionEvent;)Z
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->ү(Landroid/view/MotionEvent;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_17
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, p1}, Lඩ/ᝠ;->ᵋ(Landroid/view/MotionEvent;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-nez v0, :cond_17
+
+    .line 14
+    .line 15
+    invoke-super {p0, p1}, Landroid/view/View;->dispatchHoverEvent(Landroid/view/MotionEvent;)Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    if-eqz p1, :cond_15
+
+    .line 20
+    .line 21
+    goto :goto_17
+
+    .line 22
+    :cond_15
+    const/4 p1, 0x0
+
+    .line 23
+    return p1
+
+    .line 24
+    :cond_17
+    :goto_17
+    const/4 p1, 0x1
+
+    .line 25
+    return p1
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .registers 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lඩ/ᝠ;->䈕(Landroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-eqz v0, :cond_14
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lඩ/ᝠ;->ܥ()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    const/high16 v1, -0x80000000
+
+    .line 16
+    .line 17
+    if-eq v0, v1, :cond_14
+
+    .line 18
+    .line 19
+    const/4 p1, 0x1
+
+    .line 20
+    return p1
+
+    .line 21
+    :cond_14
+    invoke-super {p0, p1}, Landroid/view/View;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p1
+
+    .line 25
+    return p1
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public drawableStateChanged()V
+    .registers 3
+
+    .line 1
+    invoke-super {p0}, Landroidx/appcompat/widget/AppCompatCheckBox;->drawableStateChanged()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_18
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ൺ()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    if-eqz v0, :cond_18
+
+    .line 13
+    .line 14
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ॷ()[I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    invoke-virtual {v0, v1}, Lcom/google/android/material/chip/ᝠ;->ጻ([I)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v0
+
+    .line 24
+    goto :goto_19
+
+    .line 25
+    :cond_18
+    const/4 v0, 0x0
+
+    .line 26
+    :goto_19
+    if-eqz v0, :cond_1e
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_1e
+    return-void
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_6
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 6
+    .line 7
+    :cond_6
+    return-object v0
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCheckedIcon()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㝪()Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCheckedIconTint()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᬏ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipBackgroundColor()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ଲ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipCornerRadius()F
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_e
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->䌒()F
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(FF)F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    return v0
+
+    .line 15
+    :cond_e
+    return v1
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipDrawable()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    return-object v0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipEndPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Ὓ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipIcon()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㐬()Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipIconSize()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Ѕ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipIconTint()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Ἑ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipMinHeight()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->䌂()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipStartPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->բ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipStrokeColor()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㤡()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipStrokeWidth()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ზ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getChipText()Ljava/lang/CharSequence;
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIcon()Landroid/graphics/drawable/Drawable;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Կ()Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIconContentDescription()Ljava/lang/CharSequence;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᝉ()Ljava/lang/CharSequence;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIconEndPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ષ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIconSize()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㢑()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIconStartPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᶊ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getCloseIconTint()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᩈ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getEllipsize()Landroid/text/TextUtils$TruncateAt;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㚹()Landroid/text/TextUtils$TruncateAt;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getFocusedRect(Landroid/graphics/Rect;)V
+    .registers 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lඩ/ᝠ;->ܥ()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    if-eq v0, v1, :cond_16
+
+    .line 9
+    .line 10
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Lඩ/ᝠ;->ᮄ()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-ne v0, v1, :cond_12
+
+    .line 17
+    .line 18
+    goto :goto_16
+
+    .line 19
+    :cond_12
+    invoke-super {p0, p1}, Landroid/view/View;->getFocusedRect(Landroid/graphics/Rect;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_16
+    :goto_16
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBoundsInt()Landroid/graphics/Rect;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-virtual {p1, v0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-void
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public getHideMotionSpec()LϚ/ढ;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ㄉ()LϚ/ढ;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getIconEndPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ধ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getIconStartPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㝖()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getRippleColor()Landroid/content/res/ColorStateList;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ବ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getShapeAppearanceModel()Lષ/ॷ;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lષ/ᙝ;->㚎()Lષ/ॷ;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getShowMotionSpec()LϚ/ढ;
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㫠()LϚ/ढ;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getTextEndPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ㆸ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public getTextStartPadding()F
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_9
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᆎ()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_9
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public onAttachedToWindow()V
+    .registers 2
+
+    .line 1
+    invoke-super {p0}, Landroid/view/View;->onAttachedToWindow()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 5
+    .line 6
+    invoke-static {p0, v0}, Lષ/ढ;->ҝ(Landroid/view/View;Lષ/ᙝ;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public onCreateDrawableState(I)[I
+    .registers 3
+
+    .line 1
+    add-int/lit8 p1, p1, 0x2
+
+    .line 2
+    .line 3
+    invoke-super {p0, p1}, Landroid/view/View;->onCreateDrawableState(I)[I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_11
+
+    .line 12
+    .line 13
+    sget-object v0, Lcom/google/android/material/chip/Chip;->ᮄ:[I
+
+    .line 14
+    .line 15
+    invoke-static {p1, v0}, Landroid/view/View;->mergeDrawableStates([I[I)[I
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_11
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㳰()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_1c
+
+    .line 23
+    .line 24
+    sget-object v0, Lcom/google/android/material/chip/Chip;->ძ:[I
+
+    .line 25
+    .line 26
+    invoke-static {p1, v0}, Landroid/view/View;->mergeDrawableStates([I[I)[I
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1c
+    return-object p1
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public onFocusChanged(ZILandroid/graphics/Rect;)V
+    .registers 5
+
+    .line 1
+    invoke-super {p0, p1, p2, p3}, Landroid/view/View;->onFocusChanged(ZILandroid/graphics/Rect;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0, p1, p2, p3}, Lඩ/ᝠ;->ㄾ(ZILandroid/graphics/Rect;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+.end method
+
+.method public onHoverEvent(Landroid/view/MotionEvent;)Z
+    .registers 5
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x7
+
+    .line 6
+    if-eq v0, v1, :cond_11
+
+    .line 7
+    .line 8
+    const/16 v1, 0xa
+
+    .line 9
+    .line 10
+    if-eq v0, v1, :cond_c
+
+    .line 11
+    .line 12
+    goto :goto_24
+
+    .line 13
+    :cond_c
+    const/4 v0, 0x0
+
+    .line 14
+    invoke-direct {p0, v0}, Lcom/google/android/material/chip/Chip;->setCloseIconHovered(Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    goto :goto_24
+
+    .line 18
+    :cond_11
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v2
+
+    .line 30
+    invoke-virtual {v0, v1, v2}, Landroid/graphics/RectF;->contains(FF)Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    invoke-direct {p0, v0}, Lcom/google/android/material/chip/Chip;->setCloseIconHovered(Z)V
+
+    .line 35
+    .line 36
+    .line 37
+    :goto_24
+    invoke-super {p0, p1}, Landroid/view/View;->onHoverEvent(Landroid/view/MotionEvent;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p1
+
+    .line 41
+    return p1
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+    .registers 10
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->onInitializeAccessibilityNodeInfo(Landroid/view/accessibility/AccessibilityNodeInfo;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㳰()Z
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    if-nez v0, :cond_16
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Landroid/view/View;->isClickable()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-eqz v0, :cond_10
+
+    .line 15
+    .line 16
+    goto :goto_16
+
+    .line 17
+    :cond_10
+    const-string v0, "android.view.View"
+
+    .line 18
+    .line 19
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_24
+
+    .line 23
+    :cond_16
+    :goto_16
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㳰()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_1f
+
+    .line 28
+    .line 29
+    const-string v0, "android.widget.CompoundButton"
+
+    .line 30
+    .line 31
+    goto :goto_21
+
+    .line 32
+    :cond_1f
+    const-string v0, "android.widget.Button"
+
+    .line 33
+    .line 34
+    :goto_21
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClassName(Ljava/lang/CharSequence;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :goto_24
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㳰()Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v0
+
+    .line 41
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setCheckable(Z)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p0}, Landroid/view/View;->isClickable()Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v0
+
+    .line 48
+    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setClickable(Z)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    instance-of v0, v0, Lcom/google/android/material/chip/ChipGroup;
+
+    .line 56
+    .line 57
+    if-eqz v0, :cond_64
+
+    .line 58
+    .line 59
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    check-cast v0, Lcom/google/android/material/chip/ChipGroup;
+
+    .line 64
+    .line 65
+    invoke-static {p1}, Lသ/㳰;->Ϛ(Landroid/view/accessibility/AccessibilityNodeInfo;)Lသ/㳰;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
+
+    .line 69
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ChipGroup;->ⵢ()Z
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v1
+
+    .line 73
+    if-eqz v1, :cond_50
+
+    .line 74
+    .line 75
+    invoke-virtual {v0, p0}, Lcom/google/android/material/chip/ChipGroup;->ү(Landroid/view/View;)I
+
+    .line 76
+    .line 77
+    .line 78
+    move-result v1
+
+    .line 79
+    :goto_4e
+    move v4, v1
+
+    .line 80
+    goto :goto_52
+
+    .line 81
+    :cond_50
+    const/4 v1, -0x1
+
+    .line 82
+    goto :goto_4e
+
+    .line 83
+    :goto_52
+    invoke-virtual {v0, p0}, L䌂/ⵢ;->ܟ(Landroid/view/View;)I
+
+    .line 84
+    .line 85
+    .line 86
+    move-result v2
+
+    .line 87
+    const/4 v6, 0x0
+
+    .line 88
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 89
+    .line 90
+    .line 91
+    move-result v7
+
+    .line 92
+    const/4 v3, 0x1
+
+    .line 93
+    const/4 v5, 0x1
+
+    .line 94
+    invoke-static/range {v2 .. v7}, Lသ/㳰$ⵢ;->ᝠ(IIIIZZ)Lသ/㳰$ⵢ;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v0
+
+    .line 98
+    invoke-virtual {p1, v0}, Lသ/㳰;->ጩ(Ljava/lang/Object;)V
+
+    .line 99
+    .line 100
+    .line 101
+    :cond_64
+    return-void
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+.end method
+
+.method public onResolvePointerIcon(Landroid/view/MotionEvent;I)Landroid/view/PointerIcon;
+    .registers 4
+    .annotation build Landroid/annotation/TargetApi;
+        value = 0x18
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p2
+
+    .line 5
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    invoke-virtual {p2, v0, p1}, Landroid/graphics/RectF;->contains(FF)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    if-eqz p1, :cond_23
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p1
+
+    .line 23
+    if-eqz p1, :cond_23
+
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    const/16 p2, 0x3ea
+
+    .line 30
+    .line 31
+    invoke-static {p1, p2}, Landroid/view/PointerIcon;->getSystemIcon(Landroid/content/Context;I)Landroid/view/PointerIcon;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p1
+
+    .line 35
+    return-object p1
+
+    .line 36
+    :cond_23
+    const/4 p1, 0x0
+
+    .line 37
+    return-object p1
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+.end method
+
+.method public onRtlPropertiesChanged(I)V
+    .registers 3
+    .annotation build Landroid/annotation/TargetApi;
+        value = 0x11
+    .end annotation
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->onRtlPropertiesChanged(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget v0, p0, Lcom/google/android/material/chip/Chip;->㰚:I
+
+    .line 5
+    .line 6
+    if-eq v0, p1, :cond_c
+
+    .line 7
+    .line 8
+    iput p1, p0, Lcom/google/android/material/chip/Chip;->㰚:I
+
+    .line 9
+    .line 10
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ቸ()V
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_c
+    return-void
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public onTouchEvent(Landroid/view/MotionEvent;)Z
+    .registers 7
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "ClickableViewAccessibility"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getCloseIconTouchBounds()Landroid/graphics/RectF;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v2
+
+    .line 13
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v3
+
+    .line 17
+    invoke-virtual {v1, v2, v3}, Landroid/graphics/RectF;->contains(FF)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    const/4 v2, 0x1
+
+    .line 22
+    const/4 v3, 0x0
+
+    .line 23
+    if-eqz v0, :cond_3a
+
+    .line 24
+    .line 25
+    if-eq v0, v2, :cond_2c
+
+    .line 26
+    .line 27
+    const/4 v4, 0x2
+
+    .line 28
+    if-eq v0, v4, :cond_21
+
+    .line 29
+    .line 30
+    const/4 v1, 0x3
+
+    .line 31
+    if-eq v0, v1, :cond_35
+
+    .line 32
+    .line 33
+    goto :goto_40
+
+    .line 34
+    :cond_21
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 35
+    .line 36
+    if-eqz v0, :cond_40
+
+    .line 37
+    .line 38
+    if-nez v1, :cond_2a
+
+    .line 39
+    .line 40
+    invoke-direct {p0, v3}, Lcom/google/android/material/chip/Chip;->setCloseIconPressed(Z)V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_2a
+    :goto_2a
+    move v0, v2
+
+    .line 44
+    goto :goto_41
+
+    .line 45
+    :cond_2c
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 46
+    .line 47
+    if-eqz v0, :cond_35
+
+    .line 48
+    .line 49
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->₼()Z
+
+    .line 50
+    .line 51
+    .line 52
+    move v0, v2
+
+    .line 53
+    goto :goto_36
+
+    .line 54
+    :cond_35
+    move v0, v3
+
+    .line 55
+    :goto_36
+    invoke-direct {p0, v3}, Lcom/google/android/material/chip/Chip;->setCloseIconPressed(Z)V
+
+    .line 56
+    .line 57
+    .line 58
+    goto :goto_41
+
+    .line 59
+    :cond_3a
+    if-eqz v1, :cond_40
+
+    .line 60
+    .line 61
+    invoke-direct {p0, v2}, Lcom/google/android/material/chip/Chip;->setCloseIconPressed(Z)V
+
+    .line 62
+    .line 63
+    .line 64
+    goto :goto_2a
+
+    .line 65
+    :cond_40
+    :goto_40
+    move v0, v3
+
+    .line 66
+    :goto_41
+    if-nez v0, :cond_4b
+
+    .line 67
+    .line 68
+    invoke-super {p0, p1}, Landroid/view/View;->onTouchEvent(Landroid/view/MotionEvent;)Z
+
+    .line 69
+    .line 70
+    .line 71
+    move-result p1
+
+    .line 72
+    if-eqz p1, :cond_4a
+
+    .line 73
+    .line 74
+    goto :goto_4b
+
+    .line 75
+    :cond_4a
+    return v3
+
+    .line 76
+    :cond_4b
+    :goto_4b
+    return v2
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+.end method
+
+.method public setBackground(Landroid/graphics/drawable/Drawable;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eq p1, v0, :cond_b
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ढ:Landroid/graphics/drawable/RippleDrawable;
+
+    .line 8
+    .line 9
+    if-eq p1, v0, :cond_b
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_b
+    invoke-super {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setBackgroundColor(I)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eq p1, v0, :cond_b
+
+    .line 6
+    .line 7
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ढ:Landroid/graphics/drawable/RippleDrawable;
+
+    .line 8
+    .line 9
+    if-eq p1, v0, :cond_b
+
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_b
+    invoke-super {p0, p1}, Landroidx/appcompat/widget/AppCompatCheckBox;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setBackgroundResource(I)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public setBackgroundTintList(Landroid/content/res/ColorStateList;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public setBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
+    .registers 2
+
+    return-void
+.end method
+
+.method public setCheckable(Z)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᣡ(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckableResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᕝ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChecked(Z)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_7
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Lcom/google/android/material/chip/Chip;->ॷ:Z
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_7
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㒀()Z
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v0
+
+    .line 12
+    if-eqz v0, :cond_1d
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    invoke-super {p0, p1}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    .line 19
+    .line 20
+    .line 21
+    if-eq v0, p1, :cond_1d
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ⵁ:Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+    .line 24
+    .line 25
+    if-eqz v0, :cond_1d
+
+    .line 26
+    .line 27
+    invoke-interface {v0, p0, p1}, Landroid/widget/CompoundButton$OnCheckedChangeListener;->onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_1d
+    return-void
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIcon(Landroid/graphics/drawable/Drawable;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䄨(Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconEnabled(Z)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setCheckedIconVisible(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconEnabledResource(I)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setCheckedIconVisible(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ὐ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconTint(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䈐(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconTintResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㔦(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCheckedIconVisible(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 2
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䃈(I)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public setCheckedIconVisible(Z)V
+    .registers 3
+
+    .line 3
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 4
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㔇(Z)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public setChipBackgroundColor(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->न(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipBackgroundColorResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᨤ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipCornerRadius(F)V
+    .registers 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㝛(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipCornerRadiusResource(I)V
+    .registers 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㭛(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipDrawable(Lcom/google/android/material/chip/ᝠ;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_17
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/Chip;->ᮄ(Lcom/google/android/material/chip/ᝠ;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {p1, v0}, Lcom/google/android/material/chip/ᝠ;->㥁(Z)V
+
+    .line 12
+    .line 13
+    .line 14
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->ⵁ(Lcom/google/android/material/chip/ᝠ;)V
+
+    .line 17
+    .line 18
+    .line 19
+    iget p1, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    .line 20
+    .line 21
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->ڃ(I)Z
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_17
+    return-void
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipEndPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ḁ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipEndPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᜋ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIcon(Landroid/graphics/drawable/Drawable;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᤜ(Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconEnabled(Z)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setChipIconVisible(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconEnabledResource(I)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setChipIconVisible(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ݱ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconSize(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㡌(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconSizeResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ࠕ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconTint(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ኲ(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconTintResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㪊(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipIconVisible(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 2
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ⵀ(I)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public setChipIconVisible(Z)V
+    .registers 3
+
+    .line 3
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 4
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->х(Z)V
+
+    :cond_7
+    return-void
+.end method
+
+.method public setChipMinHeight(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䋾(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipMinHeightResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㠱(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStartPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᛄ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStartPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㦤(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStrokeColor(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㨲(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStrokeColorResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䌐(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStrokeWidth(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㔞(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipStrokeWidthResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᨉ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipText(Ljava/lang/CharSequence;)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setChipTextResource(I)V
+    .registers 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIcon(Landroid/graphics/drawable/Drawable;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᯜ(Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ძ()V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconContentDescription(Ljava/lang/CharSequence;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᡝ(Ljava/lang/CharSequence;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconEnabled(Z)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setCloseIconVisible(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconEnabledResource(I)V
+    .registers 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setCloseIconVisible(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconEndPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㞌(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconEndPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㔢(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㚟(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ძ()V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconSize(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㢙(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconSizeResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->Ռ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconStartPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᨒ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconStartPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᏽ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconTint(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ப(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconTintResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᚠ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setCloseIconVisible(I)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getBoolean(I)Z
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->setCloseIconVisible(Z)V
+
+    return-void
+.end method
+
+.method public setCloseIconVisible(Z)V
+    .registers 3
+
+    .line 2
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 3
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ស(Z)V
+
+    .line 4
+    :cond_7
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ძ()V
+
+    return-void
+.end method
+
+.method public setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .registers 5
+
+    .line 1
+    if-nez p1, :cond_10
+
+    .line 2
+    .line 3
+    if-nez p3, :cond_8
+
+    .line 4
+    .line 5
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 10
+    .line 11
+    const-string p2, "Please set end drawable using R.attr#closeIcon."
+
+    .line 12
+    .line 13
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    throw p1
+
+    .line 17
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 18
+    .line 19
+    const-string p2, "Please set start drawable using R.attr#chipIcon."
+
+    .line 20
+    .line 21
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    throw p1
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+    .line 273
+    .line 274
+    .line 275
+    .line 276
+    .line 277
+    .line 278
+    .line 279
+    .line 280
+    .line 281
+    .line 282
+    .line 283
+    .line 284
+    .line 285
+    .line 286
+    .line 287
+    .line 288
+    .line 289
+    .line 290
+    .line 291
+    .line 292
+    .line 293
+    .line 294
+    .line 295
+    .line 296
+    .line 297
+    .line 298
+    .line 299
+    .line 300
+    .line 301
+    .line 302
+    .line 303
+    .line 304
+    .line 305
+    .line 306
+    .line 307
+    .line 308
+    .line 309
+    .line 310
+    .line 311
+    .line 312
+    .line 313
+    .line 314
+    .line 315
+    .line 316
+    .line 317
+    .line 318
+    .line 319
+    .line 320
+    .line 321
+    .line 322
+    .line 323
+    .line 324
+    .line 325
+    .line 326
+    .line 327
+    .line 328
+    .line 329
+    .line 330
+    .line 331
+    .line 332
+    .line 333
+    .line 334
+    .line 335
+    .line 336
+    .line 337
+    .line 338
+    .line 339
+    .line 340
+    .line 341
+    .line 342
+    .line 343
+    .line 344
+    .line 345
+    .line 346
+    .line 347
+    .line 348
+    .line 349
+    .line 350
+    .line 351
+    .line 352
+    .line 353
+    .line 354
+    .line 355
+    .line 356
+    .line 357
+    .line 358
+    .line 359
+    .line 360
+    .line 361
+    .line 362
+    .line 363
+    .line 364
+    .line 365
+    .line 366
+    .line 367
+    .line 368
+    .line 369
+    .line 370
+    .line 371
+    .line 372
+    .line 373
+    .line 374
+    .line 375
+    .line 376
+    .line 377
+    .line 378
+    .line 379
+    .line 380
+    .line 381
+    .line 382
+    .line 383
+    .line 384
+    .line 385
+    .line 386
+    .line 387
+    .line 388
+    .line 389
+    .line 390
+    .line 391
+    .line 392
+    .line 393
+    .line 394
+    .line 395
+    .line 396
+    .line 397
+    .line 398
+    .line 399
+    .line 400
+    .line 401
+    .line 402
+    .line 403
+    .line 404
+    .line 405
+    .line 406
+    .line 407
+    .line 408
+    .line 409
+    .line 410
+    .line 411
+    .line 412
+    .line 413
+    .line 414
+    .line 415
+    .line 416
+    .line 417
+    .line 418
+    .line 419
+    .line 420
+    .line 421
+    .line 422
+    .line 423
+    .line 424
+    .line 425
+    .line 426
+.end method
+
+.method public setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .registers 5
+
+    .line 1
+    if-nez p1, :cond_10
+
+    .line 2
+    .line 3
+    if-nez p3, :cond_8
+
+    .line 4
+    .line 5
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesRelative(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 10
+    .line 11
+    const-string p2, "Please set end drawable using R.attr#closeIcon."
+
+    .line 12
+    .line 13
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    throw p1
+
+    .line 17
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 18
+    .line 19
+    const-string p2, "Please set start drawable using R.attr#chipIcon."
+
+    .line 20
+    .line 21
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    throw p1
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+    .line 273
+    .line 274
+    .line 275
+    .line 276
+    .line 277
+    .line 278
+    .line 279
+    .line 280
+    .line 281
+    .line 282
+    .line 283
+    .line 284
+    .line 285
+    .line 286
+    .line 287
+    .line 288
+    .line 289
+    .line 290
+    .line 291
+    .line 292
+    .line 293
+    .line 294
+    .line 295
+    .line 296
+    .line 297
+    .line 298
+    .line 299
+    .line 300
+    .line 301
+    .line 302
+    .line 303
+    .line 304
+    .line 305
+    .line 306
+    .line 307
+    .line 308
+    .line 309
+    .line 310
+    .line 311
+    .line 312
+    .line 313
+    .line 314
+    .line 315
+    .line 316
+    .line 317
+    .line 318
+    .line 319
+    .line 320
+    .line 321
+    .line 322
+    .line 323
+    .line 324
+    .line 325
+    .line 326
+    .line 327
+    .line 328
+    .line 329
+    .line 330
+    .line 331
+    .line 332
+    .line 333
+    .line 334
+    .line 335
+    .line 336
+    .line 337
+    .line 338
+    .line 339
+    .line 340
+    .line 341
+    .line 342
+    .line 343
+    .line 344
+    .line 345
+    .line 346
+    .line 347
+    .line 348
+    .line 349
+    .line 350
+    .line 351
+    .line 352
+    .line 353
+    .line 354
+    .line 355
+    .line 356
+    .line 357
+    .line 358
+    .line 359
+    .line 360
+    .line 361
+    .line 362
+    .line 363
+    .line 364
+    .line 365
+    .line 366
+    .line 367
+    .line 368
+    .line 369
+    .line 370
+    .line 371
+    .line 372
+    .line 373
+    .line 374
+    .line 375
+    .line 376
+    .line 377
+    .line 378
+    .line 379
+    .line 380
+    .line 381
+    .line 382
+    .line 383
+    .line 384
+    .line 385
+    .line 386
+    .line 387
+    .line 388
+    .line 389
+    .line 390
+    .line 391
+    .line 392
+    .line 393
+    .line 394
+    .line 395
+    .line 396
+    .line 397
+    .line 398
+    .line 399
+    .line 400
+    .line 401
+    .line 402
+    .line 403
+    .line 404
+    .line 405
+    .line 406
+    .line 407
+    .line 408
+    .line 409
+    .line 410
+    .line 411
+    .line 412
+    .line 413
+    .line 414
+    .line 415
+    .line 416
+    .line 417
+    .line 418
+    .line 419
+    .line 420
+    .line 421
+    .line 422
+    .line 423
+    .line 424
+    .line 425
+    .line 426
+.end method
+
+.method public setCompoundDrawablesRelativeWithIntrinsicBounds(IIII)V
+    .registers 5
+
+    if-nez p1, :cond_10
+
+    if-nez p3, :cond_8
+
+    .line 1
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesRelativeWithIntrinsicBounds(IIII)V
+
+    return-void
+
+    .line 2
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set end drawable using R.attr#closeIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .line 3
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set start drawable using R.attr#chipIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public setCompoundDrawablesRelativeWithIntrinsicBounds(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .registers 5
+
+    if-nez p1, :cond_10
+
+    if-nez p3, :cond_8
+
+    .line 4
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesRelativeWithIntrinsicBounds(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+
+    .line 5
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set end drawable using R.attr#closeIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .line 6
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set start drawable using R.attr#chipIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public setCompoundDrawablesWithIntrinsicBounds(IIII)V
+    .registers 5
+
+    if-nez p1, :cond_10
+
+    if-nez p3, :cond_8
+
+    .line 1
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesWithIntrinsicBounds(IIII)V
+
+    return-void
+
+    .line 2
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set end drawable using R.attr#closeIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .line 3
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set start drawable using R.attr#chipIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public setCompoundDrawablesWithIntrinsicBounds(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+    .registers 5
+
+    if-nez p1, :cond_10
+
+    if-nez p3, :cond_8
+
+    .line 4
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setCompoundDrawablesWithIntrinsicBounds(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+
+    .line 5
+    :cond_8
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set right drawable using R.attr#closeIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .line 6
+    :cond_10
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    const-string p2, "Please set left drawable using R.attr#chipIcon."
+
+    invoke-direct {p1, p2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public setElevation(F)V
+    .registers 3
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/view/View;->setElevation(F)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_a
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1}, Lષ/ᙝ;->㙅(F)V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_a
+    return-void
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_5
+
+    .line 4
+    .line 5
+    goto :goto_13
+
+    .line 6
+    :cond_5
+    sget-object v0, Landroid/text/TextUtils$TruncateAt;->MARQUEE:Landroid/text/TextUtils$TruncateAt;
+
+    .line 7
+    .line 8
+    if-eq p1, v0, :cond_14
+
+    .line 9
+    .line 10
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_13
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->फ़(Landroid/text/TextUtils$TruncateAt;)V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_13
+    :goto_13
+    return-void
+
+    .line 21
+    :cond_14
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 22
+    .line 23
+    const-string v0, "Text within a chip are not allowed to scroll."
+
+    .line 24
+    .line 25
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    throw p1
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setEnsureMinTouchTargetSize(Z)V
+    .registers 2
+
+    .line 1
+    iput-boolean p1, p0, Lcom/google/android/material/chip/Chip;->㣕:Z
+
+    .line 2
+    .line 3
+    iget p1, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/Chip;->ڃ(I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setGravity(I)V
+    .registers 3
+
+    .line 1
+    const v0, 0x800013
+
+    .line 2
+    .line 3
+    .line 4
+    if-eq p1, v0, :cond_6
+
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :cond_6
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setGravity(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setHideMotionSpec(LϚ/ढ;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㠥(LϚ/ढ;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setHideMotionSpecResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㛡(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setIconEndPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ჩ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setIconEndPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ز(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setIconStartPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->Ḛ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setIconStartPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㙱(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setLayoutDirection(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_5
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_5
+    invoke-super {p0, p1}, Landroid/view/View;->setLayoutDirection(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setLines(I)V
+    .registers 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-gt p1, v0, :cond_7
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setLines(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_7
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 9
+    .line 10
+    const-string v0, "Chip does not support multi-line text"
+
+    .line 11
+    .line 12
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    throw p1
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setMaxLines(I)V
+    .registers 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-gt p1, v0, :cond_7
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_7
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 9
+    .line 10
+    const-string v0, "Chip does not support multi-line text"
+
+    .line 11
+    .line 12
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    throw p1
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setMaxWidth(I)V
+    .registers 3
+
+    .line 1
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setMaxWidth(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_a
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->䇟(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_a
+    return-void
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setMinLines(I)V
+    .registers 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-gt p1, v0, :cond_7
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setMinLines(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_7
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 9
+    .line 10
+    const-string v0, "Chip does not support multi-line text"
+
+    .line 11
+    .line 12
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    throw p1
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setOnCheckedChangeListenerInternal(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
+    .registers 2
+
+    .line 1
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->ⵁ:Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+    .line 2
+    .line 3
+    return-void
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setOnCloseIconClickListener(Landroid/view/View$OnClickListener;)V
+    .registers 2
+
+    .line 1
+    iput-object p1, p0, Lcom/google/android/material/chip/Chip;->Ȿ:Landroid/view/View$OnClickListener;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ძ()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setRippleColor(Landroid/content/res/ColorStateList;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᓾ(Landroid/content/res/ColorStateList;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lcom/google/android/material/chip/ᝠ;->ᔁ()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-nez p1, :cond_12
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ܥ()V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_12
+    return-void
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setRippleColorResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_12
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ب(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lcom/google/android/material/chip/ᝠ;->ᔁ()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-nez p1, :cond_12
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ܥ()V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_12
+    return-void
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setShapeAppearanceModel(Lષ/ॷ;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lષ/ᙝ;->setShapeAppearanceModel(Lષ/ॷ;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setShowMotionSpec(LϚ/ढ;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㯩(LϚ/ढ;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setShowMotionSpecResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᑬ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setSingleLine(Z)V
+    .registers 3
+
+    .line 1
+    if-eqz p1, :cond_6
+
+    .line 2
+    .line 3
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setSingleLine(Z)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+
+    .line 7
+    :cond_6
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 8
+    .line 9
+    const-string v0, "Chip does not support multi-line text"
+
+    .line 10
+    .line 11
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    throw p1
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setText(Ljava/lang/CharSequence;Landroid/widget/TextView$BufferType;)V
+    .registers 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_5
+
+    .line 4
+    .line 5
+    goto :goto_1c
+
+    .line 6
+    :cond_5
+    if-nez p1, :cond_9
+
+    .line 7
+    .line 8
+    const-string p1, ""
+
+    .line 9
+    .line 10
+    :cond_9
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ᝌ()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-eqz v0, :cond_11
+
+    .line 15
+    .line 16
+    const/4 v0, 0x0
+
+    .line 17
+    goto :goto_12
+
+    .line 18
+    :cond_11
+    move-object v0, p1
+
+    .line 19
+    :goto_12
+    invoke-super {p0, v0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;Landroid/widget/TextView$BufferType;)V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object p2, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 23
+    .line 24
+    if-eqz p2, :cond_1c
+
+    .line 25
+    .line 26
+    invoke-virtual {p2, p1}, Lcom/google/android/material/chip/ᝠ;->ᥧ(Ljava/lang/CharSequence;)V
+
+    .line 27
+    .line 28
+    .line 29
+    :cond_1c
+    :goto_1c
+    return-void
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+.end method
+
+.method public setTextAppearance(I)V
+    .registers 3
+
+    .line 8
+    invoke-super {p0, p1}, Landroid/widget/TextView;->setTextAppearance(I)V
+
+    .line 9
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_a
+
+    .line 10
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ኂ(I)V
+
+    .line 11
+    :cond_a
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㚎()V
+
+    return-void
+.end method
+
+.method public setTextAppearance(Landroid/content/Context;I)V
+    .registers 3
+
+    .line 4
+    invoke-super {p0, p1, p2}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
+
+    .line 5
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz p1, :cond_a
+
+    .line 6
+    invoke-virtual {p1, p2}, Lcom/google/android/material/chip/ᝠ;->ኂ(I)V
+
+    .line 7
+    :cond_a
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㚎()V
+
+    return-void
+.end method
+
+.method public setTextAppearance(Lზ/䀂;)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    if-eqz v0, :cond_7
+
+    .line 2
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㘩(Lზ/䀂;)V
+
+    .line 3
+    :cond_7
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㚎()V
+
+    return-void
+.end method
+
+.method public setTextAppearanceResource(I)V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {p0, v0, p1}, Lcom/google/android/material/chip/Chip;->setTextAppearance(Landroid/content/Context;I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setTextEndPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ጾ(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setTextEndPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->ᆶ(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setTextStartPadding(F)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->㶘(F)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public setTextStartPaddingResource(I)V
+    .registers 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_7
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/google/android/material/chip/ᝠ;->〲(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_7
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public final ү(Landroid/view/MotionEvent;)Z
+    .registers 6
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "PrivateApi"
+        }
+    .end annotation
+
+    .line 1
+    const-class v0, Lඩ/ᝠ;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    const/16 v1, 0xa
+
+    .line 8
+    .line 9
+    if-ne p1, v1, :cond_41
+
+    .line 10
+    .line 11
+    :try_start_a
+    const-string p1, "\u314c"
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, p1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    const/4 v1, 0x1
+
+    .line 18
+    invoke-virtual {p1, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v2}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    check-cast p1, Ljava/lang/Integer;
+
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p1
+
+    .line 33
+    const/high16 v2, -0x80000000
+
+    .line 34
+    .line 35
+    if-eq p1, v2, :cond_41
+
+    .line 36
+    .line 37
+    const-string p1, "\u1315"
+
+    .line 38
+    .line 39
+    sget-object v3, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    .line 40
+    .line 41
+    filled-new-array {v3}, [Ljava/lang/Class;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v3
+
+    .line 45
+    invoke-virtual {v0, p1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p1
+
+    .line 49
+    invoke-virtual {p1, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 53
+    .line 54
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v2
+
+    .line 58
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v2
+
+    .line 62
+    invoke-virtual {p1, v0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_40
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_a .. :try_end_40} :catch_41
+    .catch Ljava/lang/IllegalAccessException; {:try_start_a .. :try_end_40} :catch_41
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_a .. :try_end_40} :catch_41
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_a .. :try_end_40} :catch_41
+
+    .line 63
+    .line 64
+    .line 65
+    return v1
+
+    .line 66
+    :catch_41
+    :cond_41
+    const/4 p1, 0x0
+
+    .line 67
+    return p1
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+.end method
+
+.method public ي()Z
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_c
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->ニ()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-eqz v0, :cond_c
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    return v0
+
+    .line 13
+    :cond_c
+    const/4 v0, 0x0
+
+    .line 14
+    return v0
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public ڃ(I)Z
+    .registers 7
+
+    .line 1
+    iput p1, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->䈕()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    if-nez v0, :cond_15
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 11
+    .line 12
+    if-eqz p1, :cond_11
+
+    .line 13
+    .line 14
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ᵋ()V
+
+    .line 15
+    .line 16
+    .line 17
+    goto :goto_14
+
+    .line 18
+    :cond_11
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣛()V
+
+    .line 19
+    .line 20
+    .line 21
+    :goto_14
+    return v1
+
+    .line 22
+    :cond_15
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->getIntrinsicHeight()I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    sub-int v0, p1, v0
+
+    .line 29
+    .line 30
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 35
+    .line 36
+    invoke-virtual {v2}, Lcom/google/android/material/chip/ᝠ;->getIntrinsicWidth()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v2
+
+    .line 40
+    sub-int v2, p1, v2
+
+    .line 41
+    .line 42
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v2
+
+    .line 46
+    if-gtz v2, :cond_3d
+
+    .line 47
+    .line 48
+    if-gtz v0, :cond_3d
+
+    .line 49
+    .line 50
+    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 51
+    .line 52
+    if-eqz p1, :cond_39
+
+    .line 53
+    .line 54
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ᵋ()V
+
+    .line 55
+    .line 56
+    .line 57
+    goto :goto_3c
+
+    .line 58
+    :cond_39
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣛()V
+
+    .line 59
+    .line 60
+    .line 61
+    :goto_3c
+    return v1
+
+    .line 62
+    :cond_3d
+    if-lez v2, :cond_42
+
+    .line 63
+    .line 64
+    div-int/lit8 v2, v2, 0x2
+
+    .line 65
+    .line 66
+    goto :goto_43
+
+    .line 67
+    :cond_42
+    move v2, v1
+
+    .line 68
+    :goto_43
+    if-lez v0, :cond_47
+
+    .line 69
+    .line 70
+    div-int/lit8 v1, v0, 0x2
+
+    .line 71
+    .line 72
+    :cond_47
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 73
+    .line 74
+    const/4 v3, 0x1
+
+    .line 75
+    if-eqz v0, :cond_6a
+
+    .line 76
+    .line 77
+    new-instance v0, Landroid/graphics/Rect;
+
+    .line 78
+    .line 79
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    .line 80
+    .line 81
+    .line 82
+    iget-object v4, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 83
+    .line 84
+    invoke-virtual {v4, v0}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 85
+    .line 86
+    .line 87
+    iget v4, v0, Landroid/graphics/Rect;->top:I
+
+    .line 88
+    .line 89
+    if-ne v4, v1, :cond_6a
+
+    .line 90
+    .line 91
+    iget v4, v0, Landroid/graphics/Rect;->bottom:I
+
+    .line 92
+    .line 93
+    if-ne v4, v1, :cond_6a
+
+    .line 94
+    .line 95
+    iget v4, v0, Landroid/graphics/Rect;->left:I
+
+    .line 96
+    .line 97
+    if-ne v4, v2, :cond_6a
+
+    .line 98
+    .line 99
+    iget v0, v0, Landroid/graphics/Rect;->right:I
+
+    .line 100
+    .line 101
+    if-ne v0, v2, :cond_6a
+
+    .line 102
+    .line 103
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣛()V
+
+    .line 104
+    .line 105
+    .line 106
+    return v3
+
+    .line 107
+    :cond_6a
+    invoke-virtual {p0}, Landroid/widget/TextView;->getMinHeight()I
+
+    .line 108
+    .line 109
+    .line 110
+    move-result v0
+
+    .line 111
+    if-eq v0, p1, :cond_73
+
+    .line 112
+    .line 113
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 114
+    .line 115
+    .line 116
+    :cond_73
+    invoke-virtual {p0}, Landroid/widget/TextView;->getMinWidth()I
+
+    .line 117
+    .line 118
+    .line 119
+    move-result v0
+
+    .line 120
+    if-eq v0, p1, :cond_7c
+
+    .line 121
+    .line 122
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setMinWidth(I)V
+
+    .line 123
+    .line 124
+    .line 125
+    :cond_7c
+    invoke-virtual {p0, v2, v1, v2, v1}, Lcom/google/android/material/chip/Chip;->ᬈ(IIII)V
+
+    .line 126
+    .line 127
+    .line 128
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣛()V
+
+    .line 129
+    .line 130
+    .line 131
+    return v3
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+.end method
+
+.method public final ܥ()V
+    .registers 5
+
+    .line 1
+    new-instance v0, Landroid/graphics/drawable/RippleDrawable;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1}, Lcom/google/android/material/chip/ᝠ;->ବ()Landroid/content/res/ColorStateList;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    invoke-static {v1}, LԿ/ܟ;->ᝠ(Landroid/content/res/ColorStateList;)Landroid/content/res/ColorStateList;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    const/4 v3, 0x0
+
+    .line 18
+    invoke-direct {v0, v1, v2, v3}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iput-object v0, p0, Lcom/google/android/material/chip/Chip;->ढ:Landroid/graphics/drawable/RippleDrawable;
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 24
+    .line 25
+    const/4 v1, 0x0
+
+    .line 26
+    invoke-virtual {v0, v1}, Lcom/google/android/material/chip/ᝠ;->㓦(Z)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ढ:Landroid/graphics/drawable/RippleDrawable;
+
+    .line 30
+    .line 31
+    invoke-static {p0, v0}, Lᤑ/ᇥ;->䅨(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ቸ()V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final ॷ()[I
+    .registers 4
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ү:Z
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_a
+
+    .line 8
+    .line 9
+    add-int/lit8 v0, v0, 0x1
+
+    .line 10
+    .line 11
+    :cond_a
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ㅌ:Z
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_10
+
+    .line 14
+    .line 15
+    add-int/lit8 v0, v0, 0x1
+
+    .line 16
+    .line 17
+    :cond_10
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 18
+    .line 19
+    if-eqz v1, :cond_16
+
+    .line 20
+    .line 21
+    add-int/lit8 v0, v0, 0x1
+
+    .line 22
+    .line 23
+    :cond_16
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    if-eqz v1, :cond_1e
+
+    .line 28
+    .line 29
+    add-int/lit8 v0, v0, 0x1
+
+    .line 30
+    .line 31
+    :cond_1e
+    new-array v0, v0, [I
+
+    .line 32
+    .line 33
+    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v1
+
+    .line 37
+    const/4 v2, 0x0
+
+    .line 38
+    if-eqz v1, :cond_2d
+
+    .line 39
+    .line 40
+    const v1, 0x101009e
+
+    .line 41
+    .line 42
+    .line 43
+    aput v1, v0, v2
+
+    .line 44
+    .line 45
+    const/4 v2, 0x1
+
+    .line 46
+    :cond_2d
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ү:Z
+
+    .line 47
+    .line 48
+    if-eqz v1, :cond_38
+
+    .line 49
+    .line 50
+    const v1, 0x101009c
+
+    .line 51
+    .line 52
+    .line 53
+    aput v1, v0, v2
+
+    .line 54
+    .line 55
+    add-int/lit8 v2, v2, 0x1
+
+    .line 56
+    .line 57
+    :cond_38
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ㅌ:Z
+
+    .line 58
+    .line 59
+    if-eqz v1, :cond_43
+
+    .line 60
+    .line 61
+    const v1, 0x1010367
+
+    .line 62
+    .line 63
+    .line 64
+    aput v1, v0, v2
+
+    .line 65
+    .line 66
+    add-int/lit8 v2, v2, 0x1
+
+    .line 67
+    .line 68
+    :cond_43
+    iget-boolean v1, p0, Lcom/google/android/material/chip/Chip;->ڃ:Z
+
+    .line 69
+    .line 70
+    if-eqz v1, :cond_4e
+
+    .line 71
+    .line 72
+    const v1, 0x10100a7
+
+    .line 73
+    .line 74
+    .line 75
+    aput v1, v0, v2
+
+    .line 76
+    .line 77
+    add-int/lit8 v2, v2, 0x1
+
+    .line 78
+    .line 79
+    :cond_4e
+    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+
+    .line 80
+    .line 81
+    .line 82
+    move-result v1
+
+    .line 83
+    if-eqz v1, :cond_59
+
+    .line 84
+    .line 85
+    const v1, 0x10100a1
+
+    .line 86
+    .line 87
+    .line 88
+    aput v1, v0, v2
+
+    .line 89
+    .line 90
+    :cond_59
+    return-object v0
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+    .line 273
+    .line 274
+    .line 275
+    .line 276
+    .line 277
+    .line 278
+    .line 279
+    .line 280
+    .line 281
+    .line 282
+    .line 283
+    .line 284
+    .line 285
+    .line 286
+    .line 287
+    .line 288
+    .line 289
+    .line 290
+    .line 291
+    .line 292
+    .line 293
+    .line 294
+    .line 295
+    .line 296
+    .line 297
+    .line 298
+    .line 299
+    .line 300
+    .line 301
+    .line 302
+    .line 303
+    .line 304
+    .line 305
+    .line 306
+    .line 307
+    .line 308
+    .line 309
+    .line 310
+    .line 311
+    .line 312
+    .line 313
+    .line 314
+    .line 315
+    .line 316
+    .line 317
+    .line 318
+    .line 319
+    .line 320
+    .line 321
+    .line 322
+    .line 323
+    .line 324
+    .line 325
+    .line 326
+    .line 327
+    .line 328
+    .line 329
+    .line 330
+    .line 331
+    .line 332
+    .line 333
+    .line 334
+    .line 335
+    .line 336
+    .line 337
+    .line 338
+    .line 339
+    .line 340
+    .line 341
+.end method
+
+.method public final ძ()V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣕()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_16
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ي()Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_16
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->Ȿ:Landroid/view/View$OnClickListener;
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_16
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 18
+    .line 19
+    invoke-static {p0, v0}, Lᤑ/ᇥ;->㘋(Landroid/view/View;Lᤑ/ᝠ;)V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+
+    .line 23
+    :cond_16
+    const/4 v0, 0x0
+
+    .line 24
+    invoke-static {p0, v0}, Lᤑ/ᇥ;->㘋(Landroid/view/View;Lᤑ/ᝠ;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final ቸ()V
+    .registers 5
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-nez v0, :cond_56
+
+    .line 10
+    .line 11
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 12
+    .line 13
+    if-nez v0, :cond_f
+
+    .line 14
+    .line 15
+    goto :goto_56
+
+    .line 16
+    :cond_f
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Ὓ()F
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 21
+    .line 22
+    invoke-virtual {v1}, Lcom/google/android/material/chip/ᝠ;->ㆸ()F
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    add-float/2addr v0, v1
+
+    .line 27
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 28
+    .line 29
+    invoke-virtual {v1}, Lcom/google/android/material/chip/ᝠ;->ᇠ()F
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    add-float/2addr v0, v1
+
+    .line 34
+    float-to-int v0, v0
+
+    .line 35
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Lcom/google/android/material/chip/ᝠ;->բ()F
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 42
+    .line 43
+    invoke-virtual {v2}, Lcom/google/android/material/chip/ᝠ;->ᆎ()F
+
+    .line 44
+    .line 45
+    .line 46
+    move-result v2
+
+    .line 47
+    add-float/2addr v1, v2
+
+    .line 48
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 49
+    .line 50
+    invoke-virtual {v2}, Lcom/google/android/material/chip/ᝠ;->㳟()F
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v2
+
+    .line 54
+    add-float/2addr v1, v2
+
+    .line 55
+    float-to-int v1, v1
+
+    .line 56
+    iget-object v2, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 57
+    .line 58
+    if-eqz v2, :cond_4b
+
+    .line 59
+    .line 60
+    new-instance v2, Landroid/graphics/Rect;
+
+    .line 61
+    .line 62
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
+
+    .line 63
+    .line 64
+    .line 65
+    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 66
+    .line 67
+    invoke-virtual {v3, v2}, Landroid/graphics/drawable/InsetDrawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    iget v3, v2, Landroid/graphics/Rect;->left:I
+
+    .line 71
+    .line 72
+    add-int/2addr v1, v3
+
+    .line 73
+    iget v2, v2, Landroid/graphics/Rect;->right:I
+
+    .line 74
+    .line 75
+    add-int/2addr v0, v2
+
+    .line 76
+    :cond_4b
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v2
+
+    .line 80
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 81
+    .line 82
+    .line 83
+    move-result v3
+
+    .line 84
+    invoke-static {p0, v1, v2, v0, v3}, Lᤑ/ᇥ;->Ӽ(Landroid/view/View;IIII)V
+
+    .line 85
+    .line 86
+    .line 87
+    :cond_56
+    :goto_56
+    return-void
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+    .line 273
+    .line 274
+    .line 275
+    .line 276
+    .line 277
+    .line 278
+    .line 279
+    .line 280
+    .line 281
+    .line 282
+    .line 283
+    .line 284
+    .line 285
+    .line 286
+    .line 287
+    .line 288
+    .line 289
+    .line 290
+    .line 291
+    .line 292
+    .line 293
+    .line 294
+    .line 295
+    .line 296
+    .line 297
+    .line 298
+    .line 299
+    .line 300
+    .line 301
+    .line 302
+    .line 303
+    .line 304
+    .line 305
+    .line 306
+    .line 307
+    .line 308
+    .line 309
+    .line 310
+    .line 311
+    .line 312
+    .line 313
+    .line 314
+    .line 315
+    .line 316
+    .line 317
+    .line 318
+    .line 319
+    .line 320
+    .line 321
+    .line 322
+    .line 323
+    .line 324
+    .line 325
+    .line 326
+    .line 327
+    .line 328
+    .line 329
+    .line 330
+    .line 331
+    .line 332
+    .line 333
+    .line 334
+    .line 335
+    .line 336
+    .line 337
+    .line 338
+    .line 339
+    .line 340
+    .line 341
+.end method
+
+.method public ᝠ()V
+    .registers 2
+
+    .line 1
+    iget v0, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/Chip;->ڃ(I)Z
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Landroid/view/View;->invalidateOutline()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final ᢟ()V
+    .registers 2
+
+    .line 1
+    new-instance v0, Lcom/google/android/material/chip/Chip$ܟ;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lcom/google/android/material/chip/Chip$ܟ;-><init>(Lcom/google/android/material/chip/Chip;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0, v0}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final ᬈ(IIII)V
+    .registers 11
+
+    .line 1
+    new-instance v0, Landroid/graphics/drawable/InsetDrawable;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 4
+    .line 5
+    move v2, p1
+
+    .line 6
+    move v3, p2
+
+    .line 7
+    move v4, p3
+
+    .line 8
+    move v5, p4
+
+    .line 9
+    invoke-direct/range {v0 .. v5}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object v0, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 13
+    .line 14
+    return-void
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+    .line 273
+    .line 274
+    .line 275
+    .line 276
+    .line 277
+    .line 278
+    .line 279
+    .line 280
+    .line 281
+    .line 282
+    .line 283
+    .line 284
+    .line 285
+    .line 286
+    .line 287
+    .line 288
+    .line 289
+    .line 290
+    .line 291
+    .line 292
+    .line 293
+    .line 294
+    .line 295
+    .line 296
+    .line 297
+    .line 298
+    .line 299
+    .line 300
+    .line 301
+    .line 302
+    .line 303
+    .line 304
+    .line 305
+    .line 306
+    .line 307
+    .line 308
+    .line 309
+    .line 310
+    .line 311
+    .line 312
+    .line 313
+    .line 314
+    .line 315
+    .line 316
+    .line 317
+    .line 318
+    .line 319
+    .line 320
+    .line 321
+    .line 322
+    .line 323
+    .line 324
+    .line 325
+    .line 326
+    .line 327
+    .line 328
+    .line 329
+    .line 330
+    .line 331
+    .line 332
+    .line 333
+    .line 334
+    .line 335
+    .line 336
+    .line 337
+    .line 338
+    .line 339
+    .line 340
+    .line 341
+    .line 342
+    .line 343
+    .line 344
+    .line 345
+    .line 346
+    .line 347
+    .line 348
+    .line 349
+    .line 350
+    .line 351
+    .line 352
+    .line 353
+    .line 354
+    .line 355
+    .line 356
+    .line 357
+    .line 358
+    .line 359
+    .line 360
+    .line 361
+    .line 362
+    .line 363
+    .line 364
+    .line 365
+    .line 366
+    .line 367
+    .line 368
+    .line 369
+    .line 370
+    .line 371
+    .line 372
+    .line 373
+    .line 374
+    .line 375
+    .line 376
+    .line 377
+    .line 378
+    .line 379
+    .line 380
+    .line 381
+    .line 382
+    .line 383
+    .line 384
+    .line 385
+    .line 386
+    .line 387
+    .line 388
+    .line 389
+    .line 390
+    .line 391
+    .line 392
+    .line 393
+    .line 394
+    .line 395
+    .line 396
+    .line 397
+    .line 398
+    .line 399
+    .line 400
+    .line 401
+    .line 402
+    .line 403
+    .line 404
+    .line 405
+    .line 406
+    .line 407
+    .line 408
+    .line 409
+    .line 410
+    .line 411
+    .line 412
+    .line 413
+    .line 414
+    .line 415
+    .line 416
+    .line 417
+    .line 418
+    .line 419
+    .line 420
+    .line 421
+    .line 422
+    .line 423
+    .line 424
+    .line 425
+    .line 426
+.end method
+
+.method public final ᮄ(Lcom/google/android/material/chip/ᝠ;)V
+    .registers 3
+
+    .line 1
+    if-eqz p1, :cond_6
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-virtual {p1, v0}, Lcom/google/android/material/chip/ᝠ;->ᧃ(Lcom/google/android/material/chip/ᝠ$ᝠ;)V
+
+    .line 5
+    .line 6
+    .line 7
+    :cond_6
+    return-void
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public final ᱞ(Landroid/util/AttributeSet;)V
+    .registers 5
+
+    .line 1
+    if-nez p1, :cond_3
+
+    .line 2
+    .line 3
+    return-void
+
+    .line 4
+    :cond_3
+    const-string v0, "background"
+
+    .line 5
+    .line 6
+    const-string v1, "http://schemas.android.com/apk/res/android"
+
+    .line 7
+    .line 8
+    invoke-interface {p1, v1, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    const-string v0, "drawableLeft"
+
+    .line 12
+    .line 13
+    invoke-interface {p1, v1, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    if-nez v0, :cond_72
+
+    .line 18
+    .line 19
+    const-string v0, "drawableStart"
+
+    .line 20
+    .line 21
+    invoke-interface {p1, v1, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    if-nez v0, :cond_6a
+
+    .line 26
+    .line 27
+    const-string v0, "drawableEnd"
+
+    .line 28
+    .line 29
+    invoke-interface {p1, v1, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    const-string v2, "Please set end drawable using R.attr#closeIcon."
+
+    .line 34
+    .line 35
+    if-nez v0, :cond_64
+
+    .line 36
+    .line 37
+    const-string v0, "drawableRight"
+
+    .line 38
+    .line 39
+    invoke-interface {p1, v1, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v0
+
+    .line 43
+    if-nez v0, :cond_5e
+
+    .line 44
+    .line 45
+    const-string v0, "singleLine"
+
+    .line 46
+    .line 47
+    const/4 v2, 0x1
+
+    .line 48
+    invoke-interface {p1, v1, v0, v2}, Landroid/util/AttributeSet;->getAttributeBooleanValue(Ljava/lang/String;Ljava/lang/String;Z)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    if-eqz v0, :cond_56
+
+    .line 53
+    .line 54
+    const-string v0, "lines"
+
+    .line 55
+    .line 56
+    invoke-interface {p1, v1, v0, v2}, Landroid/util/AttributeSet;->getAttributeIntValue(Ljava/lang/String;Ljava/lang/String;I)I
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v0
+
+    .line 60
+    if-ne v0, v2, :cond_56
+
+    .line 61
+    .line 62
+    const-string v0, "minLines"
+
+    .line 63
+    .line 64
+    invoke-interface {p1, v1, v0, v2}, Landroid/util/AttributeSet;->getAttributeIntValue(Ljava/lang/String;Ljava/lang/String;I)I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v0
+
+    .line 68
+    if-ne v0, v2, :cond_56
+
+    .line 69
+    .line 70
+    const-string v0, "maxLines"
+
+    .line 71
+    .line 72
+    invoke-interface {p1, v1, v0, v2}, Landroid/util/AttributeSet;->getAttributeIntValue(Ljava/lang/String;Ljava/lang/String;I)I
+
+    .line 73
+    .line 74
+    .line 75
+    move-result v0
+
+    .line 76
+    if-ne v0, v2, :cond_56
+
+    .line 77
+    .line 78
+    const-string v0, "gravity"
+
+    .line 79
+    .line 80
+    const v2, 0x800013
+
+    .line 81
+    .line 82
+    .line 83
+    invoke-interface {p1, v1, v0, v2}, Landroid/util/AttributeSet;->getAttributeIntValue(Ljava/lang/String;Ljava/lang/String;I)I
+
+    .line 84
+    .line 85
+    .line 86
+    return-void
+
+    .line 87
+    :cond_56
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 88
+    .line 89
+    const-string v0, "Chip does not support multi-line text"
+
+    .line 90
+    .line 91
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 92
+    .line 93
+    .line 94
+    throw p1
+
+    .line 95
+    :cond_5e
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 96
+    .line 97
+    invoke-direct {p1, v2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 98
+    .line 99
+    .line 100
+    throw p1
+
+    .line 101
+    :cond_64
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 102
+    .line 103
+    invoke-direct {p1, v2}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 104
+    .line 105
+    .line 106
+    throw p1
+
+    .line 107
+    :cond_6a
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 108
+    .line 109
+    const-string v0, "Please set start drawable using R.attr#chipIcon."
+
+    .line 110
+    .line 111
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 112
+    .line 113
+    .line 114
+    throw p1
+
+    .line 115
+    :cond_72
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 116
+    .line 117
+    const-string v0, "Please set left drawable using R.attr#chipIcon."
+
+    .line 118
+    .line 119
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 120
+    .line 121
+    .line 122
+    throw p1
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+    .line 214
+    .line 215
+    .line 216
+    .line 217
+    .line 218
+    .line 219
+    .line 220
+    .line 221
+    .line 222
+    .line 223
+    .line 224
+    .line 225
+    .line 226
+    .line 227
+    .line 228
+    .line 229
+    .line 230
+    .line 231
+    .line 232
+    .line 233
+    .line 234
+    .line 235
+    .line 236
+    .line 237
+    .line 238
+    .line 239
+    .line 240
+    .line 241
+    .line 242
+    .line 243
+    .line 244
+    .line 245
+    .line 246
+    .line 247
+    .line 248
+    .line 249
+    .line 250
+    .line 251
+    .line 252
+    .line 253
+    .line 254
+    .line 255
+    .line 256
+    .line 257
+    .line 258
+    .line 259
+    .line 260
+    .line 261
+    .line 262
+    .line 263
+    .line 264
+    .line 265
+    .line 266
+    .line 267
+    .line 268
+    .line 269
+    .line 270
+    .line 271
+    .line 272
+.end method
+
+.method public final ᵋ()V
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_16
+
+    .line 4
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    iput-object v0, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 7
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setMinWidth(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getChipMinHeight()F
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    float-to-int v0, v0
+
+    .line 17
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setMinHeight(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->㣛()V
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_16
+    return-void
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public ₼()Z
+    .registers 4
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/view/View;->playSoundEffect(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->Ȿ:Landroid/view/View$OnClickListener;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x1
+
+    .line 8
+    if-eqz v1, :cond_d
+
+    .line 9
+    .line 10
+    invoke-interface {v1, p0}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
+
+    .line 11
+    .line 12
+    .line 13
+    move v0, v2
+
+    .line 14
+    :cond_d
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ᬈ:Lcom/google/android/material/chip/Chip$ⵢ;
+
+    .line 15
+    .line 16
+    invoke-virtual {v1, v2, v2}, Lඩ/ᝠ;->㙅(II)Z
+
+    .line 17
+    .line 18
+    .line 19
+    return v0
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final ⵁ(Lcom/google/android/material/chip/ᝠ;)V
+    .registers 2
+
+    .line 1
+    invoke-virtual {p1, p0}, Lcom/google/android/material/chip/ᝠ;->ᧃ(Lcom/google/android/material/chip/ᝠ$ᝠ;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+.end method
+
+.method public final ㅌ()V
+    .registers 3
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 6
+    .line 7
+    if-ne v0, v1, :cond_17
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getCallback()Landroid/graphics/drawable/Drawable$Callback;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    if-nez v0, :cond_17
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ᙝ:Landroid/graphics/drawable/InsetDrawable;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_17
+    return-void
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final 㚎()V
+    .registers 5
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_e
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    iput-object v1, v0, Landroid/text/TextPaint;->drawableState:[I
+
+    .line 14
+    .line 15
+    :cond_e
+    invoke-direct {p0}, Lcom/google/android/material/chip/Chip;->getTextAppearance()Lზ/䀂;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    if-eqz v1, :cond_1d
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v2
+
+    .line 25
+    iget-object v3, p0, Lcom/google/android/material/chip/Chip;->₼:Lზ/ҝ;
+
+    .line 26
+    .line 27
+    invoke-virtual {v1, v2, v0, v3}, Lზ/䀂;->Ȿ(Landroid/content/Context;Landroid/text/TextPaint;Lზ/ҝ;)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_1d
+    return-void
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final 㣕()Z
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_c
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->Կ()Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    if-eqz v0, :cond_c
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    return v0
+
+    .line 13
+    :cond_c
+    const/4 v0, 0x0
+
+    .line 14
+    return v0
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final 㣛()V
+    .registers 3
+
+    .line 1
+    sget-boolean v0, LԿ/ܟ;->ᝠ:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_8
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ܥ()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_8
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-virtual {v0, v1}, Lcom/google/android/material/chip/ᝠ;->㓦(Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->getBackgroundDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    invoke-static {p0, v0}, Lᤑ/ᇥ;->䅨(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ቸ()V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p0}, Lcom/google/android/material/chip/Chip;->ㅌ()V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public final 㰚(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .registers 11
+
+    .line 1
+    sget-object v2, L㱦/ॷ;->㧀:[I
+
+    .line 2
+    .line 3
+    sget v4, Lcom/google/android/material/chip/Chip;->ᵋ:I
+
+    .line 4
+    .line 5
+    const/4 v6, 0x0
+
+    .line 6
+    new-array v5, v6, [I
+
+    .line 7
+    .line 8
+    move-object v0, p1
+
+    .line 9
+    move-object v1, p2
+
+    .line 10
+    move v3, p3
+
+    .line 11
+    invoke-static/range {v0 .. v5}, L䌂/Ȿ;->ढ(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    sget p2, L㱦/ॷ;->ᛁ:I
+
+    .line 16
+    .line 17
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p2
+
+    .line 21
+    iput-boolean p2, p0, Lcom/google/android/material/chip/Chip;->㣕:Z
+
+    .line 22
+    .line 23
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p2
+
+    .line 27
+    const/16 p3, 0x30
+
+    .line 28
+    .line 29
+    invoke-static {p2, p3}, L䌂/ⵁ;->ܟ(Landroid/content/Context;I)F
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p2
+
+    .line 33
+    float-to-double p2, p2
+
+    .line 34
+    invoke-static {p2, p3}, Ljava/lang/Math;->ceil(D)D
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-wide p2
+
+    .line 38
+    double-to-float p2, p2
+
+    .line 39
+    sget p3, L㱦/ॷ;->㸞:I
+
+    .line 40
+    .line 41
+    invoke-virtual {p1, p3, p2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+
+    .line 42
+    .line 43
+    .line 44
+    move-result p2
+
+    .line 45
+    float-to-double p2, p2
+
+    .line 46
+    invoke-static {p2, p3}, Ljava/lang/Math;->ceil(D)D
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-wide p2
+
+    .line 50
+    double-to-int p2, p2
+
+    .line 51
+    iput p2, p0, Lcom/google/android/material/chip/Chip;->ᢟ:I
+
+    .line 52
+    .line 53
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 54
+    .line 55
+    .line 56
+    return-void
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+    .line 189
+    .line 190
+    .line 191
+    .line 192
+    .line 193
+    .line 194
+    .line 195
+    .line 196
+    .line 197
+    .line 198
+    .line 199
+    .line 200
+    .line 201
+    .line 202
+    .line 203
+    .line 204
+    .line 205
+    .line 206
+    .line 207
+    .line 208
+    .line 209
+    .line 210
+    .line 211
+    .line 212
+    .line 213
+.end method
+
+.method public 㳰()Z
+    .registers 2
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/material/chip/Chip;->ҝ:Lcom/google/android/material/chip/ᝠ;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_c
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/google/android/material/chip/ᝠ;->㒀()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    if-eqz v0, :cond_c
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    return v0
+
+    .line 13
+    :cond_c
+    const/4 v0, 0x0
+
+    .line 14
+    return v0
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+.method public 䈕()Z
+    .registers 2
+
+    .line 1
+    iget-boolean v0, p0, Lcom/google/android/material/chip/Chip;->㣕:Z
+
+    .line 2
+    .line 3
+    return v0
+    .line 4
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method

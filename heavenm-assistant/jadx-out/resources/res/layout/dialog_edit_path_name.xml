@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dialog_record_path_id"/>
+    <androidx.appcompat.widget.AppCompatSpinner
+        android:id="@+id/spn_path_index"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/edittext_height"
+        android:layout_marginTop="@dimen/margin_between_widget"
+        android:layout_marginBottom="@dimen/margin_between_widget"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dialog_record_path_name"/>
+    <EditText
+        android:textSize="@dimen/botFontSizeNormal"
+        android:id="@+id/edt_path_name"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/edittext_height"
+        android:layout_marginTop="@dimen/margin_between_widget"/>
+</LinearLayout>

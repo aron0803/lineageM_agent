@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@drawable/popupwindow_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/progress_hori_light" android:layout_width="fill_parent" android:layout_height="35.0sp">
+            <TextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:textSize="16.0dip" android:textStyle="bold" android:textColor="@android:color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/RewardTimeSettingHeader" android:layout_width="wrap_content" android:layout_height="35.0sp" android:text="Header" android:layout_weight="1.0" android:textAlignment="center" />
+            <View android:background="@color/botColorEditTextText" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+            <Button android:textColor="@color/colorPrimaryDark" android:id="@id/RewardTimeSettingSaveButton" android:paddingLeft="1.0dip" android:paddingTop="8.0sp" android:paddingRight="1.0dip" android:layout_width="wrap_content" android:layout_height="35.0sp" android:text="@string/bot_save_setting" android:drawableLeft="@drawable/floppyd" android:drawablePadding="0.0dip" android:layout_alignParentRight="true" style="?android:borderlessButtonStyle" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="2.0dip">
+            <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+        <com.google.android.flexbox.FlexboxLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignItems="center" app:flexWrap="wrap">
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎9點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="09:05" app:defaultValue="false" app:uniqueKey="領獎9點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎12點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:05" app:defaultValue="false" app:uniqueKey="領獎12點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎13點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="13:05" app:defaultValue="false" app:uniqueKey="領獎13點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎18點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="18:05" app:defaultValue="false" app:uniqueKey="領獎18點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎21點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="21:05" app:defaultValue="false" app:uniqueKey="領獎21點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎23點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="23:55" app:defaultValue="false" app:uniqueKey="領獎23點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎04點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="04:05" app:defaultValue="false" app:uniqueKey="領獎04點" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎05點" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="05:05" app:defaultValue="false" app:uniqueKey="領獎05點" style="?android:checkboxStyle" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0sp">
+            <View android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+        <com.google.android.flexbox.FlexboxLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignItems="center" app:flexWrap="wrap">
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/領獎自定義" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="指定時間" app:defaultValue="false" app:uniqueKey="領獎自定義" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.SpinnerEx android:entries="@array/小時列表" android:id="@id/領獎指定時間小時" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_margin="1.0dip" android:spinnerMode="dropdown" android:textAlignment="textStart" app:defaultIndex="0" app:dialogMode="true" app:uniqueKey="領獎指定時間小時" style="?android:spinnerStyle" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=":" />
+            <com.framework.starlib.control.SpinnerEx android:entries="@array/分鐘列表" android:id="@id/領獎指定時間分鐘" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_margin="1.0dip" android:spinnerMode="dropdown" android:textAlignment="textStart" app:defaultIndex="0" app:dialogMode="true" app:uniqueKey="領獎指定時間分鐘" style="?android:spinnerStyle" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0sp" android:layout_marginTop="1.0sp">
+            <View android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

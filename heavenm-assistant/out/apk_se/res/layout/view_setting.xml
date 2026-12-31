@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/botColorBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:auto="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/tabsContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.flyco.tablayout.SlidingTabLayout android:layout_gravity="fill_vertical" android:id="@android:id/tabs" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_toLeftOf="@android:id/button1" auto:tl_divider_color="@color/botColorTabSelected" auto:tl_indicator_color="@color/botColorTabSelected" auto:tl_tab_width="72.0dip" auto:tl_textSelectColor="@color/botColorTabSelected" auto:tl_textUnselectColor="@color/botColorTextSecondary" auto:tl_underline_color="@color/botColorTabSelected" auto:tl_underline_gravity="BOTTOM" auto:tl_underline_height="1.0dip" />
+        <Button android:id="@android:id/button1" android:background="@drawable/bg_button_container" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="@string/bot_save_setting" android:layout_alignParentRight="true" style="?android:borderlessButtonStyle" />
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@android:id/tabcontent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/tabsContainer" />
+    <ImageButton android:id="@id/btn_copy" android:background="@drawable/rounded_copy_button" android:padding="8.0dip" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="42.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/copy_all_24px" android:layout_below="@id/tabsContainer" android:layout_alignParentRight="true" android:alpha="0.6" />
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="@color/colorWhite" />
+                    <corners android:radius="1.0dip" />
+                    <padding android:left="1.0dip" android:top="1.0dip" android:right="0.0dip" android:bottom="1.0dip" />
+                    <stroke android:width="1.0dip" android:color="@color/color007Blue" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center|right" android:src="@mipmap/spinner_arrow" android:tint="@color/botColorAccent" />
+            </item>
+        </layer-list>
+    </item>
+</selector>

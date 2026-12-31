@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/panelLayout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:id="@id/launchBtn" android:background="@drawable/bg_button_floating" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginRight="6.0dip" android:minWidth="0.0dip" android:text="@string/btn_start" />
+            <Button android:id="@id/settingBtn" android:background="@drawable/bg_button_floating" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginRight="6.0dip" android:minWidth="0.0dip" android:text="@string/btn_settings" />
+        </LinearLayout>
+        <RelativeLayout android:clipChildren="false" android:layout_width="32.0dip" android:layout_height="53.0dip">
+            <ImageView android:id="@id/icon" android:layout_width="32.0dip" android:layout_height="53.0dip" />
+            <ImageView android:id="@id/iv_new_release" android:visibility="invisible" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/ic_new_release" android:tint="@android:color/holo_red_light" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="right" android:id="@id/pauseBtn" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="33.329987dip" android:layout_marginTop="6.0dip" />
+</LinearLayout>

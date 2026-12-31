@@ -1,0 +1,3 @@
+[LocalAuthServer] listening on :8765 mode=free
+[catchall] GET /probe
+[catchall] GET /probe

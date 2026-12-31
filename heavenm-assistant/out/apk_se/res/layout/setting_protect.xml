@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_protect_global" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_time" app:defaultValue="false" app:uniqueKey="回城休息" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="60" app:uniqueKey="回城休息時間" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_time_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_rest_when_changing_map" app:defaultValue="false" app:uniqueKey="回城休息切換地圖" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_replenish_when_escape" app:defaultValue="false" app:uniqueKey="回城逃跑補給" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_reset_time" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="回城逃跑重設" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="回城逃跑重設時間" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_reset_time_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_skill" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="逃生技能" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="50" app:uniqueKey="逃生技能血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_skill_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="逃生技能編號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_skill_cooldown" app:defaultValue="false" app:uniqueKey="逃生技能冷卻" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_change_schedule_when_death" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="死亡切換排程" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_reset_when_death" app:defaultValue="false" app:uniqueKey="死亡復活休息" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_escape_when_duel" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="紫名逃跑" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_monster_blacklist" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_monster_blacklist_teleport_list" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_monster_blacklist_teleport" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_monster_blacklist_hint" app:defaultText="" app:uniqueKey="怪物瞬移黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_monster_blacklist_teleport_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_monster_blacklist_read_nearly_monster" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_monster_blacklist_list" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_monster_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_monster_blacklist_hint" app:defaultText="" app:uniqueKey="怪物黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_monster_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_monster_blacklist_read_nearly_monster" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_monster_blacklist" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="怪物黑名單逃跑" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_monster_blacklist_action_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="怪物黑名單逃跑動作" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_monster_blacklist_range" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="怪物黑名單範圍" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="8" app:uniqueKey="怪物黑名單範圍步數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_monster_blacklist_range_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_monster_blacklist_attack_me_only" app:defaultValue="false" app:uniqueKey="怪物黑名單被攻擊" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_blacklist" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_player_blacklist" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_player_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_player_blacklist_hint" app:defaultText="" app:uniqueKey="玩家黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_player_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_player_read" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_player_blacklist_add_when_attack" app:defaultValue="false" app:uniqueKey="玩家黑名單攻擊加入" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_guild_blacklist" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_clan_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_guild_blacklist_hint" app:defaultText="" app:uniqueKey="血盟黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_clan_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_guild_read" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_guild_blacklist_include_hostile" app:defaultValue="true" app:uniqueKey="血盟黑名單包括敵盟" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_urgent_blacklist" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_urgent_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_player_blacklist_hint" app:defaultText="" app:uniqueKey="隱斗黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_urgent_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_player_read" />
+            <TextView android:textColor="@color/botColorTextHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_urgent_blacklist_desc" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counter_attack_blacklist" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_counter_attack_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_player_blacklist_hint" app:defaultText="" app:uniqueKey="反擊黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_counter_attack_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_player_read" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_ignore_whitelist" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_ignore_whitelist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_player_blacklist_hint" app:defaultText="" app:uniqueKey="無視白名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_ignore_whitelist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_player_read" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counter_attack_guild_blacklist" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_counter_attack_guild_blacklist" android:tag="blacklist" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" android:hint="@string/protect_guild_blacklist_hint" app:defaultText="" app:uniqueKey="血盟反擊黑名單" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_counter_attack_guild_blacklist_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_guild_read" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counter_attack_no_guild_player" app:defaultValue="false" app:uniqueKey="無血盟反擊" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_escape_while_hunting" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_hostile" app:defaultValue="false" app:uniqueKey="敵盟逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="敵盟逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_hostile_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="敵盟逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_hostile_2" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_guild_blacklist" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="血盟黑名單逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="血盟黑名單逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_guild_blacklist_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="血盟黑名單逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_guild_blacklist_2" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_player_blacklist" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="玩家黑名單逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="玩家黑名單逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_player_blacklist_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="玩家黑名單逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_player_blacklist_2" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_wild_map" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="野外掛機逃跑動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_teleportable_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="瞬移地監逃跑動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_other_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_other_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="其他地監逃跑動作" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_in_place_schedule" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="原地掛機逃跑動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_guild_quest" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_guild_quest_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="血盟任務逃跑動作" />
+            </LinearLayout>
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_react_attack" app:uniqueKey="掛機反擊" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_wild_map" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="野外掛機反擊動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_teleportable_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="瞬移地監反擊動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_other_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_other_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="其他地監反擊動作" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_in_place_schedule" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="原地掛機反擊動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_guild_quest" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_guild_quest_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="血盟任務反擊動作" />
+            </LinearLayout>
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        </LinearLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_escape_while_pathfinding" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_hostile" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="尋路敵盟逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="尋路敵盟逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_hostile_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="尋路敵盟逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_hostile_2" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_guild_blacklist" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="尋路血盟黑名單逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="尋路血盟黑名單逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_guild_blacklist_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="尋路血盟黑名單逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_guild_blacklist_2" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_player_blacklist" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="尋路玩家黑名單逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="20" app:uniqueKey="尋路玩家黑名單逃跑距離" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_player_blacklist_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="尋路玩家黑名單逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_escape_move_player_blacklist_2" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_wild_map" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="野外掛機尋路逃跑動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_teleportable_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="瞬移地監尋路逃跑動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_other_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_other_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="其他地監尋路逃跑動作" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_in_place_schedule" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_escape_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="原地掛機尋路逃跑動作" />
+            </LinearLayout>
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="2.0" />
+        </LinearLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_react_move_attack" app:uniqueKey="尋路反擊" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_wild_map" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="野外掛機尋路反擊動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_teleportable_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="瞬移地監尋路反擊動作" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/protect_from_other_dungeon" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_other_action_list" android:layout_width="0.0dip" android:layout_height="@dimen/edittext_height" android:layout_weight="1.0" app:defaultIndex="0" app:uniqueKey="其他地監尋路反擊動作" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_from_in_place_schedule" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_react_teleportable_action_list" android:layout_width="fill_parent" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="原地掛機尋路反擊動作" />
+            </LinearLayout>
+            <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="2.0" />
+        </LinearLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_advance_blacklist" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.lineagem.botv3.view.AdvanceBlacklistViewEx android:id="@id/lsv_advance_blacklist" android:tag="blacklist" android:layout_width="fill_parent" android:layout_height="wrap_content" app:uniqueKey="進階黑名單列表" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_advance_blacklist_add" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/protect_advance_blacklist_add" app:layout_wrapBefore="true" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_counter_attack" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_range" app:defaultValue="false" app:uniqueKey="反擊距離" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊距離格數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_range_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_timeout" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊超時" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="60" app:uniqueKey="反擊超時時間" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_timeout_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_counterattack_timeout_action_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊超時動作" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_hp" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊血量不足" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊血量不足血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_hp_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_counterattack_hp_action_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊血量不足動作" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_escape_from_multiple_attackers" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊人數逃跑" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="3" app:uniqueKey="反擊人數逃跑人數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_escape_from_multiple_attackers_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_counterattack_hp_action_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊人數逃跑動作" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_equip_set" app:defaultValue="false" app:uniqueKey="反擊鎖定裝備組" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_equip_set_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊鎖定裝備組編號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_equip" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊鎖定裝備" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_lock_equip" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:minHeight="@dimen/edittext_height" app:defaultText="" app:uniqueKey="反擊鎖定裝備列表" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_lock_equip_read" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/normal_lock_equip_read" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_speed_3x" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊龍之珍珠" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_battle_scroll" app:defaultValue="false" app:uniqueKey="反擊戰鬥卷軸" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_defense_scroll" app:defaultValue="false" app:uniqueKey="反擊防禦強化卷軸" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_blessing_of_top" app:defaultValue="false" app:uniqueKey="反擊頂級庇護" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_balrog_eyes" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊炎魔的庇護" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_eye_of_antaras" app:defaultValue="false" app:uniqueKey="反擊地龍的魔眼" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_eye_of_valakas" app:defaultValue="false" app:uniqueKey="反擊火龍的魔眼" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_eye_of_lindvior" app:defaultValue="false" app:uniqueKey="反擊風龍的魔眼" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_eye_of_fafurion" app:defaultValue="false" app:uniqueKey="反擊水龍的魔眼" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_hp_potion" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊紅水" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊紅水血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_hp_potion_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_hp_large_potion" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊橘水" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊橘水血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_hp_large_potion_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_counterattack_hp_super_potion" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊白水" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊白水血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_counterattack_hp_super_potion_1" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊補血技能一" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊補血技能血量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊補血技能魔量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_heal_2" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="0" app:uniqueKey="反擊補血技能秒數一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_heal_3" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/heal_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊補血技能編號一" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊補血技能二" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊補血技能血量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊補血技能魔量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_heal_2" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="0" app:uniqueKey="反擊補血技能秒數二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_heal_3" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/heal_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊補血技能編號二" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊回魔技能一" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊回魔技能魔量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊回魔技能血量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_2" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="0" app:uniqueKey="反擊回魔技能秒數一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_3" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_mp_recover_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊回魔技能編號一" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊回魔技能二" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊回魔技能魔量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="反擊回魔技能血量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_2" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="0" app:uniqueKey="反擊回魔技能秒數二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_mp_recover_3" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_mp_recover_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊回魔技能編號二" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_enchant_status" app:defaultValue="false" app:uniqueKey="反擊附魔強化" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊附魔強化血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_enchant_status_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_hp_enchant_status_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊附魔強化類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_magic_shield" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊魔法屏障" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊魔法屏障血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_magic_shield_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/protect_hp_magic_shield_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊魔法屏障類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_enchant_weapon" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊附魔武器" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="反擊附魔武器血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/protect_hp_enchant_weapon_1" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_knight_advance_skill" app:defaultValue="false" app:uniqueKey="反擊騎士專家技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_godthunder_advance_skill" app:defaultValue="false" app:uniqueKey="反擊雷神進階技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_berserker_advance_skill" app:defaultValue="false" app:uniqueKey="反擊龍鬥士連續技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_reaper_advance_skill" app:defaultValue="false" app:uniqueKey="反擊死神連續技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_spellblade_advance_skill" app:defaultValue="false" app:uniqueKey="反擊魔劍士連續技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protect_knight_clear" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊騎士淨化" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_skilltree" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_skill_tree_zillian" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊血量守護星" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="50" app:uniqueKey="反擊血量守護星血量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/normal_skill_tree_zillian_1" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_skill_tree_zillian_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊血量守護星技能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_skilltree_zoewoo" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊守護星宙斯" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_lock_skilltree_zoewoo_list" android:layout_width="150.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊守護星宙斯類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_skilltree_atune" app:defaultValue="false" app:uniqueKey="反擊守護星阿頓" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_lock_skilltree_atune_list" android:layout_width="150.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊守護星阿頓類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_skilltree_crister" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊守護星格立特" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_lock_skilltree_crister_list" android:layout_width="150.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊守護星格立特類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_skilltree_ecilote" app:defaultValue="false" app:uniqueKey="反擊守護星依詩蒂" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_lock_skilltree_ecilote_list" android:layout_width="150.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊守護星依詩蒂類型" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/normal_lock_skilltree_kerenis" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="反擊守護星塞尼斯" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/normal_lock_skilltree_kerenis_list" android:layout_width="150.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="反擊守護星塞尼斯類型" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_buff_skill" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.lineagem.botv3.view.ExpandableBuffSkillViewEx android:id="@id/xsv_buff_skill_list" android:layout_width="fill_parent" android:layout_height="wrap_content" app:uniqueKey="反擊BUFF技能列表" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_buff_skill_list_add" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/normal_buff_skill_add" app:layout_wrapBefore="true" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_counter_attack_skill" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.lineagem.botv3.view.ExpandableSkillViewEx android:id="@id/xsv_skill_list" android:layout_width="fill_parent" android:layout_height="wrap_content" app:uniqueKey="反擊技能列表" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_skill_list_add" android:paddingLeft="6.0dip" android:paddingRight="6.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/normal_attack_skill_add" app:layout_wrapBefore="true" />
+        </com.google.android.flexbox.FlexboxLayout>
+    </LinearLayout>
+</ScrollView>

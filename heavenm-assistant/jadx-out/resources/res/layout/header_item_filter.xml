@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="6dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textStyle="bold"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/popup_item_filter_label_item_name"
+        android:layout_weight="1"/>
+    <TextView
+        android:textStyle="bold"
+        android:gravity="center_horizontal"
+        android:layout_width="250px"
+        android:layout_height="wrap_content"
+        android:text="@string/popup_item_filter_label_reserve_amount"/>
+    <TextView
+        android:textStyle="bold"
+        android:gravity="center_horizontal"
+        android:layout_width="150px"
+        android:layout_height="wrap_content"
+        android:text="@string/popup_item_filter_label_delete"/>
+</LinearLayout>

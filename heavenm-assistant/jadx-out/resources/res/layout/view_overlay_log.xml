@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="#90000000"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="1920"
+    android:minHeight="30dp">
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="681"/>
+    <TextView
+        android:textSize="10dp"
+        android:textColor="#eeeeee"
+        android:gravity="center"
+        android:id="@+id/tv_log"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="671"/>
+    <TextView
+        android:textSize="10dp"
+        android:textColor="#eeeeee"
+        android:gravity="center"
+        android:id="@+id/tv_stat"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="568"/>
+</LinearLayout>

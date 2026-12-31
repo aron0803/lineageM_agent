@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_backup" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_backup_name" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_backup_name" android:layout_width="200.0dip" android:layout_height="wrap_content" android:minHeight="@dimen/edittext_height" app:defaultText="" app:uniqueKey="備份名稱" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_save_setting" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/global_backup_save" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_restore_setting" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/global_backup_restore" />
+            <View android:background="@color/botColorDivider" android:layout_width="1.0px" android:layout_height="@dimen/button_height" android:layout_marginLeft="@dimen/margin_between_widget" android:layout_marginRight="@dimen/margin_between_widget" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_batch_setting" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/global_batch_backup" />
+        </LinearLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_record_path" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_record_path" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/global_record_path_start" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_edit_path_name" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginLeft="@dimen/margin_between_widget" android:text="@string/global_edit_path_name" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_general" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_initial_action" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_initial_action_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="啟動操作" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_login_server" app:defaultValue="false" app:uniqueKey="自動登入伺服器" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_login_server_list" android:layout_width="160.0dip" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="自動登入伺服器編號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_login" app:defaultValue="true" app:layout_wrapBefore="true" app:uniqueKey="自動登入角色" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_login_character" android:layout_width="160.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:uniqueKey="自動登入角色名稱" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_world_character_list" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/global_login_read_character_list" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_restart_when_queueing_timeout" app:defaultValue="true" app:layout_wrapBefore="true" app:uniqueKey="登入排隊超時重啟" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_script_speed" app:defaultValue="false" app:uniqueKey="檢測速度" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_script_speed_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="1" app:uniqueKey="檢測速度選項" />
+            <androidx.appcompat.widget.AppCompatCheckBox android:enabled="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/global_restart_game_when_low_memory" app:layout_wrapBefore="true" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_restart_game_when_low_memory_back_city" app:defaultValue="true" app:uniqueKey="記憶體不足重啟遊戲回城" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_detect_range_time" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="掛機範圍檢測頻率" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="掛機範圍檢測頻率秒數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_detect_range_time_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_daily_event_reset_time" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="每日操作重置" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/hour_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="5" app:uniqueKey="每日操作重置小時" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text=":" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/minute_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="6.0dip" app:defaultIndex="1" app:uniqueKey="每日操作重置分鐘" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_daily_event_after_reset" app:defaultValue="false" app:uniqueKey="跳過每日操作" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_daily_event_reset_to_village" app:defaultValue="true" app:uniqueKey="每日操作重置回城" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_mp_teleport_skill" app:uniqueKey="瞬移技能" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="10" app:uniqueKey="瞬移技能魔量" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_mp_teleport_skill_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_teleport_to_npc" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="NPC移動功能" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_dragon_jade" app:defaultValue="true" app:layout_wrapBefore="true" app:uniqueKey="龍之龍玉" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_left_amount" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="智能補充葉子" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginLeft="@dimen/margin_between_widget" app:defaultText="200" app:uniqueKey="智能補充葉子數量" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_dragon_potion" app:defaultValue="true" app:uniqueKey="龍之聖水" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_use_auto_potion_ex" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="內建橘水" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_use_auto_potion_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="內建藥水類型" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_use_auto_potion_ex_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_live_mode" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="實況直播模式" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_target_hp_bar" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="目標血條" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_show_hp_reduced" app:defaultValue="false" app:uniqueKey="人物扣血" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_hide_magic_doll" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="隱藏魔法娃娃" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_hide_appellation" app:defaultValue="false" app:uniqueKey="隱藏稱號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_hide_spell_sprite" app:defaultValue="false" app:uniqueKey="隱藏技能特效" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_hide_particles" app:defaultValue="false" app:uniqueKey="隱藏粒子特效" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_hide_particles_option" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="隱藏粒子特效數量" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_lock_daylight" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="鎖定白天" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_optimize_fish_catching" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="優化釣魚" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_fishing_big_fish_pull" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="釣魚自動拉杆" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_fishing_size_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="釣魚自動拉杆大小" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_fishing_auto_pull" app:uniqueKey="釣魚拉杆" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="50.0" app:uniqueKey="釣魚拉杆大小" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_fishing_auto_pull_1" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_fishing_big_fish_pull_notice" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_replenish_before_changing_schedule" app:defaultValue="false" app:uniqueKey="切換地圖補給" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_filter" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_slime" app:defaultValue="false" app:uniqueKey="優先攻擊史萊姆" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_tower_of_insolence_monitor" app:defaultValue="false" app:uniqueKey="優先攻擊傲慢之塔監視者" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_tower_of_insolence_top_level_stone" app:defaultValue="false" app:uniqueKey="優先攻擊傲慢之塔頂樓石板" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_tower_of_insolence_top_level_boss" app:defaultValue="false" app:uniqueKey="優先攻擊傲慢之塔頂樓隱藏首領" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_dream_island_king_of_elf" app:defaultValue="false" app:uniqueKey="優先攻擊夢幻之島雲精靈王" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_lastavard_defeated_soldiers" app:defaultValue="false" app:uniqueKey="優先攻擊存活的黑暗妖精敗兵" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_dark_magic_test_object" app:defaultValue="false" app:uniqueKey="優先攻擊被遺棄的黑魔法實驗體" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_pirate_island_elite_monster" app:defaultValue="false" app:uniqueKey="優先攻擊海賊島精銳怪物" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/global_nightmare_island_boss" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="優先攻擊夢魘之島四屬性首領" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_nightmare_island_unicorn" app:defaultValue="false" app:uniqueKey="優先攻擊夢魘之島惡夢的獨角獸" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/global_nightmare_island_unicorn_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="優先攻擊夢魘之島惡夢的獨角獸技能" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:tag="monsterFilter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_monster_filter" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="怪物過濾" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_monster_filter_setting" android:layout_width="64.0dip" android:layout_height="32.0dip" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_monster_filter_setting" />
+            <com.gamebot.sdk.view.CheckBoxEx android:tag="itemFilter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/global_item_filter" app:defaultValue="false" app:uniqueKey="道具過濾" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_item_filter_setting" android:layout_width="64.0dip" android:layout_height="32.0dip" android:text="@string/global_item_filter_setting" />
+        </com.google.android.flexbox.FlexboxLayout>
+    </LinearLayout>
+</ScrollView>

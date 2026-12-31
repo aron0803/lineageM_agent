@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn1" android:layout_width="35.0sp" android:layout_height="25.0sp" android:text="生效" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn8" android:layout_width="wrap_content" android:layout_height="25.0sp" android:text="" android:layout_weight="4.0" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn9" android:layout_width="wrap_content" android:layout_height="25.0sp" android:text="" android:layout_weight="4.0" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn2" android:layout_width="0.0sp" android:layout_height="0.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn3" android:layout_width="0.0sp" android:layout_height="0.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn4" android:layout_width="0.0sp" android:layout_height="0.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn5" android:layout_width="0.0sp" android:layout_height="0.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fColumnUpPos" android:layout_width="30.0sp" android:layout_height="30.0sp" android:layout_marginRight="3.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/fListColumn6" android:layout_width="60.0sp" android:layout_height="35.0sp" android:text="" android:textAlignment="center" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fColumnDelete" android:layout_width="25.0sp" android:layout_height="25.0sp" android:layout_marginLeft="2.0sp" android:text="" android:textAlignment="center" />
+    <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="1.0sp" android:layout_height="fill_parent" />
+    <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/fListColumn7" android:layout_width="0.0sp" android:layout_height="25.0sp" android:text="" android:textAlignment="center" />
+</LinearLayout>

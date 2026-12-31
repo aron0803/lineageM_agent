@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="#ee444444" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_enabled" android:layout_width="32.0dip" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_map_type" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:id="@id/tv_map" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="2.0" />
+        <TextView android:gravity="center" android:id="@id/tv_hunting_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.5" />
+        <TextView android:gravity="center" android:id="@id/tv_schedule_duration" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_sunday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_monday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_tuesday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_wednesday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_thursday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_friday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/chk_week_saturday" android:layout_width="30.0dip" android:layout_height="wrap_content" />
+        <View android:layout_width="20.0dip" android:layout_height="1.0dip" />
+        <Button android:id="@id/btn_setting" android:layout_width="60.0dip" android:layout_height="@dimen/button_height" android:text="@string/schedule_item_config" />
+        <View android:background="@color/colorSecondary" android:layout_width="1.0dip" android:layout_height="28.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="2.0dip" />
+        <Button android:id="@id/btn_context_menu" android:background="@drawable/bg_arrow_button" android:layout_width="18.0dip" android:layout_height="@dimen/button_height" android:layout_marginRight="6.0dip" />
+    </LinearLayout>
+</LinearLayout>

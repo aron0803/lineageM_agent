@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_mode" app:defaultValue="false" app:uniqueKey="組隊模式" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_mode_list" android:id="@id/spn_party_mode" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="組隊模式角色" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_quit_when_not_implementing" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊自動離隊" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_counter_attack_for_member" app:defaultValue="false" app:uniqueKey="組隊集火反擊" />
+        </com.google.android.flexbox.FlexboxLayout>
+        <LinearLayout android:orientation="vertical" android:tag="partyLeader" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_leader_mode" />
+            <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_leader_create_party" app:defaultValue="false" app:uniqueKey="隊長創建隊伍" />
+                <com.gamebot.sdk.view.EditTextEx android:layout_width="300.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" android:hint="@string/party_leader_create_party_hint" app:uniqueKey="隊長創建隊伍隊員名單" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_leader_item_distribution_mode" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_leader_item_distribution_mode_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="隊長創建隊伍道具分配模式" />
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_leader_mark_attack_target" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="隊長標記集火目標" />
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_leader_stop_when_member_not_enough" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="隊長人數不足停止掛機" />
+                <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="2" app:uniqueKey="隊長人數不足停止掛機人數" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_leader_stop_when_member_not_enough_1" />
+            </com.google.android.flexbox.FlexboxLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:tag="partyMember" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.lineagem.botv3.view.TitleView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/title_member_mode" />
+            <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_following_mode" />
+                <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_member_following_mode_list" android:id="@id/spn_party_member_following_mode" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="隊員跟隨模式" />
+            </com.google.android.flexbox.FlexboxLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_party_member_ex_config" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+                <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+                    <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_pick_item" app:defaultValue="false" app:uniqueKey="隊員撿物" />
+                    <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_counter_attack" app:defaultValue="false" app:uniqueKey="隊員主動怪物反擊" />
+                </com.google.android.flexbox.FlexboxLayout>
+            </LinearLayout>
+            <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_accept_invite" app:defaultValue="false" app:uniqueKey="隊員接受組隊" />
+                <com.gamebot.sdk.view.EditTextEx android:layout_width="300.0dip" android:layout_height="@dimen/edittext_height" app:uniqueKey="隊員接受組隊隊長名稱" />
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_stop_hunting_when_leader_not_nearby" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="隊員等待隊長停止掛機" />
+                <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_member_only_use_skill_to_leader" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="隊員只向隊長施放技能" />
+            </com.google.android.flexbox.FlexboxLayout>
+        </LinearLayout>
+        <View android:background="@color/botColorDivider" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <com.google.android.flexbox.FlexboxLayout android:padding="@dimen/global_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="center" app:flexWrap="wrap">
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_poison_potion" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊解毒" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_poison_potion_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="組隊解毒編號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_petrified_potion" app:defaultValue="false" app:uniqueKey="組隊解石化" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_petrified_potion_skill_list" android:layout_width="wrap_content" android:layout_height="@dimen/edittext_height" app:defaultIndex="0" app:uniqueKey="組隊解石化編號" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊補血技能一" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="組隊補血技能魔量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="組隊補血技能血量一" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_2" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_heal_skill_list" android:layout_width="100.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="組隊補血技能編號一" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_party_heal_target_1" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:uniqueKey="組隊補血技能目標一" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_party_heal_target_read_1" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/party_heal_select_member" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊補血技能二" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="組隊補血技能魔量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="組隊補血技能血量二" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_2" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_heal_skill_list" android:layout_width="100.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="組隊補血技能編號二" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_party_heal_target_2" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:uniqueKey="組隊補血技能目標二" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_party_heal_target_read_2" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/party_heal_select_member" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊補血技能三" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="組隊補血技能魔量三" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="組隊補血技能血量三" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_2" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_heal_skill_list" android:layout_width="100.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="組隊補血技能編號三" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_party_heal_target_3" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:uniqueKey="組隊補血技能目標三" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_party_heal_target_read_3" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/party_heal_select_member" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊補血技能四" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="組隊補血技能魔量四" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="組隊補血技能血量四" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_2" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_heal_skill_list" android:layout_width="100.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="組隊補血技能編號四" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_party_heal_target_4" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:uniqueKey="組隊補血技能目標四" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_party_heal_target_read_4" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/party_heal_select_member" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊補血技能五" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="30" app:uniqueKey="組隊補血技能魔量五" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_1" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="70" app:uniqueKey="組隊補血技能血量五" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_heal_2" />
+            <com.gamebot.sdk.view.SpinnerEx android:entries="@array/party_heal_skill_list" android:layout_width="100.0dip" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultIndex="0" app:uniqueKey="組隊補血技能編號五" />
+            <com.gamebot.sdk.view.EditTextEx android:id="@id/edt_party_heal_target_5" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" app:uniqueKey="組隊補血技能目標五" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_party_heal_target_read_5" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:text="@string/party_heal_select_member" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_haste" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊加速術" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="50" app:uniqueKey="組隊加速術秒數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_haste_1" />
+            <com.gamebot.sdk.view.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/margin_between_widget" android:text="@string/party_enchant_status" app:defaultValue="false" app:layout_wrapBefore="true" app:uniqueKey="組隊附魔強化" />
+            <com.gamebot.sdk.view.EditTextEx android:layout_width="@dimen/edittext_width" android:layout_height="@dimen/edittext_height" android:layout_marginRight="@dimen/margin_between_widget" app:defaultText="50" app:uniqueKey="組隊附魔強化秒數" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party_enchant_status_1" />
+        </com.google.android.flexbox.FlexboxLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dfv="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/monk_relative_root" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="end|center" android:id="@id/combineskill1" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="10.0sp" android:src="@mipmap/skill001" android:scaleType="center" />
+    </RelativeLayout>
+</FrameLayout>

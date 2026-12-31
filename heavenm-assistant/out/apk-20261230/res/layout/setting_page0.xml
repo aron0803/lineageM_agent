@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <LinearLayout android:gravity="center_vertical" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="20.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="驗證" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="20.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:gravity="end" android:id="@id/VersionLabel" android:background="@color/colorlightgrey" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="版本：20200523" android:layout_weight="1.0" android:layout_alignParentRight="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.framework.starlib.control.CheckBoxEx android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用代理伺服器" app:defaultValue="false" app:uniqueKey="使用代理伺服器" style="?android:checkboxStyle" />
+            <com.framework.starlib.control.SpinnerEx android:entries="@array/代理伺服器線路列表" android:id="@id/代理伺服器線路設定" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_margin="5.0dip" android:spinnerMode="dropdown" app:defaultIndex="0" app:dialogMode="true" app:uniqueKey="代理伺服器線路設定" style="?android:spinnerStyle" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 驗證碼：" android:layout_alignParentLeft="true" />
+            <com.framework.starlib.control.EditTextEx android:id="@id/验证码" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip" android:hint="驗證碼" app:defaultText="" app:uniqueKey="验证码" style="?android:editTextStyle" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="                      (注:一個驗證碼不能多個帳號同時在線)" android:layout_alignParentLeft="true" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="啟動腳本:" android:layout_alignParentLeft="true" />
+        <com.framework.starlib.control.CheckBoxEx android:id="@id/音量鍵啟動關閉特工" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="音量鍵(-)啟動關閉特工" app:defaultValue="true" app:uniqueKey="音量鍵啟動關閉特工" style="?android:checkboxStyle" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="恢復/備份設定" android:layout_alignParentLeft="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="備份設定: " android:layout_alignParentLeft="true" android:textAlignment="center" />
+            <com.framework.starlib.control.EditTextEx android:id="@id/备份设定名称" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:minWidth="80.0sp" android:hint="備份設定名稱" android:layout_weight="1.0" app:defaultText="" app:uniqueKey="备份设定名称" style="?android:editTextStyle" />
+            <Button android:id="@id/备份设定Button" android:layout_width="wrap_content" android:layout_height="35.0sp" android:text="備份設定" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="1.0dip">
+            <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="恢復設定: " android:layout_alignParentLeft="true" android:textAlignment="center" />
+            <com.framework.starlib.control.SpinnerEx android:id="@id/恢复备份位置" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_margin="1.0dip" android:hint="恢复备份位置" android:popupBackground="@color/colorWhite" android:layout_weight="1.0" android:spinnerMode="dropdown" android:textAlignment="textStart" app:dialogMode="true" app:uniqueKey="恢复备份位置" />
+            <Button android:id="@id/刪除备份Button" android:background="@drawable/rubbish" android:layout_width="26.0sp" android:layout_height="34.0sp" android:layout_marginRight="2.0sp" />
+            <Button android:id="@id/恢复备份Button" android:layout_width="wrap_content" android:layout_height="35.0sp" android:text="恢復設定" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.framework.starlib.control.CheckBoxEx android:id="@id/恢復驗證碼" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Setting_恢復驗證碼" app:defaultValue="false" app:uniqueKey="恢復驗證碼" style="?android:checkboxStyle" />
+            <Button android:id="@id/新号" android:layout_width="wrap_content" android:layout_height="35.0sp" android:layout_marginLeft="5.0sp" android:text="按此全新設定" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:id="@id/VersionLabel4" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="重置 簽到紀錄/魔法娃娃探險時間/背包格數" android:layout_alignParentLeft="true" />
+        <Button android:id="@id/清除日常紀錄Button" android:layout_width="wrap_content" android:layout_height="35.0sp" android:layout_marginLeft="10.0dip" android:text="按此 清除日常紀錄" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:id="@id/VersionLabel2" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="聯系特工" android:layout_alignParentLeft="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="3.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="官網：ai.igcps.com" android:layout_alignParentLeft="true" />
+        </LinearLayout>
+        <TextView android:textSize="15.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ群：680291581" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="15.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="15.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="當前版本非最終功能,更多功能持續添加中,敬請期待!" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="支援雲手機" android:layout_alignParentLeft="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="支持口袋雲手機掛機,不需要自己手機root和越獄,IOS和安卓都可以使用。掛機時自己手機可以做任何事情,甚至關機都不影響雲手機24H在線掛機,不耗電,不消耗記憶體,拒絕手機卡頓發燙!" android:layout_alignParentLeft="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="口袋雲官網:www.pockm.com" android:layout_alignParentLeft="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/colorRed" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="(強烈推薦單開用戶使用,雲手機的費用比電腦開模擬器掛機產生的電費更低)" android:layout_alignParentLeft="true" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="模擬器設定" android:layout_alignParentLeft="true" />
+        <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="left" android:id="@id/imageView" android:layout_width="350.0sp" android:layout_height="280.0sp" android:src="@drawable/settingpreference" android:layout_weight="1.0" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/FullBlack" android:ellipsize="end" android:background="@color/colorlightgrey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/Setting_雲備份" android:layout_alignParentLeft="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Setting_儲存備份" android:layout_weight="1.0" android:layout_alignParentLeft="true" android:textAlignment="viewStart" />
+            <Button android:id="@id/儲存雲備份Button" android:layout_width="wrap_content" android:layout_height="40.0sp" android:text="@string/Setting_儲存雲備份" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Setting_提取碼" android:layout_alignParentLeft="true" android:textAlignment="center" />
+            <com.framework.starlib.control.EditTextEx android:id="@id/雲備份提取碼" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:minWidth="200.0sp" android:hint="@string/Setting_雲備份提取碼" android:layout_weight="1.0" app:defaultText="" app:uniqueKey="雲備份提取碼" style="?android:editTextStyle" />
+            <Button android:id="@id/讀取雲備份Button" android:layout_width="wrap_content" android:layout_height="40.0sp" android:text="@string/Setting_讀取雲備份Button" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="1.0dip">
+            <View android:gravity="center_vertical" android:background="@android:color/darker_gray" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+          xmlns:android="http://schemas.android.com/apk/res/android" />
+    </LinearLayout>
+</ScrollView>

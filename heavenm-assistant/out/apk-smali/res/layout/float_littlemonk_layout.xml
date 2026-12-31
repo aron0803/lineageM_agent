@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dfv="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/monk_relative_root" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:textColor="@color/colorWhite" android:layout_gravity="end|center" android:id="@id/RedDotFloat" android:background="@drawable/redcircle" android:visibility="gone" android:layout_width="10.0sp" android:layout_height="10.0sp" android:layout_marginBottom="3.0sp" android:hint="" android:layout_alignRight="@id/MainIcon" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/FunctionPanelLayout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0sp" android:layout_below="@id/RedDotFloat">
+            <Button android:layout_gravity="center" android:id="@id/Runbutton" android:background="@drawable/bg_button_window" android:layout_width="50.0sp" android:layout_height="30.0sp" android:layout_marginRight="3.0sp" android:text="開始" />
+            <Button android:layout_gravity="center" android:id="@id/SettingButton" android:background="@drawable/bg_button_window" android:layout_width="50.0sp" android:layout_height="30.0sp" android:layout_marginRight="5.0sp" android:text="設置" android:layout_toRightOf="@id/Runbutton" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="end|center" android:id="@id/MainIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_floating_size" android:scaleType="center" android:layout_toRightOf="@id/FunctionPanelLayout" android:layout_below="@id/RedDotFloat" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/float_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0sp" android:src="@mipmap/btn_pause" android:scaleType="center" android:layout_below="@id/MainIcon" android:layout_alignRight="@id/MainIcon" />
+    </RelativeLayout>
+</FrameLayout>

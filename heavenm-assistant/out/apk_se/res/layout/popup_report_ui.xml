@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/botColorBackground" android:padding="@dimen/popup_margin" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:gravity="top" android:id="@id/edt_report_ui" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_report_ui_read" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="0.0dip" android:text="讀取" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_report_ui_decode" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="0.0dip" android:text="解密" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_report_ui_save" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="0.0dip" android:text="存檔" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_report_ui_copy" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:layout_marginRight="@dimen/margin_between_widget" android:minWidth="0.0dip" android:text="複製" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/btn_report_ui_close" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="@dimen/button_height" android:minWidth="0.0dip" android:text="關閉" />
+    </LinearLayout>
+</RelativeLayout>

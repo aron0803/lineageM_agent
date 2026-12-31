@@ -1,0 +1,5737 @@
+[
+    {
+        "ID": 59912,
+        "Type": "Move",
+        "MapID": 12342,
+        "Pos": [32766, 32856]
+    },
+    {
+        "ID": 60971,
+        "Type": "Move",
+        "MapID": 12342,
+        "Pos": [32766, 32839]
+    },
+    {
+        "ID": 59922,
+        "Type": "Fight",
+        "MapID": 12342,
+        "Pos": [32766, 32837]
+    },
+    {
+        "ID": 59932,
+        "Type": "Npc",
+        "MapID": 12311,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 59942,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 59952,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 59962,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 59972,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 60052,
+        "Type": "Teleport",
+        "MapID": 12352
+    },
+    {
+        "ID": 59982,
+        "Type": "Npc",
+        "MapID": 12352,
+        "Pos": [32674, 32804],
+        "NpcName": "巴拉卡斯"
+    },
+    {
+        "ID": 59992,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 60002,
+        "Type": "Auto",
+        "MapID": 7783
+    },
+    {
+        "ID": 60062,
+        "Type": "Teleport",
+        "MapID": 7783
+    },
+    {
+        "ID": 60012,
+        "Type": "Auto",
+        "MapID": 5140
+    },
+    {
+        "ID": 60022,
+        "Type": "Auto",
+        "MapID": 12174
+    },
+    {
+        "ID": 60961,
+        "Type": "Teleport",
+        "MapID": 12322
+    },
+    {
+        "ID": 60032,
+        "Type": "Auto",
+        "MapID": 12322
+    },
+    {
+        "ID": 60072,
+        "Type": "Teleport",
+        "MapID": 12362
+    },
+    {
+        "ID": 60042,
+        "Type": "Auto",
+        "MapID": 12362
+    },
+    {
+        "ID": 9811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33362, 32335],
+        "NpcName": "精靈公主"
+    },
+    {
+        "ID": 9821,
+        "Type": "Npc",
+        "MapID": 17,
+        "Pos": [32718, 32789],
+        "NpcName": "娜魯帕"
+    },
+    {
+        "ID": 9831,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9841,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9851,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9861,
+        "Type": "Npc",
+        "MapID": 17,
+        "Pos": [32718, 32789],
+        "NpcName": "娜魯帕"
+    },
+    {
+        "ID": 9871,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9881,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9891,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9901,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33362, 32335],
+        "NpcName": "精靈公主"
+    },
+    {
+        "ID": 9911,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33362, 32335],
+        "NpcName": "精靈公主"
+    },
+    {
+        "ID": 9921,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 310
+    },
+    {
+        "ID": 10191,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 9931,
+        "Type": "Auto",
+        "MapID": 19
+    },
+    {
+        "ID": 10201,
+        "Type": "Auto",
+        "MapID": 19
+    },
+    {
+        "ID": 9941,
+        "Type": "Auto",
+        "MapID": 20
+    },
+    {
+        "ID": 10211,
+        "Type": "Auto",
+        "MapID": 20
+    },
+    {
+        "ID": 9951,
+        "Type": "Auto",
+        "MapID": 21
+    },
+    {
+        "ID": 10221,
+        "Type": "Auto",
+        "MapID": 21
+    },
+    {
+        "ID": 9961,
+        "Type": "Npc",
+        "MapID": 21,
+        "Pos": [32850, 32795],
+        "NpcName": "優利亞"
+    },
+    {
+        "ID": 9971,
+        "Type": "Item",
+        "MapID": 21,
+        "ItemID": 239
+    },
+    {
+        "ID": 9981,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33362, 32335],
+        "NpcName": "精靈公主"
+    },
+    {
+        "ID": 10231,
+        "Type": "Auto",
+        "MapID": 21
+    },
+    {
+        "ID": 9991,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32732, 32451],
+        "NpcName": "歐斯"
+    },
+    {
+        "ID": 10001,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 10011,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 10021,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 10031,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 10041,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32732, 32451],
+        "NpcName": "歐斯"
+    },
+    {
+        "ID": 236,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32366, 32760],
+        "NpcName": "古羅武"
+    },
+    {
+        "ID": 237,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32424, 32759],
+        "NpcName": "伊貝卡"
+    },
+    {
+        "ID": 238,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32478, 32715],
+        "NpcName": "夏崙"
+    },
+    {
+        "ID": 239,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 240,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 241,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 244,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32424, 32759],
+        "NpcName": "伊貝卡"
+    },
+    {
+        "ID": 245,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32444, 32777],
+        "NpcName": "依詩蒂"
+    },
+    {
+        "ID": 246,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32584, 32700],
+        "NpcName": "瑪利"
+    },
+    {
+        "ID": 247,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 248,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 249,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32586, 32700],
+        "NpcName": "瑪利"
+    },
+    {
+        "ID": 250,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 251,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 252,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32586, 32700],
+        "NpcName": "瑪利"
+    },
+    {
+        "ID": 254,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32444, 32777],
+        "NpcName": "依詩蒂"
+    },
+    {
+        "ID": 255,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 887
+    },
+    {
+        "ID": 256,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32980, 32792],
+        "NpcName": "娜比"
+    },
+    {
+        "ID": 257,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32998, 32782],
+        "NpcName": "賽倫"
+    },
+    {
+        "ID": 258,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33184, 32785],
+        "NpcName": "喬"
+    },
+    {
+        "ID": 259,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 260,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 261,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32998, 32782],
+        "NpcName": "賽倫"
+    },
+    {
+        "ID": 262,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32992, 32792],
+        "NpcName": "克雷克"
+    },
+    {
+        "ID": 263,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "英雄變身卷軸"
+    },
+    {
+        "ID": 264,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 265,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 267,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32992, 32792],
+        "NpcName": "克雷克"
+    },
+    {
+        "ID": 268,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32444, 32777],
+        "NpcName": "依詩蒂"
+    },
+    {
+        "ID": 269,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32686, 32928],
+        "NpcName": "漆黑水晶"
+    },
+    {
+        "ID": 270,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 271,
+        "Type": "Item",
+        "MapID": 807,
+        "ItemID": 1214
+    },
+    {
+        "ID": 401,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 411,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 421,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 431,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 441,
+        "Type": "Auto",
+        "MapID": 807
+    },
+    {
+        "ID": 272,
+        "Type": "Teleport",
+        "MapID": 808
+    },
+    {
+        "ID": 451,
+        "Type": "Auto",
+        "MapID": 808
+    },
+    {
+        "ID": 461,
+        "Type": "Auto",
+        "MapID": 808
+    },
+    {
+        "ID": 471,
+        "Type": "Auto",
+        "MapID": 808
+    },
+    {
+        "ID": 273,
+        "Type": "Teleport",
+        "MapID": 809
+    },
+    {
+        "ID": 274,
+        "Type": "Auto",
+        "MapID": 809
+    },
+    {
+        "ID": 275,
+        "Type": "Auto",
+        "MapID": 809
+    },
+    {
+        "ID": 481,
+        "Type": "Auto",
+        "MapID": 809
+    },
+    {
+        "ID": 277,
+        "Type": "Teleport",
+        "MapID": 810
+    },
+    {
+        "ID": 491,
+        "Type": "Auto",
+        "MapID": 810
+    },
+    {
+        "ID": 501,
+        "Type": "Auto",
+        "MapID": 810
+    },
+    {
+        "ID": 511,
+        "Type": "Auto",
+        "MapID": 810
+    },
+    {
+        "ID": 521,
+        "Type": "Auto",
+        "MapID": 810
+    },
+    {
+        "ID": 278,
+        "Type": "Auto",
+        "MapID": 810
+    },
+    {
+        "ID": 279,
+        "Type": "Teleport",
+        "MapID": 811
+    },
+    {
+        "ID": 280,
+        "Type": "Auto",
+        "MapID": 811
+    },
+    {
+        "ID": 531,
+        "Type": "Auto",
+        "MapID": 811
+    },
+    {
+        "ID": 541,
+        "Type": "Auto",
+        "MapID": 811
+    },
+    {
+        "ID": 281,
+        "Type": "Teleport",
+        "MapID": 812
+    },
+    {
+        "ID": 282,
+        "Type": "Auto",
+        "MapID": 812
+    },
+    {
+        "ID": 551,
+        "Type": "Auto",
+        "MapID": 812
+    },
+    {
+        "ID": 284,
+        "Type": "Teleport",
+        "MapID": 813
+    },
+    {
+        "ID": 561,
+        "Type": "Auto",
+        "MapID": 813
+    },
+    {
+        "ID": 286,
+        "Type": "Npc",
+        "MapID": 813,
+        "Pos": [32850, 32804],
+        "NpcName": "歐林"
+    },
+    {
+        "ID": 287,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32444, 32777],
+        "NpcName": "依詩蒂"
+    },
+    {
+        "ID": 24811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32474, 33174],
+        "NpcName": "席德尼"
+    },
+    {
+        "ID": 24841,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24851,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24861,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24871,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32504, 33183],
+        "NpcName": "格立特"
+    },
+    {
+        "ID": 24901,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24911,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24921,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32504, 33183],
+        "NpcName": "格立特"
+    },
+    {
+        "ID": 24931,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32504, 33214],
+        "NpcName": "森姆"
+    },
+    {
+        "ID": 24941,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24951,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24961,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32504, 33214],
+        "NpcName": "森姆"
+    },
+    {
+        "ID": 24981,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 24991,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25001,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25011,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32504, 33214],
+        "NpcName": "森姆"
+    },
+    {
+        "ID": 25021,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32956, 33248],
+        "NpcName": "艾爾托"
+    },
+    {
+        "ID": 25041,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25051,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25061,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25071,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32956, 33248],
+        "NpcName": "艾爾托"
+    },
+    {
+        "ID": 25091,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25101,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25111,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 25121,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32956, 33248],
+        "NpcName": "艾爾托"
+    },
+    {
+        "ID": 25141,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32508, 33184],
+        "NpcName": "格立特"
+    },
+    {
+        "ID": 25171,
+        "Type": "Teleport",
+        "MapID": 12201
+    },
+    {
+        "ID": 25181,
+        "Type": "Auto",
+        "MapID": 12201
+    },
+    {
+        "ID": 25191,
+        "Type": "Teleport",
+        "MapID": 12241
+    },
+    {
+        "ID": 25201,
+        "Type": "Auto",
+        "MapID": 12241
+    },
+    {
+        "ID": 25211,
+        "Type": "Teleport",
+        "MapID": 12271
+    },
+    {
+        "ID": 25221,
+        "Type": "Auto",
+        "MapID": 12271
+    },
+    {
+        "ID": 25231,
+        "Type": "Auto",
+        "MapID": 12271
+    },
+    {
+        "ID": 25241,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [32508, 33184],
+        "NpcName": "格立特"
+    },
+    {
+        "ID": 29811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33344, 32741],
+        "NpcName": "傑羅"
+    },
+    {
+        "ID": 29831,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29841,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29851,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29861,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 29871,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 29891,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33346, 32741],
+        "NpcName": "傑羅"
+    },
+    {
+        "ID": 29901,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29911,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29921,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33346, 32741],
+        "NpcName": "傑羅"
+    },
+    {
+        "ID": 29931,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 29941,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29951,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 29961,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33346, 32741],
+        "NpcName": "傑羅"
+    },
+    {
+        "ID": 29971,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 29991,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 30001,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33346, 32741],
+        "NpcName": "傑羅"
+    },
+    {
+        "ID": 30011,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 30021,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 30031,
+        "Type": "Auto",
+        "MapID": 813
+    },
+    {
+        "ID": 30041,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33332, 32788],
+        "NpcName": "馬丁蓋爾"
+    },
+    {
+        "ID": 60142,
+        "Type": "LearnSpecial",
+        "MapID": 4
+    },
+    {
+        "ID": 14811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "騎士"
+    },
+    {
+        "ID": 14821,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 14831,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 14841,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 14851,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 14861,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 14871,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 15191,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15201,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15211,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15221,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15231,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 14881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 14891,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 235
+    },
+    {
+        "ID": 14901,
+        "Type": "Auto",
+        "MapID": 25
+    },
+    {
+        "ID": 14911,
+        "Type": "Auto",
+        "MapID": 25
+    },
+    {
+        "ID": 14921,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 14931,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 14941,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 14951,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 14961,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 14971,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 14981,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 14991,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 15001,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 15011,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 15021,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15031,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15241,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 15041,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 4811,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯",
+        "SpecialTag": "王族"
+    },
+    {
+        "ID": 4821,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32344, 32966],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 5061,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4841,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4851,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4861,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4871,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5401,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4881,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32344, 32966],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 4891,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4901,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4911,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4921,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32344, 32966],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 4931,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5411,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5421,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 4941,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 4951,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 4961,
+        "Type": "Auto",
+        "MapID": 3
+    },
+    {
+        "ID": 4971,
+        "Type": "Auto",
+        "MapID": 3
+    },
+    {
+        "ID": 4981,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 4991,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5001,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5011,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5431,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5021,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 5031,
+        "Type": "Item",
+        "MapID": 3,
+        "ItemID": 239
+    },
+    {
+        "ID": 5041,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 6001,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯",
+        "SpecialTag": "法师"
+    },
+    {
+        "ID": 6011,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32412, 32943],
+        "NpcName": "約翰"
+    },
+    {
+        "ID": 6021,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6031,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6041,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6051,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6061,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5351,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6071,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32412, 32943],
+        "NpcName": "約翰"
+    },
+    {
+        "ID": 6081,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6091,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6101,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6111,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32412, 32943],
+        "NpcName": "約翰"
+    },
+    {
+        "ID": 6121,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 310
+    },
+    {
+        "ID": 5361,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6131,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 6141,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32367, 33087],
+        "NpcName": "吉倫"
+    },
+    {
+        "ID": 5371,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5381,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6151,
+        "Type": "Auto",
+        "MapID": 1
+    },
+    {
+        "ID": 6161,
+        "Type": "Auto",
+        "MapID": 2
+    },
+    {
+        "ID": 6171,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32367, 33087],
+        "NpcName": "吉倫"
+    },
+    {
+        "ID": 6181,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6191,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6201,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 5391,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 6211,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32367, 33087],
+        "NpcName": "吉倫"
+    },
+    {
+        "ID": 6221,
+        "Type": "Item",
+        "MapID": 0,
+        "ItemID": 239
+    },
+    {
+        "ID": 6231,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 34811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 34981,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34182, 32810],
+        "NpcName": "伊森"
+    },
+    {
+        "ID": 34991,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34134, 32771],
+        "NpcName": "愛瑪伊"
+    },
+    {
+        "ID": 35001,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 35011,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"強盜"
+    },
+    {
+        "ID": 35021,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"強盜狙擊手"
+    },
+    {
+        "ID": 35191,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34086, 32797],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35211,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34132, 32771],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "愛瑪伊"
+    },
+    {
+        "ID": 35221,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34134, 32775],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "傑夫"
+    },
+    {
+        "ID": 35231,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34152, 32660],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "法比翁"
+    },
+    {
+        "ID": 35251,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34152, 32660],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "法比翁"
+    },
+    {
+        "ID": 35261,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 53
+    },
+    {
+        "ID": 35271,
+        "Type": "Auto",
+        "MapID": 53,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"惡靈"
+    },
+    {
+        "ID": 35281,
+        "Type": "Auto",
+        "MapID": 53,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35291,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 54
+    },
+    {
+        "ID": 35301,
+        "Type": "Auto",
+        "MapID": 54,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"惡毒的罪犯;飢餓的罪犯"
+    },
+    {
+        "ID": 35311,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 55
+    },
+    {
+        "ID": 35321,
+        "Type": "Auto",
+        "MapID": 55,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"貪污的監督者(弓);貪污的監督者(矛)"
+    },
+    {
+        "ID": 35331,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 56
+    },
+    {
+        "ID": 35341,
+        "Type": "Auto",
+        "MapID": 56,
+        "SpecialTag": "NeedMoney",
+        "CollectItem":"領主斗篷"
+    },
+    {
+        "ID": 35721,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34084, 32795],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 34841,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蝪"
+    },
+    {
+        "ID": 34851,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"奇異鸚鵡"
+    },
+    {
+        "ID": 34861,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "CollectItem":"受詛咒的武器"
+    },
+    {
+        "ID": 34881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 34891,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"優卡;米卡"
+    },
+    {
+        "ID": 34901,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"安普魔法師;艾多倫"
+    },
+    {
+        "ID": 34911,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"歐熊"
+    },
+    {
+        "ID": 34921,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"食人妖精"
+    },
+    {
+        "ID": 34931,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"食人妖精王"
+    },
+    {
+        "ID": 34941,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"黑暗妖精王"
+    },
+    {
+        "ID": 34951,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"獨眼巨人"
+    },
+    {
+        "ID": 34961,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35081,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34182, 32810],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊森"
+    },
+    {
+        "ID": 35091,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"卡伊拉"
+    },
+    {
+        "ID": 35101,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的楊果里恩;邪惡的夏洛伯"
+    },
+    {
+        "ID": 35111,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"艾托"
+    },
+    {
+        "ID": 35121,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"布萊德"
+    },
+    {
+        "ID": 35131,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35161,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "MapName": "野蠻的森林地帶",
+        "TargetNpc":"食人妖精;食人妖精王"
+    },
+    {
+        "ID": 35171,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "MapName": "野蠻的森林地帶",
+        "TargetNpc":"黑暗妖精"
+    },
+    {
+        "ID": 35181,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "MapName": "野蠻的森林地帶",
+        "TargetNpc":"獨眼巨人"
+    },
+    {
+        "ID": 35351,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 39811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34396, 33253],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "林戴"
+    },
+    {
+        "ID": 39831,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "MapName": "野蠻的森林地帶",
+        "TargetNpc":"鱷魚"
+    },
+    {
+        "ID": 39841,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32708, 32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 39851,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33232],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 39861,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的楊果里恩;邪惡的夏洛伯"
+    },
+    {
+        "ID": 39871,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33232],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 39881,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的楊果里恩;邪惡的夏洛伯"
+    },
+    {
+        "ID": 39891,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32708, 32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 39901,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"卡伊拉"
+    },
+    {
+        "ID": 39911,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"卡伊拉"
+    },
+    {
+        "ID": 39921,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33232],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 39931,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蟹人"
+    },
+    {
+        "ID": 39941,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"龍龜"
+    },
+    {
+        "ID": 39951,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蟹人"
+    },
+    {
+        "ID": 39961,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34396, 33253],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "林戴"
+    },
+    {
+        "ID": 39971,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蝪"
+    },
+    {
+        "ID": 39981,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蝪"
+    },
+    {
+        "ID": 39991,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34396, 33253],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "林戴"
+    },
+    {
+        "ID": 40001,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33232],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40011,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"優卡;米卡"
+    },
+    {
+        "ID": 40021,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"變型怪"
+    },
+    {
+        "ID": 40031,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"巨大鱷魚"
+    },
+    {
+        "ID": 61053,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33424, 33354],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "黑暗妖精"
+    },
+    {
+        "ID": 61063,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33448, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 61073,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 61083,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"妖魔鬥士"
+    },
+    {
+        "ID": 61093,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"侏儒戰士"
+    },
+    {
+        "ID": 61103,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"地靈"
+    },
+    {
+        "ID": 61113,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"哈柏哥布林"
+    },
+    {
+        "ID": 61123,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33448, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 61133,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"變種狼人"
+    },
+    {
+        "ID": 61143,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"妖魔弓箭手"
+    },
+    {
+        "ID": 61153,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"妖魔魔法師"
+    },
+    {
+        "ID": 61163,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"妖魔鬥士"
+    },
+    {
+        "ID": 61243,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33424, 33354],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 61253,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 235
+    },
+    {
+        "ID": 61263,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 61273,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊姆"
+    },
+    {
+        "ID": 61283,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"彊屍"
+    },
+    {
+        "ID": 61293,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 61303,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"安普"
+    },
+    {
+        "ID": 61313,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"食人妖精"
+    },
+    {
+        "ID": 61323,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 61333,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"地獄犬"
+    },
+    {
+        "ID": 61343,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"黑騎士"
+    },
+    {
+        "ID": 61353,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 61363,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 61373,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 61383,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"彊屍"
+    },
+    {
+        "ID": 61393,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 61413,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"蛇女"
+    },
+    {
+        "ID": 61403,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 35031,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"強盜狙擊手"
+    },
+    {
+        "ID": 35041,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"強盜行動隊長"
+    },
+    {
+        "ID": 34871,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34088, 32796],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 40041,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33233],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40051,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32710, 32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 40061,
+        "Type": "Teleport",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 40071,
+        "Type": "Auto",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的鱷魚"
+    },
+    {
+        "ID": 40081,
+        "Type": "Auto",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"巨鼠;蟑螂人"
+    },
+    {
+        "ID": 40091,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32710, 32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 40101,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33233],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40111,
+        "Type": "Auto",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"穴居人"
+    },
+    {
+        "ID": 40121,
+        "Type": "Auto",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的蜥蝪人"
+    },
+    {
+        "ID": 40131,
+        "Type": "Auto",
+        "MapID": 59,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"海音的惡靈"
+    },
+    {
+        "ID": 40141,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32710, 32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 40151,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414, 33233],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40161,
+        "Type": "Teleport",
+        "MapID": 60,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 40171,
+        "Type": "Npc",
+        "MapID": 60,
+        "Pos": [32718, 32857],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40181,
+        "Type": "Auto",
+        "MapID": 60,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的蛇女"
+    },
+    {
+        "ID": 70984,
+        "Type": "Move",
+        "MapID": 42854,
+        "Pos": [32676, 32812]
+    },
+    {
+        "ID": 70994,
+        "Type": "Fight",
+        "MapID": 42854,
+        "Pos": [32644, 32812]
+    },
+    {
+        "ID": 71004,
+        "Type": "Npc",
+        "MapID": 42864,
+        "Pos": [32586, 32852],
+        "NpcName":"安娜"
+    },
+    {
+        "ID": 71014,
+        "Type": "Auto",
+        "MapID": 42864,
+        "TargetNpc":"稻草人"
+    },
+    {
+        "ID": 71024,
+        "Type": "Auto",
+        "MapID": 42874
+    },
+    {
+        "ID": 71034,
+        "Type": "Auto",
+        "MapID": 42874
+    },
+    {
+        "ID": 71044,
+        "Type": "Auto",
+        "MapID": 42884
+    },
+    {
+        "ID": 71054,
+        "Type": "Auto",
+        "MapID": 42894
+    },
+    {
+        "ID": 71064,
+        "Type": "Teleport",
+        "MapID": 42904
+    },
+    {
+        "ID": 71074,
+        "Type": "Npc",
+        "MapID": 42904,
+        "Pos": [32690, 32829],
+        "NpcName":"巴奧"
+    },
+    {
+        "ID": 71084,
+        "Type": "Auto",
+        "MapID": 42904
+    },
+    {
+        "ID": 71094,
+        "Type": "Auto",
+        "MapID": 42904
+    },
+    {
+        "ID": 71104,
+        "Type": "Teleport",
+        "MapID": 42914
+    },    
+    {
+        "ID": 71114,
+        "Type": "Auto",
+        "MapID": 42914
+    },
+    {
+        "ID": 71124,
+        "Type": "Teleport",
+        "MapID": 42914
+    },    
+    {
+        "ID": 71134,
+        "Type": "Auto",
+        "MapID": 42924
+    },    
+    {
+        "ID": 71144,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32937],
+        "NpcName":"傑維斯"
+    },    
+    {
+        "ID": 71514,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 71524,
+        "Type": "Auto",
+        "MapID": 0
+    },   
+    {
+        "ID": 71534,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71544,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71554,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71564,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71574,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71584,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 71594,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71604,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71614,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71624,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 71634,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71644,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71654,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 71664,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 71674,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 71684,
+        "Type": "Auto",
+        "MapID": 3
+    },
+    {
+        "ID": 71694,
+        "Type": "Auto",
+        "MapID": 3
+    },
+    {
+        "ID": 71704,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 71714,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 71724,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 71734,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 71744,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 71754,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 71764,
+        "Type": "Item",
+        "MapID": 3,
+        "ItemID": 239
+    },
+    {
+        "ID": 71774,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 40191,
+        "Type": "Auto",
+        "MapID": 60,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"巨鼠;蟑螂人"
+    },
+    {
+        "ID": 40201,
+        "Type": "Auto",
+        "MapID": 60,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪恶的鼠人;海音的惡靈"
+    },
+    { 
+        "ID": 40211,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 61
+    },
+    {
+        "ID": 40221,
+        "Type": "Npc",
+        "MapID": 61,
+        "Pos": [32646,32799],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40231,
+        "Type": "Auto",
+        "MapID": 61,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"邪惡的蛇女;邪惡的鼠人"
+    },
+    {
+        "ID": 40241,
+        "Type": "Auto",
+        "MapID": 61,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蜴人戰士;蜥蜴人劍士"
+    },
+    {
+        "ID": 40251,
+        "Type": "Auto",
+        "MapID": 61,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蜴人魔法師"
+    },
+    {
+        "ID": 40261,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414,33231],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40271,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32710,32814],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 40281,
+        "Type": "Auto",
+        "MapID": 61,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"珊瑚殼蟹人"
+    },
+    {
+        "ID": 40291,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "伊娃的祝福(刻印)"
+    },
+    { 
+        "ID": 40301,
+        "Type": "Teleport",
+        "SpecialTag": "NeedMoney",
+        "MapID": 63
+    },
+    {
+        "ID": 40311,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"水母"
+    },
+    {
+        "ID": 40321,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"海星"
+    },
+    {
+        "ID": 40331,
+        "Type": "Npc",
+        "MapID": 62,
+        "Pos": [32708, 32813],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "伊芙洛爾"
+    },
+    {
+        "ID": 40341,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"希爾黛斯"
+    },
+    {
+        "ID": 40351,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"美人魚;人魚"
+    },
+    {
+        "ID": 40361,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"鯊魚;骨鰻魚;寇拉坎"
+    },
+    {
+        "ID": 40371,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"奎斯坦修;海洋龍龜"
+    },
+    {
+        "ID": 40381,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"深海魚;伊萊克頓"
+    },
+    {
+        "ID": 40391,
+        "Type": "Auto",
+        "MapID": 63,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"阿爾波斯麥斯;阿爾波斯菲斯"
+    },
+    {
+        "ID": 40401,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34414,33232],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "多文"
+    },
+    {
+        "ID": 40411,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [34394,33253],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "林戴"
+    },
+    {
+        "ID": 49811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35176,32943],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 49831,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"森林老虎"
+    },
+    {
+        "ID": 49841,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蜴"
+    },
+    {
+        "ID": 49851,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35176,32945],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 49861,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"蜥蜴人劍士;蜥蜴人戰士"
+    },
+    {
+        "ID": 49871,
+        "Type": "Fight2",
+        "MapID": 4,
+        "Pos": [35156,32944],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "紅騎士團訓練兵"
+    },
+    {
+        "ID": 49881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35060,33409],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "傑克"
+    },
+    {
+        "ID": 49891,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35172,32946],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 49901,
+        "Type": "Auto",
+        "MapID": 4,
+         "SpecialTag": "NeedMoney",
+         "TargetNpc":"精英黑騎士"
+    },
+    {
+        "ID": 49911,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35520,33079],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "肯塔斯"
+    },
+    {
+        "ID": 49921,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc":"精銳黑暗妖精"
+    },
+    {
+        "ID": 49931,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "[任務] 怪異的紙條"
+    },
+    {
+        "ID": 49941,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35174,32945],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 49951,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35502,32810],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "絲莉安"
+    },
+	{
+        "ID": 49961,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35364,33046],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "精英黑騎士"
+	},
+	{
+        "ID": 49971,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35292,32997],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "精銳黑暗妖精"
+	},
+	{
+        "ID": 44811,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35370,32316],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+	},
+	{
+        "ID": 44831,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35074,32261],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "精銳侏儒弓手"
+	},
+	{
+        "ID": 44841,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35370,32316],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+	},
+	{
+        "ID": 44851,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35028,32252],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "精銳侏儒劍士,精銳侏儒斧頭兵"
+	},
+	{
+        "ID": 44861,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35058,32359],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "精銳侏儒咒術師"
+	},
+	{
+        "ID": 44871,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35572,32283],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "鋼鐵高崙"
+    },
+    {
+        "ID": 44881,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35368,32316],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+    },
+    {
+        "ID": 44891,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35356,32257],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "艾瑪"
+    },
+    {
+        "ID": 44901,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35764,32287],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "冰原老虎"
+    },
+    {
+        "ID": 44911,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35388,32297],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "修茲"
+    },
+    {
+        "ID": 44921,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35580,32293],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "冰人,雪人"
+    },
+    {
+        "ID": 44931,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35370,32313],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+    },
+    {
+        "ID": 44941,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35344,32163],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "艾波"
+    },
+    {
+        "ID": 44951,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35344,32287],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "雪怪"
+    },
+    {
+        "ID": 44961,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35330,32393],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "艾爾摩士兵"
+    },
+    {
+        "ID": 44971,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35388,32403],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "艾爾摩法師"
+    },
+    {
+        "ID": 44981,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "英雄變身卷軸(白金巡守)"
+    },
+    {
+        "ID": 44991,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35368,32315],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+    },
+    {
+        "ID": 45001,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35358,32463],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "艾爾摩士兵"
+    },
+    {
+        "ID": 45011,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35358,32463],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "艾爾摩將軍"
+    },
+    {
+        "ID": 45021,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35172,32662],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "戴爾倫"
+    },
+    {
+        "ID": 45031,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [35358,32463],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "艾爾摩將軍,艾爾摩大將軍"
+    },
+    {
+        "ID": 45041,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35366,32314],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "魯門"
+    },
+    {
+        "ID": 45051,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [35342,32161],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "艾波"
+    },
+    {
+        "ID": 45061,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 45071,
+        "Type": "Auto",
+        "MapID": 280,
+        "Pos": [33044,32733],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "死亡之劍,活凱甲"
+    },
+    {
+        "ID": 45081,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 45091,
+        "Type": "Auto",
+        "MapID": 280,
+        "Pos": [33046,32810],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "果凍怪,紙人"
+    },
+    {
+        "ID": 45101,
+        "Type": "Auto",
+        "MapID": 280,
+        "Pos": [33046,32810],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "石頭高崙"
+    },
+    {
+        "ID": 45111,
+        "Type": "Auto",
+        "MapID": 280,
+        "Pos": [33046,32810],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "不悅的魔力球"
+    },
+    {
+        "ID": 45121,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "[任務] 哈汀的日誌 1"
+    },
+    {
+        "ID": 45131,
+        "Type": "Teleport",
+        "MapID": 281,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 45141,
+        "Type": "Auto",
+        "MapID": 281,
+        "Pos": [33046,32810],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "小巴薩斯,影魔"
+    },
+    {
+        "ID": 45151,
+        "Type": "Auto",
+        "MapID": 281,
+        "Pos": [34440,33238],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "炎魔的追隨者,象牙塔的小安加斯"
+    },
+    {
+        "ID": 45161,
+        "Type": "Teleport",
+        "MapID": 281,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 45171,
+        "Type": "Auto",
+        "MapID": 282,
+        "Pos": [34440,33238],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "象牙塔鬼魂,納可雷"
+    },
+    {
+        "ID": 45181,
+        "Type": "Auto",
+        "MapID": 282,
+        "Pos": [34440,33238],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地之守護者,火之守護者"
+    },
+    {
+        "ID": 45191,
+        "Type": "Auto",
+        "MapID": 282,
+        "Pos": [33046,32810],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "不悅的魔力球"
+    },
+    {
+        "ID": 45201,
+        "Type": "ItemByName",
+        "MapID": 282,
+        "ItemName": "[任務] 哈汀的日誌 2"
+    },
+    {
+        "ID": 45211,
+        "Type": "Teleport",
+        "MapID": 283,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 45221,
+        "Type": "Auto",
+        "MapID": 283,
+        "Pos": [34440,33238],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "象牙塔巴薩斯,象牙塔翼魔,翼魔"
+    },
+    {
+        "ID": 45231,
+        "Type": "Teleport",
+        "MapID": 284,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 45241,
+        "Type": "Auto",
+        "MapID": 284,
+        "Pos": [34440,33238],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "小惡魔,安加斯"
+    },
+    {
+        "ID": 45251,
+        "Type": "Auto",
+        "MapID": 284,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "不悅的魔力球"
+    },
+    {
+        "ID": 45261,
+        "Type": "Npc",
+        "MapID": 284,
+        "Pos": [32670,32831],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "哈汀的靈魂"
+    },
+    {
+        "ID": 45271,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 35361,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34176,32755],
+        "NpcName": "拉班"
+    },
+    {
+        "ID": 35371,
+        "Type": "ItemByName",
+        "MapID": 282,
+        "ItemName": "英雄變身卷軸(小小鬼(粉紅))"
+    },
+    {
+        "ID": 35401,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35411,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "骷髏警衛,骷髏鬥士"
+    },
+    {
+        "ID": 35421,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "亞力安"
+    },
+    {
+        "ID": 35431,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "歐吉"
+    },
+    {
+        "ID": 35441,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35451,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "巨大骷髏鬥士"
+    },
+    {
+        "ID": 35461,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "巨大骷髏警衛"
+    },
+    {
+        "ID": 35471,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "巨大骷髏神射手"
+    },
+    {
+        "ID": 35481,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "巨大亞力安"
+    },
+    {
+        "ID": 35491,
+        "Type": "Auto",
+        "MapID": 4,
+        "Pos": [33860,32429],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "巨大歐吉"
+    },
+    {
+        "ID": 35501,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35511,
+        "Type": "Move",
+        "MapID": 30,
+        "Pos": [34062, 32412],
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35521,
+        "Type": "Auto",
+        "MapID": 30,
+        "Pos": [32710,32777],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "骷髏警衛,骷髏鬥士"
+    },
+    {
+        "ID": 35531,
+        "Type": "Teleport",
+        "MapID": 31,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35541,
+        "Type": "Auto",
+        "MapID": 31,
+        "Pos": [32710,32777],
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的手下"
+    },
+    {
+        "ID": 35551,
+        "Type": "Teleport",
+        "MapID": 32,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35561,
+        "Type": "Auto",
+        "MapID": 32,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "莫妮亞"
+    },
+    {
+        "ID": 35571,
+        "Type": "Teleport",
+        "MapID": 33,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35581,
+        "Type": "Auto",
+        "MapID": 33,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的骷髏警衛,地龍的骷髏神射手"
+    },
+    {
+        "ID": 35591,
+        "Type": "Auto",
+        "MapID": 33,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的思克巴"
+    },
+    {
+        "ID": 35601,
+        "Type": "Teleport",
+        "MapID": 35,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35611,
+        "Type": "Auto",
+        "MapID": 35,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的莫妮亞"
+    },
+    {
+        "ID": 35621,
+        "Type": "Auto",
+        "MapID": 35,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的阿魯巴"
+    },
+    {
+        "ID": 35631,
+        "Type": "Teleport",
+        "MapID": 36,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35641,
+        "Type": "Auto",
+        "MapID": 36,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的思克巴女皇"
+    },
+    {
+        "ID": 35651,
+        "Type": "Auto",
+        "MapID": 36,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的莫妮亞"
+    },
+    {
+        "ID": 35661,
+        "Type": "Auto",
+        "MapID": 36,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的守門人"
+    },
+    {
+        "ID": 35671,
+        "Type": "Auto",
+        "MapID": 36,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地龍的精銳兵"
+    },
+    {
+        "ID": 35681,
+        "Type": "Teleport",
+        "MapID": 37,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 35691,
+        "Type": "Auto",
+        "MapID": 37,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "泥龍"
+    },
+    {
+        "ID": 35701,
+        "Type": "Auto",
+        "MapID": 37,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "荒龍"
+    },
+    {
+        "ID": 35711,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 35721,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "阿頓"
+    },
+    {
+        "ID": 54821,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "龍蠅"
+    },
+    {
+        "ID": 54831,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34830,32325],
+        "NpcName": "萊利"
+    },
+    {
+        "ID": 54841,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "阿西塔基奧"
+    },
+    {
+        "ID": 54851,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火蜥蜴"
+    },
+    {
+        "ID": 54861,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34830,32325],
+        "NpcName": "萊利"
+    },
+    {
+        "ID": 54871,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34828,32411],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 54881,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "烈炎獸"
+    },
+    {
+        "ID": 54891,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火炎蛋,爆彈花"
+    },
+    {
+        "ID": 54901,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火燄高倫,熔岩高崙"
+    },
+    {
+        "ID": 54911,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34820,32415],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 54931,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34828,32411],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 54941,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火焰弓手,火焰戰士"
+    },
+    {
+        "ID": 54951,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34828,32411],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 49981,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "冰原狼人,哈維"
+    },
+    {
+        "ID": 49991,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "傳送回家的卷軸(刻印)"
+    },
+    {
+        "ID": 50001,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 50011,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [35502,32807],
+        "NpcName": "絲莉安"
+    },
+    {
+        "ID": 50021,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "英雄變身卷軸(黑騎士)"
+    },
+    {
+        "ID": 50031,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "佩利克,菲爾菲爾"
+    },
+    {
+        "ID": 50041,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "瑪依奴,翼龍"
+    },
+    {
+        "ID": 50051,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [35502,32807],
+        "NpcName": "絲莉安"
+    },
+    {
+        "ID": 50061,
+        "Type": "Auto",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "泥龍,荒龍"
+    },
+    {
+        "ID": 50071,
+        "Type": "Fight2",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "NpcName": "風龍的蛋"
+    },
+    {
+        "ID": 50081,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [35502,32807],
+        "NpcName": "絲莉安"
+    },
+    {
+        "ID": 50091,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [0,0],
+        "NpcName": "特羅斯"
+    },
+    {
+        "ID": 71934,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34822,32409],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 71944,
+        "Type": "MakeItem",
+        "MapID": 4,
+        "Column1": "其他",
+        "Column2": "箱子",
+        "ItemName": "高級刻印裝備箱"
+    },
+    {
+        "ID": 71954,
+        "Type": "Teleport",
+        "MapID": 22801
+    },
+    {
+        "ID": 71964,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火炎蛋,覺醒的火炎蛋"
+    },
+    {
+        "ID": 71974,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火蜥蜴,覺醒的火蜥蜴"
+    },
+    {
+        "ID": 71984,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "夢的亡魂"
+    },
+    {
+        "ID": 71994,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34822,32409],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 72004,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "暴走兔,覺醒暴走兔"
+    },
+    {
+        "ID": 72014,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "鎧甲守護神,覺醒鎧甲守護神"
+    },
+    {
+        "ID": 72024,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "蘑菇",
+        "NeedFindNPCTeleport":true
+    },
+    {
+        "ID": 72034,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "夢的亡魂",
+        "NeedFindNPCTeleport":true
+    },
+    {
+        "ID": 72044,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34822,32409],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 72054,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "殺人蜂,覺醒殺人蜂"
+    },
+    {
+        "ID": 72064,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "閃電球"
+    },
+    {
+        "ID": 72074,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "獨角獸"
+    },
+    {
+        "ID": 72084,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "夢的亡魂",
+        "NeedFindNPCTeleport":true
+    },
+    {
+        "ID": 72094,
+        "Type": "Npc",
+        "MapID": 4,
+        "SpecialTag": "NeedMoney",
+        "Pos": [34822,32409],
+        "NpcName": "宙斯"
+    },
+    {
+        "ID": 72104,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "冰人"
+    },
+    {
+        "ID": 72114,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "冰石高崙"
+    },
+    {
+        "ID": 72124,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "夢的亡魂",
+        "NeedFindNPCTeleport":true
+    },
+    {
+        "ID": 72134,
+        "Type": "Auto",
+        "MapID": 22801,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 72144,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 72164,
+        "Type": "Teleport",
+        "MapID": 430
+    },
+    {
+        "ID": 72174,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地靈奴隸"
+    },
+    {
+        "ID": 72184,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地靈"
+    },
+    {
+        "ID": 72204,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "地靈之主"
+    },
+    {
+        "ID": 72214,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "風靈奴隸",
+        "Pos": [32748,32954]
+    },
+    {
+        "ID": 72224,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "風靈",
+        "Pos": [32748,32954]
+    },
+    {
+        "ID": 72244,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "風靈之主",
+        "Pos": [32748,32954]
+    },
+    {
+        "ID": 72254,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火靈奴隸"
+    },
+    {
+        "ID": 72264,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火靈"
+    },
+    {
+        "ID": 72284,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "火靈之主"
+    },
+    {
+        "ID": 72294,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "水靈奴隸"
+    },
+    {
+        "ID": 72304,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "水靈"
+    },
+    {
+        "ID": 72324,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney",
+        "TargetNpc": "水靈之主"
+    },
+    {
+        "ID": 72334,
+        "Type": "Auto",
+        "MapID": 430,
+        "SpecialTag": "NeedMoney"
+    },
+    {
+        "ID": 72344,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 72364,
+        "Type": "Npc",
+        "MapID": 77,
+        "Pos": [32764,32798],
+        "SpecialTag": "NeedMoney",
+        "NpcName": "塔拉斯"
+    },
+	{
+        "ID": 73522,
+        "Type": "Npc",
+        "MapID": 43222,
+        "Pos": [32750, 32897],
+        "NpcName": "德卡比亞"
+	},
+    {
+        "ID": 73542,
+        "Type": "Fight",
+        "MapID": 43212,
+        "Pos": [32908, 32859]
+    },
+    {
+        "ID": 73552,
+        "Type": "Auto",
+        "MapID": 43212
+    },
+    {
+        "ID": 73672,
+        "Type": "Npc",
+        "MapID": 43212,
+        "Pos": [32908, 32859],
+        "NpcName": "普洛凱"
+    },
+    {
+        "ID": 73572,
+        "Type": "Npc",
+        "MapID": 43622,
+        "Pos": [32652, 32900],
+        "NpcName": "傑帕爾"
+    },
+    {
+        "ID": 73582,
+        "Type": "Auto",
+        "MapID": 43622
+    },
+    {
+        "ID": 73592,
+        "Type": "Auto",
+        "MapID": 43622
+    },
+    {
+        "ID": 73602,
+        "Type": "Auto",
+        "MapID": 43652
+    },
+    {
+        "ID": 73612,
+        "Type": "Auto",
+        "MapID": 43652
+    },
+    {
+        "ID": 73622,
+        "Type": "Auto",
+        "MapID": 43192
+    },
+    {
+        "ID": 73632,
+        "Type": "Auto",
+        "MapID": 43192
+    },
+    {
+        "ID": 73642,
+        "Type": "Auto",
+        "MapID": 12177
+    },
+    {
+        "ID": 73652,
+        "Type": "Npc",
+        "MapID": 12177,
+        "Pos": [32730, 32863],
+        "NpcName": "時間裂痕"
+    },
+    {
+        "ID": 73662,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 73712,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73722,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73732,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73742,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73752,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73762,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73772,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 73782,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73792,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73802,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73812,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName": "雷歐納德"
+    },
+    {
+        "ID": 73822,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73832,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73842,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73852,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 73862,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 73872,
+        "Type": "Auto",
+        "MapID": 1
+    },
+    {
+        "ID": 73882,
+        "Type": "Auto",
+        "MapID": 1
+    },
+    {
+        "ID": 73892,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 73902,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73912,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73922,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73932,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 73942,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 73952,
+        "Type": "Item",
+        "MapID": 3,
+        "ItemID": 239
+    },
+    {
+        "ID": 73962,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 74482,
+        "Type": "Npc",
+        "MapID": 44502,
+        "Pos": [35354, 33260],
+        "NpcName": "莉爾利"
+    },
+    {
+        "ID": 74492,
+        "Type": "NpcAndItemName",
+        "MapID": 44502,
+        "Pos": [35354, 33260],
+        "NpcName": "貝里斯",
+        "ItemName": "自我加速藥水(刻印)"
+    },
+    {
+        "ID": 74502,
+        "Type": "Move",
+        "MapID": 44502,
+        "Pos": [35414, 33216]
+    },
+    {
+        "ID": 74512,
+        "Type": "NpcAndItemName",
+        "MapID": 44502,
+        "Pos": [35414, 33213],
+        "NpcName": "賽尼斯",
+        "ItemName": "勇敢藥水(刻印)"
+    },
+    {
+        "ID": 74682,
+        "Type": "Teleport",
+        "MapID": 44502
+    },
+    {
+        "ID": 74692,
+        "Type": "Auto",
+        "MapID": 44512
+    },
+    {
+        "ID": 74702,
+        "Type": "Npc",
+        "MapID": 44512,
+        "Pos": [32712, 32931],
+        "NpcName": "莉爾利"
+    },
+    {
+        "ID": 74712,
+        "Type": "Auto",
+        "MapID": 44512
+    },
+    {
+        "ID": 74722,
+        "Type": "Auto",
+        "MapID": 44512
+    },
+    {
+        "ID": 74732,
+        "Type": "Auto",
+        "MapID": 44512
+    },
+    {
+        "ID": 74742,
+        "Type": "Auto",
+        "MapID": 44512
+    },
+    {
+        "ID": 74762,
+        "Type": "Auto",
+        "MapID": 44522
+    },
+    {
+        "ID": 74772,
+        "Type": "Auto",
+        "MapID": 44532
+    },
+    {
+        "ID": 74782,
+        "Type": "Teleport",
+        "MapID": 44532
+    },
+    {
+        "ID": 74792,
+        "Type": "Npc",
+        "MapID": 44542,
+        "Pos": [32828, 32800],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 74802,
+        "Type": "Teleport",
+        "MapID": 44542
+    },
+    {
+        "ID": 74842,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "騎士"
+    },
+    {
+        "ID": 74852,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 74862,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 74872,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 75082,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 74882,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 74892,
+        "Type": "Auto",
+        "MapID": 4
+    },
+
+    {
+        "ID": 74902,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 75092,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 75102,
+        "Type": "Auto",
+        "MapID": 4
+    },
+
+    {
+        "ID": 75112,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 75122,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 74912,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 74922,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "強化自我加速藥水(刻印)"
+    },
+    {
+        "ID": 74932,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 74942,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊肯"
+    },
+    {
+        "ID": 74952,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"彊屍"
+    },
+    {
+        "ID": 74962,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 74972,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"安普"
+    },
+    {
+        "ID": 74982,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"食人妖精"
+    },
+    {
+        "ID": 74992,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 75002,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"地獄犬"
+    },
+    {
+        "ID": 75012,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"黑騎士"
+    },
+    {
+        "ID": 75022,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 75032,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 75042,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 75052,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"彊屍"
+    },
+    {
+        "ID": 75062,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 75132,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"蛇女"
+    },
+    {
+        "ID": 75072,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 74992,
+        "Type": "Npc",
+        "MapID": 46511,
+        "Pos": [34500, 33447],
+        "NpcName": "紙人"
+    },
+    {
+        "ID": 76731,
+        "Type": "Npc",
+        "MapID": 46511,
+        "Pos": [34500, 33447],
+        "NpcName": "紙人"
+    },
+    {
+        "ID": 76741,
+        "Type": "Teleport",
+        "MapID": 46511
+    },
+    {
+        "ID": 76751,
+        "Type": "Npc",
+        "MapID": 46531,
+        "Pos": [32770, 32812],
+        "NpcName": "塔拉斯"
+    },
+    {
+        "ID": 76761,
+        "Type": "Npc",
+        "MapID": 46531,
+        "Pos": [32776, 32813],
+        "NpcName": "艾依爾"
+    },
+    {
+        "ID": 76781,
+        "Type": "Auto",
+        "MapID": 46521
+    },
+    {
+        "ID": 76791,
+        "Type": "Auto",
+        "MapID": 46521
+    },
+    {
+        "ID": 76801,
+        "Type": "Auto",
+        "MapID": 46521
+    },
+    {
+        "ID": 76811,
+        "Type": "Auto",
+        "MapID": 46521
+    },
+    {
+        "ID": 76821,
+        "Type": "Auto",
+        "MapID": 46521
+    },
+
+    {
+        "ID": 76831,
+        "Type": "NpcAndItemName",
+        "MapID": 48531,
+        "Pos": [32770, 32813],
+        "NpcName": "塔拉斯",
+        "ItemName": "[任務] 殷海薩的禱文(刻印)"
+    },
+    {
+        "ID": 76841,
+        "Type": "Npc",
+        "MapID": 46531,
+        "Pos": [32770, 32813],
+        "NpcName": "艾依爾"
+    },
+    {
+        "ID": 76851,
+        "Type": "Auto",
+        "MapID": 46551
+    },
+    {
+        "ID": 76861,
+        "Type": "Auto",
+        "MapID": 46551
+    },
+    {
+        "ID": 76871,
+        "Type": "Auto",
+        "MapID": 46551
+    },
+    {
+        "ID": 76891,
+        "Type": "Auto",
+        "MapID": 46561
+    },
+    {
+        "ID": 76911,
+        "Type": "Auto",
+        "MapID": 46571
+    },
+    {
+        "ID": 76921,
+        "Type": "Auto",
+        "MapID": 46571
+    },
+    {
+        "ID": 76931,
+        "Type": "Auto",
+        "MapID": 46571
+    },
+    {
+        "ID": 76941,
+        "Type": "Auto",
+        "MapID": 46581
+    },
+    {
+        "ID": 76951,
+        "Type": "Auto",
+        "MapID": 46581
+    },
+    {
+        "ID": 76961,
+        "Type": "Npc",
+        "MapID": 46541,
+        "Pos": [32774, 32823],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 76971,
+        "Type": "Teleport",
+        "MapID": 46541
+    },
+    {
+        "ID": 76981,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 76991,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33424, 33359],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 77001,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77011,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77021,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77031,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77041,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77051,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 77061,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77071,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77081,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77091,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 77101,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 77111,
+        "Type": "ItemByName",
+        "MapID": 4,
+        "ItemName": "強化自我加速藥水(刻印)"
+    },
+    {
+        "ID": 77121,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 77131,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊肯"
+    },
+    {
+        "ID": 77141,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"彊屍"
+    },
+    {
+        "ID": 77151,
+        "Type": "Auto",
+        "MapID": 26,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 77161,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"安普"
+    },
+    {
+        "ID": 77171,
+        "Type": "Auto",
+        "MapID": 27,
+        "TargetNpc":"食人妖精"
+    },
+    {
+        "ID": 77181,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 77191,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"地獄犬"
+    },
+    {
+        "ID": 77201,
+        "Type": "Auto",
+        "MapID": 28,
+        "TargetNpc":"黑騎士"
+    },
+    {
+        "ID": 77211,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 77221,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 77231,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 77241,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"人形彊屍"
+    },
+    {
+        "ID": 77251,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"史巴托"
+    },
+    {
+        "ID": 77261,
+        "Type": "Auto",
+        "MapID": 4,
+        "TargetNpc":"蛇女"
+    },
+    {
+        "ID": 77271,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 78401,
+        "Type": "Npc",
+        "MapID": 47101,
+        "Pos": [32786, 32831],
+        "NpcName": "多魯嘉貝爾"
+    },
+    {
+        "ID": 78411,
+        "Type": "Auto",
+        "MapID": 47041
+    },
+    {
+        "ID": 78421,
+        "Type": "Npc",
+        "MapID": 47041,
+        "Pos": [32866, 32869],
+        "NpcName": "多魯嘉貝爾"
+    },
+    {
+        "ID": 78431,
+        "Type": "Npc",
+        "MapID": 47041,
+        "Pos": [32874, 32854],
+        "NpcName": "菲莉亞"
+    },
+    {
+        "ID": 78441,
+        "Type": "Auto",
+        "MapID": 47051
+    },
+    {
+        "ID": 78451,
+        "Type": "Auto",
+        "MapID": 47051
+    },
+    {
+        "ID": 78461,
+        "Type": "Auto",
+        "MapID": 47061,
+        "TargetNpc":"侏儒鑽石高崙;侏儒鋼鐵高崙"
+    },
+    {
+        "ID": 78471,
+        "Type": "Auto",
+        "MapID": 47061
+    },
+    {
+        "ID": 78481,
+        "Type": "Npc",
+        "MapID": 47041,
+        "Pos": [32920, 32855],
+        "NpcName": "里佛賓"
+    },
+    {
+        "ID": 78491,
+        "Type": "Npc",
+        "MapID": 47041,
+        "Pos": [32958, 32806],
+        "NpcName": "普坦金"
+    },
+    {
+        "ID": 78501,
+        "Type": "Auto",
+        "MapID": 47141
+    },
+    {
+        "ID": 78511,
+        "Type": "Auto",
+        "MapID": 47141
+    },
+    {
+        "ID": 78521,
+        "Type": "Auto",
+        "MapID": 47081
+    },
+    {
+        "ID": 78531,
+        "Type": "Auto",
+        "MapID": 47091
+    },
+    {
+        "ID": 78541,
+        "Type": "Auto",
+        "MapID": 47091
+    },
+    {
+        "ID": 78551,
+        "Type": "Fight2",
+        "MapID": 47091,
+        "Pos": [32954,32862],
+        "NpcName": "吉爾塔斯之影"
+    },
+    {
+        "ID": 78561,
+        "Type": "Npc",
+        "MapID": 47041,
+        "Pos": [32772, 32855],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 78571,
+        "Type": "Teleport",
+        "MapID": 4
+    },
+    {
+        "ID": 78581,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "騎士"
+    },
+    {
+        "ID": 78591,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 78601,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78611,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78621,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78631,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78641,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78651,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 78661,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78671,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78681,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78691,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78701,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 78711,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 235
+    },
+    {
+        "ID": 78721,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 78731,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊肯"
+    },
+    {
+        "ID": 78741,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 78751,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 78761,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 78771,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 78781,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 78791,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 78801,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 78811,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 78821,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 78831,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 78841,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78851,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78861,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 78391,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 79584,
+        "Type": "Npc",
+        "MapID": 47984,
+        "Pos": [33956, 32837],
+        "NpcName": "賴昂"
+    },
+    {
+        "ID": 79594,
+        "Type": "Teleport",
+        "MapID":47984
+    },
+    {
+        "ID": 79604,
+        "Type": "Npc",
+        "MapID": 47984,
+        "Pos": [33572, 32768],
+        "NpcName": "潘朵拉"
+    },
+    {
+        "ID": 79614,
+        "Type": "Npc",
+        "MapID": 48004,
+        "Pos": [33374, 32797],
+        "NpcName": "艾歐丁"
+    },
+    {
+        "ID": 79624,
+        "Type": "Auto",
+        "MapID": 48004
+    },
+    {
+        "ID": 79634,
+        "Type": "Auto",
+        "MapID": 48004
+    },
+    {
+        "ID": 79644,
+        "Type": "Npc",
+        "MapID": 48014,
+        "Pos": [32832, 32805],
+        "NpcName": "鐮刀死神"
+    },
+    {
+        "ID": 79654,
+        "Type": "Npc",
+        "MapID": 48014,
+        "Pos": [32832, 32805],
+        "NpcName": "鐮刀死神"
+    },
+    {
+        "ID": 79664,
+        "Type": "Auto",
+        "MapID": 47994
+    },
+    {
+        "ID": 79674,
+        "Type": "Auto",
+        "MapID": 47994,
+        "TargetNpc":"柯斯本"
+    },
+    {
+        "ID": 79684,
+        "Type": "Auto",
+        "MapID": 47994,
+        "TargetNpc":"月靈"
+    },
+    {
+        "ID": 79694,
+        "Type": "Npc",
+        "MapID": 48024,
+        "Pos": [33372, 32797],
+        "NpcName": "艾歐丁"
+    },
+    {
+        "ID": 79704,
+        "Type": "Auto",
+        "MapID": 48024,
+        "TargetNpc":"魔族的手下"
+    },
+    {
+        "ID": 79714,
+        "Type": "Auto",
+        "MapID": 47994
+    },
+    {
+        "ID": 79724,
+        "Type": "Auto",
+        "MapID": 47994
+    },
+    {
+        "ID": 79734,
+        "Type": "MoveAndAuto",
+        "MapID": 48044,
+        "Pos": [32716, 32860]
+    },
+    {
+        "ID": 79744,
+        "Type": "Npc",
+        "MapID": 48034,
+        "Pos": [32758, 32774],
+        "NpcName": "艾歐丁"
+    },
+    {
+        "ID": 79754,
+        "Type": "Auto",
+        "MapID": 47994
+    },
+    {
+        "ID": 79764,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "騎士"
+    },
+    {
+        "ID": 79774,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 79784,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79794,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79804,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79814,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79824,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79834,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 79844,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79854,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79864,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79874,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79884,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 79894,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 235
+    },
+    {
+        "ID": 79904,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 79914,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊肯"
+    },
+    {
+        "ID": 79924,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 79934,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 79944,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 79954,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 79964,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 79974,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 79984,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 79994,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 80004,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 80014,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 80024,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 80034,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 80044,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 79574,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 81711,
+        "Type": "Npc",
+        "MapID": 48511,
+        "Pos": [33180, 33016],
+        "NpcName": "蘿絲瑪莉"
+    },
+    {
+        "ID": 81721,
+        "Type": "Npc",
+        "MapID": 48511,
+        "Pos": [33204, 33033],
+        "NpcName": "蘿絲瑪莉"
+    },
+    {
+        "ID": 81731,
+        "Type": "Auto",
+        "MapID": 48511
+    }, 
+    {
+        "ID": 81741,
+        "Type": "Teleport",
+        "MapID": 48511
+    },
+    {
+        "ID": 81751,
+        "Type": "Npc",
+        "MapID": 48531,
+        "Pos": [32764, 32622],
+        "NpcName": "倒下的蘿絲瑪莉"
+    },    
+    {
+        "ID": 81761,
+        "Type": "Npc",
+        "MapID": 48531,
+        "Pos": [32764, 32622],
+        "NpcName": "倒下的蘿絲瑪莉"
+    },    
+    {
+        "ID": 81771,
+        "Type": "NpcAndItemName",
+        "MapID": 48531,
+        "Pos": [32764, 32622],
+        "NpcName": "倒下的蘿絲瑪莉",
+        "ItemName": "鋼盔(刻印)"
+    },
+    {
+        "ID": 81791,
+        "Type": "Auto",
+        "MapID": 48541
+    },
+    {
+        "ID": 81801,
+        "Type": "Npc",
+        "MapID": 48531,
+        "Pos": [34568, 33315],
+        "NpcName": "蘿絲瑪莉"
+    },
+    {
+        "ID": 81811,
+        "Type": "Auto",
+        "MapID": 48551
+    },
+    {
+        "ID": 81821,
+        "Type": "Auto",
+        "MapID": 48551
+    },
+    {
+        "ID": 81831,
+        "Type": "Auto",
+        "MapID": 48561
+    }, 
+    {
+        "ID": 81841,
+        "Type": "Auto",
+        "MapID": 48561
+    },
+    {
+        "ID": 81851,
+        "Type": "Teleport",
+        "MapID": 48571
+    },
+    {
+        "ID": 81861,
+        "Type": "Fight2",
+        "MapID": 4,
+        "Pos": [33176, 32810],
+        "NpcName": "士托倫"
+    },
+    {
+        "ID": 81871,
+        "Type": "Auto",
+        "MapID": 48581
+    },  
+    {
+        "ID": 81881,
+        "Type": "Teleport",
+        "MapID": 81881
+    },
+    {
+        "ID": 81891,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德",
+        "SpecialTag": "雷神"
+    },
+    {
+        "ID": 81901,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 81911,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81921,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81931,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81941,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81951,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81961,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33452, 33357],
+        "NpcName": "可恩"
+    },
+    {
+        "ID": 81971,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81981,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 81991,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 82001,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 82011,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 82021,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 235
+    },
+    {
+        "ID": 82031,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"狼人"
+    },
+    {
+        "ID": 82041,
+        "Type": "Auto",
+        "MapID": 25,
+        "TargetNpc":"萊肯"
+    },
+    {
+        "ID": 82051,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 82061,
+        "Type": "Auto",
+        "MapID": 26
+    },
+    {
+        "ID": 82071,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 82081,
+        "Type": "Auto",
+        "MapID": 27
+    },
+    {
+        "ID": 82091,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 82101,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 82111,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 82121,
+        "Type": "Npc",
+        "MapID": 28,
+        "Pos": [32756, 32774],
+        "NpcName": "瑞奇"
+    },
+    {
+        "ID": 82131,
+        "Type": "Item",
+        "MapID": 4,
+        "ItemID": 239
+    },
+    {
+        "ID": 82141,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 82151,
+        "Type": "Auto",
+        "MapID": 28
+    },
+    {
+        "ID": 82161,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 82171,
+        "Type": "Auto",
+        "MapID": 4
+    },
+    {
+        "ID": 82181,
+        "Type": "Npc",
+        "MapID": 4,
+        "Pos": [33428, 33353],
+        "NpcName": "傑瑞德"
+    },
+    {
+        "ID": 76731,
+        "Type": "Npc",
+        "MapID": 46511,
+        "Pos": [34500, 33448],
+        "NpcName": "紙人"
+    },
+    {
+        "ID": 84342,
+        "Type": "Npc",
+        "MapID": 49432,
+        "Pos": [32036, 33685],
+        "NpcName": "萊尼亞"
+    },
+    {
+        "ID": 84352,
+        "Type": "Npc",
+        "MapID": 49432,
+        "Pos": [32036, 33685],
+        "NpcName": "無名勇士"
+    },    
+    {
+        "ID": 84362,
+        "Type": "Npc",
+        "MapID": 49432,
+        "Pos": [32050, 33728],
+        "NpcName": "萊尼亞"
+    },
+    {
+        "ID": 84372,
+        "Type": "Auto",
+        "MapID": 49432
+    },
+    {
+        "ID": 84382,
+        "Type": "Auto",
+        "MapID": 49432
+    },
+    {
+        "ID": 84392,
+        "Type": "Auto",
+        "MapID": 49442
+    },
+    {
+        "ID": 84402,
+        "Type": "Auto",
+        "MapID": 49442
+    },
+    {
+        "ID": 84422,
+        "Type": "NpcAndItemName",
+        "MapID": 49452,
+        "Pos": [32358, 33776],
+        "NpcName": "波爾卡",
+        "ItemName": "古代魔法書(符石爆裂)(刻印)"
+    },
+    {
+        "ID": 84432,
+        "Type": "Auto",
+        "MapID": 49452
+    },
+    {
+        "ID": 84442,
+        "Type": "Teleport",
+        "MapID": 49452
+    },
+    {
+        "ID": 84452,
+        "Type": "Auto",
+        "MapID": 49462
+    },
+    {
+        "ID": 84462,
+        "Type": "Auto",
+        "MapID": 49462
+    },
+    {
+        "ID": 84472,
+        "Type": "Auto",
+        "MapID": 49472
+    },
+    {
+        "ID": 84482,
+        "Type": "Auto",
+        "MapID": 49482
+    },
+    {
+        "ID": 84492,
+        "Type": "Teleport",
+        "MapID": 49482
+    },    
+    {
+        "ID": 84502,
+        "Type": "Npc",
+        "MapID": 49482,
+        "Pos": [32702, 33950],
+        "NpcName": "特羅斯"
+    },  
+    {
+        "ID": 84512,
+        "Type": "Teleport",
+        "MapID": 49482
+    },   
+    {
+        "ID": 84522,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32933],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 84532,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32340, 32968],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 84542,
+        "Type": "Auto",
+        "MapID": 0
+    },   
+    {
+        "ID": 84552,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84562,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84572,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84582,
+        "Type": "Auto",
+        "MapID": 0
+    },    
+    {
+        "ID": 84762,
+        "Type": "Auto",
+        "MapID": 0
+    }, 
+    {
+        "ID": 84592,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32348, 32970],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 84602,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84612,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84622,
+        "Type": "Auto",
+        "MapID": 0
+    },  
+    {
+        "ID": 84632,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32350, 32966],
+        "NpcName":"雷歐納德"
+    },    
+    {
+        "ID": 84642,
+        "Type": "Auto",
+        "MapID": 0
+    },     
+    {
+        "ID": 84772,
+        "Type": "Auto",
+        "MapID": 0
+    },    
+    {
+        "ID": 84782,
+        "Type": "Auto",
+        "MapID": 0
+    }, 
+    {
+        "ID": 84652,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    },
+    {
+        "ID": 84662,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 84672,
+        "Type": "Auto",
+        "MapID": 1
+    },  
+    {
+        "ID": 84682,
+        "Type": "Auto",
+        "MapID": 1
+    },
+    {
+        "ID": 84692,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 84702,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 84712,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 84722,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 84792,
+        "Type": "Auto",
+        "MapID": 0
+    },
+    {
+        "ID": 84732,
+        "Type": "Npc",
+        "MapID": 3,
+        "Pos": [32572, 32789],
+        "NpcName": "甘特"
+    },
+    {
+        "ID": 84742,
+        "Type": "Item",
+        "MapID": 3,
+        "ItemID": 239
+    },
+    {
+        "ID": 84752,
+        "Type": "Npc",
+        "MapID": 0,
+        "Pos": [32372, 32934],
+        "NpcName": "傑維斯"
+    }
+
+
+
+]

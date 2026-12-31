@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item android:gravity="right">
+                <shape android:shape="rectangle">
+                    <size android:height="24.0dip" android:width="40.0dip" />
+                    <solid android:color="@color/botColorCheckBoxUncheckedPressed" />
+                    <corners android:radius="12.0dip" />
+                </shape>
+            </item>
+            <item android:gravity="right">
+                <shape android:shape="rectangle">
+                    <size android:height="24.0dip" android:width="40.0dip" />
+                    <solid android:color="@color/botColorHover" />
+                    <corners android:radius="12.0dip" />
+                    <padding android:left="2.0dip" android:top="2.0dip" android:right="2.0dip" android:bottom="2.0dip" />
+                </shape>
+            </item>
+            <item android:left="16.0dip">
+                <shape android:shape="oval">
+                    <size android:height="20.0dip" android:width="20.0dip" />
+                    <solid android:color="#ffffffff" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

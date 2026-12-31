@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:auto="http://schemas.android.com/apk/res-auto"
+    android:background="@color/botColorBackground"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/tabsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.flyco.tablayout.SlidingTabLayout
+            android:layout_gravity="fill_vertical"
+            android:id="@android:id/tabs"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            auto:tl_divider_color="@color/botColorTabSelected"
+            auto:tl_indicator_color="@color/botColorTabSelected"
+            auto:tl_tab_width="72dp"
+            auto:tl_textSelectColor="@color/botColorTabSelected"
+            auto:tl_textUnselectColor="@color/botColorTextSecondary"
+            auto:tl_underline_color="@color/botColorTabSelected"
+            auto:tl_underline_gravity="BOTTOM"
+            auto:tl_underline_height="1dp"/>
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager
+        android:id="@android:id/tabcontent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@android:id/button1"
+        android:layout_below="@+id/tabsContainer"/>
+    <Button
+        android:id="@android:id/button1"
+        android:background="@drawable/bg_button_container"
+        android:paddingLeft="28dp"
+        android:paddingRight="28dp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/bot_save_setting"
+        android:layout_alignParentBottom="true"
+        style="?android:attr/borderlessButtonStyle"/>
+</RelativeLayout>

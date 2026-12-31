@@ -1,0 +1,24 @@
+pObcjdHzsNPAoM3oguXBj5iU1o7tq9bHhczejef3kPj1jM7WCA==	請將以下錯誤信息上傳回報:	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\MainActivity.smali:1960
+pObcgff/sf36p/XvgsjBgJaK163kqNLehc/CjuLNkvfDjsbs14y91fTHstnFl9Tlg+j/ivL5gdu+1ImUqPPogcDbs8zfrfnMg8PKgb2g1ZX2rtfq	請開啟「顯示在其他應用程式上層」權限，以便顯示錯誤提示。	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\MainActivity.smali:2003
+pc3Nj/7RseDVoun8jf7YjqWE	通知到期时间	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\BScriptThreadSetting.smali:20068
+q8D/j8r/sefooubpjuH5j5OY273jpf3M	獨立反擊列表錯誤	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\BScriptThreadSetting.smali:33555
+pczdjunGveTKrN/HWQ==	遊戲錯誤2	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:55255
+pczdjunGveTKrN/HWA==	遊戲錯誤3	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:55299
+pczdjunGsNDeo8L5jMHlgrWK273jpf3MQJ3T5YDR6orq44jvgA==	遊戲主線程出錯誤!重啟遊戲	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:60457
+pdfdgfTDsub+otz8g8HDgpyq2oLLpf/iiPj7gM/gWYb75YjKl9mou6XY4I7v77LB+qzdzo7H9IKWgdSk2w==	隊長掛機設定資訊錯誤,同步隊長掛機設定失敗	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:128807
+qcjagNPPvMHDo+HLWFmL77TZoqk=	免費試用30分鐘	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:213248
+q8TujdbRsNXao+HLjuHega6v1KbpbXpFQQ==	特工使用到期日 -- 	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:213404
+peTAgMz9s/HZo+H8guXBj5iUCA==	驗證發生錯誤:	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:213467
+pcH4gMvQbg==	錯誤:	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:213503
+peTAgMz9ZoHp653Jz1M=	驗證2錯誤:	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:214220
+qtHajertsfHNoe79juvdjr6f2pvoouvkid/fjs/mk/zOjtjV1YWTHaXK2o73xL3oxqL7xojp7A==	服務器回傳錯誤，請檢查網絡,重新連接。	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:214277
+qdjIjerhs8rZrfnMg8PKiI6814HLpdDChP/BjeTYk87Jiu7l	啟動碼錯誤，將自動停止。	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:214418
+qcjagNPPvMHDo+HLWFmL77TZoqk=	免費試用30分鐘	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:214615
+q8TujdbRsNXao+HLjuHega6v1KbpbXpFQQ==	特工使用到期日 -- 	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:214849
+pczdjunGsNDeo8L5jMHlgrWK273jpf3MQJ3T5YDR6orq44jvgA==	遊戲主線程出錯誤!重啟遊戲	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread$ScriptMain.smali:224681
+o/Hege3bvMLBaJLnyo/d8telrdTH2LDh2JHjzQ==	）錯誤,無法啟動特工	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ZScriptThread.smali:919
+pcH4gMvQdY3+2pDh2I7s3dWZiNbV8LTo4w==	錯誤!回傳為空白。	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\script\ScriptGamePlugin\PluginLib.smali:5247
+qcXAgMDcveTKrN/H	列表錯誤	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\service\FloatingViewService$13$GetSkillListTaskThread2.smali:189
+qcXAgMDcveTKrN/H	列表錯誤	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\service\FloatingViewService$14$GetSkillListTaskThread.smali:962
+peTAgMz9sczUouD0R4HF7Ne1utnw9bLtxJL5y4Lmz4rC/obKu9WIvqTUyA==	驗證失敗,請先輸入正確驗證序號	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\service\FloatingViewService$50$CloudBackUpTask.smali:2457
+qen+jcH2GY/s/ZDUzo/419W5uhmlwfiAy9B9	天堂M特工新版(錯誤)	C:\Github\lineageM_agent\out\apk-smali\smali\com\lineagem\pronew\service\FloatingViewService.smali:15721

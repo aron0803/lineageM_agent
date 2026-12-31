@@ -1,0 +1,3287 @@
+unique: 3274, badutf8: 0
+
+
+地圖：   <- p015/C0882.java
+
+掛機時長：   <- p015/C0882.java
+
+當前葉子：   <- p015/C0882.java
+
+當前金幣：   <- p015/C0882.java
+
+經驗：   <- p015/C0882.java
+
+背包狀態：   <- p015/C0882.java
+
+金幣：   <- p015/C0882.java
+ -    <- p016/C0941.java
+ -l /data/local/tmp/libload_x64.so   <- p015/C0882.java
+ /data/local/tmp/libload_x64.so   <- p015/C0882.java
+ :    <- com/lineagem/botv3/service/FloatingViewService.java
+ x    <- p015/C0882.java
+ 分鐘   <- p016/C0941.java
+ 名玩家同時攻擊，回城休息後恢復掛機   <- p015/C0882.java
+ 名玩家同時攻擊，回城切換掛機地圖   <- p015/C0882.java
+ 守護星技能   <- p015/C0882.java
+ 守護星技能    <- p015/C0882.java
+ 已死亡，結束探險   <- p015/C0882.java
+ 已死亡，結束收集   <- p015/C0882.java
+ 探險完成，結束探險   <- p015/C0882.java
+ 收集完成，結束收集   <- p015/C0882.java
+ 施放    <- p015/C0882.java
+ 樓   <- p015/C0882.java
+ 樓，購買    <- p015/C0882.java
+ 秒後恢復掛機   <- p015/C0882.java
+ 秒後關閉頁面   <- p015/C0882.java
+ 組隊   <- p015/C0882.java
+ 至目標   <- com/lineagem/botv3/service/FloatingViewService.java
+ 進行探險   <- p015/C0882.java
+ 進行收集   <- p015/C0882.java
+ 階段 BUFF   <- p015/C0882.java
+%   <- p015/C0882.java
+%02d:%02d   <- com/lineagem/botv3/model/C0725.java
+%02d:%02d:%02d   <- p099/C2073.java
+%1$.4f%%/小時   <- p015/C0882.java
+%1$d（%2$.4f%%）   <- p015/C0882.java
+%）   <- p015/C0882.java
+(.*?)\[(.*?)\]   <- p138/AsyncTaskC2645.java
+*   <- com/lineagem/botv3/service/FloatingViewService.java
+,   <- com/lineagem/botv3/service/FloatingViewService.java
+, worldID=   <- p062/C1451.java
+, zoneID=   <- p062/C1451.java
+-   <- p016/C0892.java
+--end--   <- p015/RunnableC0887.java
+--split--   <- com/lineagem/botv3/service/FloatingViewService.java
+.*?$   <- p015/C0882.java
+.apk   <- com/lineagem/botv3/MainActivity.java
+.dat   <- com/lineagem/botv3/service/FloatingViewService.java
+.provider   <- com/lineagem/botv3/MainActivity.java
+.txt   <- com/lineagem/botv3/service/FloatingViewService.java
+/   <- p015/C0882.java
+/com.lineagem.botv3.xml   <- p015/C0882.java
+/data/local/tmp/   <- p015/C0882.java
+/data/local/tmp/inject12   <- p015/C0882.java
+/data/local/tmp/inject12 -i    <- p015/C0882.java
+/data/local/tmp/inject12a   <- p015/C0882.java
+/data/local/tmp/inject12a -pkg zygote64 -lib /data/local/tmp/libload_arm64.so   <- p015/C0882.java
+/data/local/tmp/inject64   <- p015/C0882.java
+/data/local/tmp/inject64    <- p015/C0882.java
+/data/local/tmp/libload_arm64.so   <- p015/C0882.java
+/data/local/tmp/libload_x64.so   <- p015/C0882.java
+/data/local/tmp/libplugin64.bin   <- p015/C0882.java
+/小時
+當前等級：   <- p015/C0882.java
+0   <- com/lineagem/botv3/service/FloatingViewService.java
+0123456789abcdef   <- p092/C1972.java
+1,000,000   <- p062/C1449.java
+1,500,000   <- p062/C1449.java
+1.8.68   <- com/lineagem/botv3/service/FloatingViewService.java
+120   <- p044/C1244.java
+120,000   <- p062/C1449.java
+180   <- p044/C1244.java
+180,000   <- p062/C1449.java
+19c9c7d6f2224ed3a443b35b72f2a81f6c3805f94148fae2200cbd9b1e915e0c   <- p092/C1972.java
+1區   <- p062/C1459.java
+200,000   <- p062/C1449.java
+20261209210513   <- com/lineagem/botv3/MainActivity.java
+240,000   <- p062/C1449.java
+250,000   <- p062/C1449.java
+261209   <- com/lineagem/botv3/MainActivity.java
+2區   <- p062/C1459.java
+30   <- com/lineagem/botv3/service/FloatingViewService.java
+300,000   <- p062/C1449.java
+3區   <- p062/C1459.java
+450,000   <- p062/C1449.java
+5,000   <- p062/C1449.java
+50,000   <- p062/C1449.java
+60   <- p044/C1244.java
+6E2557B8546C2388   <- com/lineagem/botv3/service/FloatingViewService.java
+6週年生日蛋糕   <- p062/C1472.java
+75a9a4d8182e8cdc8285709cb540f812c62bba5c5b3c0d4ffe1274881524fdf0   <- p092/C1972.java
+90,000   <- p062/C1449.java
+900,000   <- p062/C1449.java
+:   <- com/lineagem/botv3/service/FloatingViewService.java
+;   <- com/lineagem/botv3/service/FloatingViewService.java
+>>   <- p048/C1301.java
+AE3525C338A29E393DB4ABD8652BDEC9B753B55C   <- com/lineagem/botv3/service/FloatingViewService.java
+ALBINO_SPORE_FOREST   <- p062/C1459.java
+ALBINO_SULFUR_AREA   <- p062/C1459.java
+ALBINO_WATERFALL_AREA   <- p062/C1459.java
+ANT_CAVE_OF_CHAOS_1_1   <- p062/C1459.java
+ANT_CAVE_OF_CHAOS_1_2   <- p062/C1459.java
+ANT_CAVE_OF_CHAOS_2_1   <- p062/C1459.java
+ANT_CAVE_OF_CHAOS_3   <- p062/C1459.java
+ANT_FLOOR_1_1_R   <- p062/C1461.java
+ANT_FLOOR_1_2_R   <- p062/C1461.java
+ANT_FLOOR_2_1_R   <- p062/C1461.java
+ANT_FLOOR_2_2_R   <- p062/C1461.java
+ANT_FLOOR_3_R   <- p062/C1461.java
+AUTH_FAILED   <- p015/C0882.java
+Appellation.json   <- p062/C1457.java
+ArtiFact_Slot_01   <- p062/C1459.java
+ArtiFact_Slot_02   <- p062/C1459.java
+ArtiFact_Slot_03   <- p062/C1459.java
+ArtiFact_Slot_04   <- p062/C1459.java
+ArtiFact_Slot_05   <- p062/C1459.java
+Asia/Shanghai   <- p015/C0882.java
+BUFF   <- p015/C0882.java
+BUFF技能列表   <- p044/C1244.java
+Btn_1   <- p015/C0882.java
+Btn_10   <- p015/C0882.java
+Btn_5   <- p015/C0882.java
+Btn_Accept   <- p015/C0882.java
+Btn_Active_Off   <- p015/C0882.java
+Btn_Active_On   <- p015/C0882.java
+Btn_Buy   <- p015/C0882.java
+Btn_Buy>>Text_KRW   <- p015/C0882.java
+Btn_Disabled   <- p015/C0882.java
+Btn_Donate   <- p015/C0882.java
+Btn_Dungeon   <- p015/C0882.java
+Btn_Equip_Off   <- p015/C0882.java
+Btn_Event_Off   <- p015/C0882.java
+Btn_Inactive_Off   <- p015/C0882.java
+Btn_Inactive_On   <- p015/C0882.java
+Btn_Normal   <- com/lineagem/botv3/service/FloatingViewService.java
+Btn_Normal>>Label   <- com/lineagem/botv3/service/FloatingViewService.java
+Btn_Off   <- p015/C0882.java
+Btn_On   <- p015/C0882.java
+Btn_Other_Off   <- p015/C0882.java
+Btn_Pressed   <- p015/C0882.java
+Btn_Pressed>>Label   <- p015/C0882.java
+Btn_Select   <- p015/C0882.java
+BuffCard.json   <- p016/C0945.java
+Button   <- p015/C0882.java
+CB_Check   <- p015/C0882.java
+DRAGON_CENTER_1_R   <- p062/C1461.java
+DRAGON_CENTER_2_R   <- p062/C1461.java
+DRAGON_NORTH_3_R   <- p062/C1461.java
+DRAGON_NORTH_4_R   <- p062/C1461.java
+DRAGON_NORTH_5_R   <- p062/C1461.java
+DRAGON_NORTH_6_R   <- p062/C1461.java
+Discord通知服務   <- p044/C1244.java
+Discord通知服務網址   <- p044/C1244.java
+Failed to obtain UI.   <- p048/C1301.java
+GIRAN_CASTLE_FLOOR_1_R   <- p062/C1459.java
+GIRAN_CASTLE_FLOOR_2_R   <- p062/C1459.java
+GIRAN_CASTLE_FLOOR_3_R   <- p062/C1459.java
+GIRAN_FLOOR_1_R   <- p062/C1461.java
+GIRAN_FLOOR_2_R   <- p062/C1461.java
+GIRAN_FLOOR_3_R   <- p062/C1461.java
+GLUDIN_FLOOR_1_R   <- p062/C1461.java
+GLUDIN_FLOOR_2_R   <- p062/C1461.java
+GLUDIN_FLOOR_3_R   <- p062/C1461.java
+GLUDIN_FLOOR_4_R   <- p062/C1461.java
+GLUDIN_FLOOR_5_R   <- p062/C1461.java
+GLUDIN_FLOOR_6_R   <- p062/C1461.java
+GMT+8   <- com/lineagem/botv3/model/C0725.java
+GOLEM_LAB_EAST   <- p062/C1459.java
+GOLEM_LAB_SOUTH   <- p062/C1459.java
+GOLEM_LAB_WEST   <- p062/C1459.java
+HEINE_FLOOR_1_R   <- p062/C1461.java
+HEINE_FLOOR_2_R   <- p062/C1461.java
+HEINE_FLOOR_3_R   <- p062/C1461.java
+HH:mm   <- com/lineagem/botv3/model/C0725.java
+Img_Disabled   <- p015/C0882.java
+Inner_Item>>Nd_Bg>>Btn_Post_Direct   <- p015/C0882.java
+Inner_Item>>Nd_Bg>>Text_Post_Title   <- p015/C0882.java
+KENT_FLOOR_1_R   <- p062/C1459.java
+KENT_FLOOR_2_R   <- p062/C1459.java
+KENT_FLOOR_3_R   <- p062/C1459.java
+Label   <- p015/C0882.java
+Label_Cost   <- p015/C0882.java
+Label_Dungeon   <- p015/C0882.java
+Label_Item   <- p015/C0882.java
+Label_Normal   <- p015/C0882.java
+LineageM   <- com/lineagem/botv3/MainActivity.java
+LineageMv3   <- com/lineagem/botv3/service/FloatingViewService.java
+Mission_Reward>>Button   <- p015/C0882.java
+MyService   <- com/lineagem/botv3/service/FloatingViewService.java
+NPC   <- p015/C0882.java
+NPC移動功能   <- p044/C1244.java
+NPC立即移動   <- p015/C0882.java
+Nd_Account>>ListView_Title>>Label   <- p015/C0882.java
+Nd_BlessPoint   <- p015/C0882.java
+Nd_CheckBox>>CheckBox   <- p015/C0882.java
+Nd_Closed   <- p015/C0882.java
+Nd_Dim   <- p015/C0882.java
+Nd_Lock   <- p015/C0882.java
+Nd_Lock_All   <- p015/C0882.java
+Nd_Number>>Text   <- p015/C0882.java
+Nd_Title>>Text_Title   <- p015/C0882.java
+Normal>>Label   <- p015/C0882.java
+PASS   <- p015/C0882.java
+PATH_FIRE_DUNGEON_FLOOR_1   <- p062/C1461.java
+PATH_FIRE_DUNGEON_FROM_CITY   <- p062/C1461.java
+PYRAMID_UNDERGROUND_CENTER   <- p062/C1459.java
+PYRAMID_UNDERGROUND_LEFT   <- p062/C1459.java
+PYRAMID_UNDERGROUND_RIGHT   <- p062/C1459.java
+Panel>>Btn_Enter   <- p015/C0882.java
+Panel>>Text_2   <- p015/C0882.java
+Pass   <- p015/C0882.java
+Pictures   <- com/lineagem/botv3/service/FloatingViewService.java
+RESPONSE_FAILED   <- com/lineagem/botv3/verification/VerifyResponse.java
+Restarted by the system due to memory pressure   <- com/lineagem/botv3/service/FloatingViewService.java
+Reward.json   <- p062/C1447.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag01_Layout   <- p015/C0882.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag01_Layout>>Nd_LuckyBag>>Btn_Cancel   <- p048/C1301.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag01_Layout>>Nd_LuckyBag>>Btn_OK   <- p015/C0882.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag01_Layout>>Nd_LuckyBag>>Nd_Amount>>Label_Num   <- p048/C1301.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag02_Layout   <- p015/C0882.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag02_Layout>>Nd_LuckyBag>>Btn_Cancel   <- p048/C1301.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag02_Layout>>Nd_LuckyBag>>Btn_OK   <- p015/C0882.java
+RootNode>>SceneRewardSelectBox>>Common_Reward_SelectBox_LuckyBag02_Layout>>Nd_LuckyBag>>Nd_Amount>>Label_Num   <- p048/C1301.java
+RootNode>>SceneTypeAttendance>>Attendance_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeAttendance>>Attendance_All_Layout>>Nd_Attendance>>Attendance_Tab_Daily>>Nd_Daily>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeBM>>Shop_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Fx_Loading   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Btn_Purchase_Batch   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Nd_List>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Shop_Tab_List_Daily>>Nd_Reward_Free>>Shop_Slot_Reward_Item_Free>>Panel>>Button_Tooltip   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Shop_Tab_List_Daily>>Nd_Reward_Free>>Shop_Slot_Reward_Item_Free>>Panel>>Img_Disabled   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Tab_1   <- p015/C0882.java
+RootNode>>SceneTypeBM>>Shop_All_Layout>>Shop_Tab_List>>Tab_1>>Panel>>Btn_Normal   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Change_Popup_Explore_Item_Layout   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>Change_Popup_Explore_Item_Layout>>Nd_Explore_Item>>Button   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardList>>ReuseScrollView_CopyFrom_ListView   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardMix>>Btn_Merge   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_Tab>>ListView_Class>>Panel>>Btn_Normal   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout>>Nd_Change_Tab>>Btn_Mix_Off   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Change_Win_Total_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardList>>ReuseScrollView_CopyFrom_ListView   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardMix>>Btn_Merge   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_Tab>>ListView_Class>>Panel>>Btn_Normal   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout>>Nd_Change_Tab>>Btn_Mix_Off   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>Doll_Win_Total_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout   <- p048/C1301.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardList>>ReuseScrollView_CopyFrom_ListView   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_CardMix>>Btn_Merge   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout>>Change_DetailView_Mix>>Nd_Card_Change>>Nd_Tab>>ListView_Class>>Panel>>Btn_Normal   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout>>Nd_Change_Tab>>Btn_Mix_Off   <- p015/C0882.java
+RootNode>>SceneTypeChangeDoll>>HolyStuff_Win_Total_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeCharacterSelect>>CharacterLayout   <- p048/C1301.java
+RootNode>>SceneTypeCharacterSelect>>CharacterLayout>>ButtonBack   <- p015/C0882.java
+RootNode>>SceneTypeClanRaid>>ClanRaid_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeClanRaid>>ClanRaid_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeClanRaid>>ClanRaid_All_Layout>>Btn_Portal   <- p015/C0882.java
+RootNode>>SceneTypeClanRaid>>ClanRaid_All_Layout>>ClanRaid_Raid>>Nd_Bg>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeCompose>>Compose_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeCompose>>Compose_All_Layout>>Compose_Production_Layout>>Nd_Common>>Btn_Production   <- p015/C0882.java
+RootNode>>SceneTypeCompose>>Compose_All_Layout>>Compose_Production_Layout>>Nd_Common>>Nd_Item>>Btn_Change   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Nd_TabMenu>>   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_ItemList>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_List>>ListView_Sort   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_List>>Nd_Button_List>>ListView_Sort_Sub   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_Production>>Btn_Production   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_Production>>Nd_Count>>Btn_Count_10   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_Production>>Nd_Count>>Btn_Count_50   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_Production>>ProgressBar>>Btn_Arrow_Top   <- p015/C0882.java
+RootNode>>SceneTypeCraft>>Production_All_Layout>>Production_Tab_List>>Nd_Production>>ProgressBar>>Label_Item_Name   <- p015/C0882.java
+RootNode>>SceneTypeCraftResult>>Production_Result_Layout   <- p048/C1301.java
+RootNode>>SceneTypeCraftResult>>Production_Result_Layout>>Btn_Ok   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>CharacterInfo_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>CharacterInfo_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>CharacterInfo_All_Layout>>Tab>>Btn_NickName_Off   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>Btn_Close   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ExpRecovery>>Nd_ExpRecoveryList>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ExpRecovery>>Nd_ExpRecoveryList>>Menu_Button>>Btn_Recovery_Free   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ItemRecovery>>Nd_ItemRecoveryList>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ItemRecovery>>Nd_ItemRecoveryList>>Menu_Button>>Btn_Recovery   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ItemRecovery>>Nd_ItemRecoveryList>>Nd_MoneyGemChange>>Btn_MoneyGem   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>DeathPenalty_Tab_ItemRecovery>>Nd_ItemRecoveryList>>Nd_MoneyGemChange>>Nd_Money   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>Tab>>Btn_ExpRecovery_Off   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>DeathPenalty_All_Layout>>Tab>>Btn_ItemRecovery_Off   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>Inventory_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>Inventory_All_Layout>>Menu_Button>>Btn_Extension   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>Memory_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>Memory_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>Memory_All_Layout>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>NpcNavigation_Popup_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFloatingUi>>NpcNavigation_Popup_Layout>>Nd_TouchDown_Ranking>>Btn_Close   <- p015/C0882.java
+RootNode>>SceneTypeFloatingUi>>NpcNavigation_Popup_Layout>>Nd_TouchDown_Ranking>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeFullScreen>>BM_Gacha_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>BM_Gacha_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Change_Fusion_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Change_Fusion_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Common_CutScene_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Common_CutScene_Layout>>Button   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Compose_Fullscreen_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Compose_Fullscreen_Layout>>Bt_Compose_Touch>>Panel_Touch>>Bt_Touch   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Compose_Fullscreen_Layout>>Panel_Success>>Btn_Ok   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Mission_Result_Layout   <- p048/C1301.java
+RootNode>>SceneTypeFullScreen>>Mission_Result_Layout>>Button_Close   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Popup_Join_Donate   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Popup_Join_Donate>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Popup_Join_Donate>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Popup_Join_Donate>>Nd_Reward>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Tab_Join_Info>>Btn_Donate   <- p015/C0882.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Tab_Join_Info>>Clan_Popup_Join_Attendance>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Tab_Join_Info>>Clan_Popup_Join_Attendance>>Nd_Attendance   <- p048/C1301.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Tab_Join_Info>>Nd_Attendance>>Btn_Reward   <- p015/C0882.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Clan_Tab_List   <- p015/C0882.java
+RootNode>>SceneTypeGuild>>Clan_WinTotal_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeHUD>>Hud_CharInfoLayout>>Btn_Status   <- p015/C0882.java
+RootNode>>SceneTypeHelpBox>>Mission_Popup_BattleRoyaleRanking_Layout>>Nd_BattleRoyaleRanking   <- p048/C1301.java
+RootNode>>SceneTypeHelpBox>>Mission_Popup_BattleRoyaleRanking_Layout>>Nd_BattleRoyaleRanking>>Btn_Center_Yes   <- p048/C1301.java
+RootNode>>SceneTypeIntro>>Intro_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeIntro>>Intro_Popup_Server_Layout   <- p048/C1301.java
+RootNode>>SceneTypeIntro>>Intro_Popup_Standby_Layout   <- p048/C1301.java
+RootNode>>SceneTypeLoading>>LoadSceneLayout   <- p048/C1301.java
+RootNode>>SceneTypeMain   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Hud_DeathPenalty_Layout>>Nd_DP_01>>Nd_Outer>>Btn_DeathPenalty   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Hud_Dungeon_Trial_Layout>>Nd_Matching   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Hud_PartyDungeon_Layout>>Nd_PartyDungeon_Matching   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Hud_WorldBoss_Btn_Layout>>Btn_WorldBoss   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Btn_All   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Btn_All_Off   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>ListView   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Nd_Icon_Inventory>>Label_Percentage   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Nd_Icon_Quest>>Btn_Quest   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Nd_Icon_Quest>>Sp_New   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Hud_TopMenu_Layout>>Nd_Set>>Nd_Icon_Store>>Btn_Store   <- p048/C1301.java
+RootNode>>SceneTypeMain>>Mission_Slot_Layout>>Btn_Skill_Slot_1   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Set_R_Top_MiniMapLayout>>Btn_On   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Set_R_Top_MiniMapLayout>>Nd_Set>>Btn_Size   <- p015/C0882.java
+RootNode>>SceneTypeMain>>Set_R_Top_MiniMapLayout>>Nd_Side_Btn>>Btn_Npc   <- p015/C0882.java
+RootNode>>SceneTypeMap>>Map_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeMap>>Map_All_Layout>>Map_Tab_Area>>Map_Tab_Area>>ListView_Button   <- com/lineagem/botv3/service/FloatingViewService.java
+RootNode>>SceneTypeMap>>Map_All_Layout>>Map_Tab_Area>>Map_Tab_Area>>Teleport_Disabled   <- p015/C0882.java
+RootNode>>SceneTypeMap>>Map_All_Layout>>Map_Tab_Area>>Map_Tab_Area>>Teleport_Enabled>>Btn_Teleport   <- p015/C0882.java
+RootNode>>SceneTypeMap>>Map_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>ListView_Button   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Competition_Lastavard   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Competition_Lastavard>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_GlobalMaster   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_MasterDungeon   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>ListView_Daily   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Mission_Popup_Party_Orim_Layout>>Nd_Popup_Daily   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Mission_Popup_Party_Orim_Layout>>Nd_Popup_Daily>>Btn_Maching   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Mission_Popup_Party_Orim_Layout>>Nd_Popup_Daily>>Btn_No   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Nd_Buy>>Btn_Buy   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Nd_Lock   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Nd_Use   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Mission_Dungeon_PartyDungeon_Detail>>Sp_Title>>Label   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_PartyDungeon>>Nd_PartyDungeon>>ListView_Dungeon   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Season   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Season>>Nd_Season>>ListView_Dungeon   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Siege   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Siege>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Special   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Special>>ListView_Daily   <- p015/C0882.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_TracesOrim   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Trial   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Trial>>Node>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_Trial>>Node>>Nd_Popup_Daily   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_Dungeon_All_Layout>>Mission_Dungeon_TrialTower   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_WorldBoss_Layout   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_WorldBoss_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeMission>>Mission_WorldBoss_Layout>>Btn_Confirm   <- p015/C0882.java
+RootNode>>SceneTypeModal>>BM_Popup_ProductInfo_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>BM_Popup_ProductInfo_Layout>>Btn_Cancel   <- p015/C0882.java
+RootNode>>SceneTypeModal>>BM_Popup_ProductInfo_Layout>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypeModal>>BM_Popup_ProductInfo_Layout>>Nd_Amount   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_MessageBox_Lack_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Common_MessageBox_Lack_Layout>>Btn_Cancel   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_MessageBox_NoneTitle_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Common_MessageBox_NoneTitle_Layout>>Bg>>Text_Info   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_MessageBox_NoneTitle_Layout>>Btn_Cancel   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_MessageBox_NoneTitle_Layout>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_Payment_DiaRecovery_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Common_Payment_DiaRecovery_Layout>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_Payment_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Common_Payment_Layout>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_Slot_Popup   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Common_Slot_Popup>>Btn_Close   <- p015/C0882.java
+RootNode>>SceneTypeModal>>DeathPenalty_Popup_Recovery_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>DeathPenalty_Popup_Recovery_Layout>>Restart>>Btn_Restart   <- p015/C0882.java
+RootNode>>SceneTypeModal>>DeathPenalty_Popup_Recovery_Layout>>Restart>>Btn_Restart_Center   <- p015/C0882.java
+RootNode>>SceneTypeModal>>DeathPenalty_Popup_Recovery_Layout>>Restart>>Text_Info   <- p015/C0882.java
+RootNode>>SceneTypeModal>>DeathPenalty_Popup_Recovery_Layout>>Restart>>Text_Info_Exception   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Intro_Popup_Standby_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Quest_Popup_QuestInfo_Layout>>Btn_Yes   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Shop_Popup_Purchase_Batch_Layout   <- p048/C1301.java
+RootNode>>SceneTypeModal>>Shop_Popup_Purchase_Batch_Layout>>Nd_Info_Detail>>Btn_Cancel   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Shop_Popup_Purchase_Batch_Layout>>Nd_Info_Detail>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypeModal>>Shop_Popup_Purchase_Batch_Layout>>Nd_Info_Detail>>ListView_List   <- p015/C0882.java
+RootNode>>SceneTypeMonsterBook>>MonsterBook_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeMonsterBook>>MonsterBook_All_Layout>>MonsterBook_CollectionView>>Nd_Monster_Info>>Nd_Info>>Nd_Reward>>Btn_Reward   <- p015/C0882.java
+RootNode>>SceneTypeMonsterBook>>MonsterBook_All_Layout>>Nd_Change_Tab>>Btn_MonsterMission_Off   <- p015/C0882.java
+RootNode>>SceneTypeMonsterBook>>MonsterBook_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeNotice>>Notice_MessageBox_NoneTitle_Layout   <- p048/C1301.java
+RootNode>>SceneTypeNpcDialogue>>NpcDialogue_All_Layout>>Nd_Npc>>Btn_TalkEnd   <- p048/C1301.java
+RootNode>>SceneTypeOption>>Option_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeOption>>Option_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeOption>>Option_All_Layout>>Option_Tab_Hunt>>ListView_Search   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_Pass>>Btn_Accept   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_Pass_Tab>>Node>>Nd_Tab_SeasonPass>>Nd_MissionInfo>>Panel_Mission>>ReuseScrollView_CopyFrom_ListView   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_Pass_Tab>>Node>>Nd_Tab_SeasonPass>>Nd_TabMenu>>Btn_Pass_Off   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_Pass_Tab>>Node>>Nd_Tab_SeasonPass>>Nd_TabMenu>>Btn_Season_Off   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_Tab>>ListView_Tab   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Pass_Popup_Receive_All   <- p015/C0882.java
+RootNode>>SceneTypePass>>Pass_All_Layout>>Pass_Popup_Receive_All>>Nd>>Btn_Yes   <- p015/C0882.java
+RootNode>>SceneTypePost>>Post_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypePost>>Post_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypePost>>Post_All_Layout>>Tab_Post>>Nd_List>>Btn_Confirm   <- p015/C0882.java
+RootNode>>SceneTypePost>>Post_All_Layout>>Tab_Post>>Nd_List>>ReuseScrollView_CopyFrom_ListView   <- p015/C0882.java
+RootNode>>SceneTypePowerSavingMode>>SleepMode   <- p048/C1301.java
+RootNode>>SceneTypeQuest>>Common_Reward_Select_Layout   <- p048/C1301.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Daily>>Btn_Daily_Off   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Daily>>Btn_Daily_On   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Guild>>Btn_Guild_Off   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Guild>>Btn_Guild_On   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Mission>>Btn_Mission_Off   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TabMenu>>Nd_Mission>>Btn_Mission_On   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Quest_Tab_Daily>>Nd_List>>ListView   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Quest_Tab_Guild>>Btn_All_Receive   <- p015/C0882.java
+RootNode>>SceneTypeQuest>>Quest_All_Layout>>Quest_Tab_Mission>>Btn_All_Receive   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>AccountInv_GridMode>>Nd_Inventory>>ScrollView>>Nd_Slot>>Slot_1>>Btn   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Btn_Confirm_On   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Btn_Sell_On   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Inventory>>Nd_Inventory>>ScrollView>>Nd_Slot>>Slot_1>>Btn   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Nd_AutoKeep>>Btn_Auto_Equipment   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Nd_AutoKeep>>Btn_Auto_Find   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Nd_SaleButton>>Btn_1   <- p015/C0882.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeStorage>>Storage_All_Layout>>Nd_TopMenu>>Label_Title   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_AutoPurchase>>Btn_Purchase   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_AutoSale>>Btn_Auto   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_AutoSale>>Btn_Sale   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_Button>>Btn_Confirm   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_SaleButton>>Btn_10   <- p015/C0882.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Nd_TopMenu>>Btn_Close   <- p048/C1301.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Store_Sale   <- p048/C1301.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Store_SaleInventory   <- p048/C1301.java
+RootNode>>SceneTypeStore>>Store_All_Layout>>Store_Sell   <- p048/C1301.java
+RootNode>>SceneTypeTrade>>Trade_All_Layout   <- p048/C1301.java
+RootNode>>SceneTypeTrade>>Trade_All_Layout>>Btn_Close   <- p048/C1301.java
+RootNode>>rootUpdateScene>>Content_Layout   <- p048/C1301.java
+RootNode>>rootUpdateScene>>Modal_Layout>>Update_Popup_Error_Layout   <- p048/C1301.java
+RootNode>>rootUpdateScene>>Modal_Layout>>Update_Popup_Error_Layout>>Btn_Yes   <- p048/C1301.java
+RootNode>>rootUpdateScene>>Modal_Layout>>Update_Popup_Update_Layout   <- p048/C1301.java
+RootNode>>rootUpdateScene>>Modal_Layout>>Update_Popup_Update_Layout>>Btn_Yes   <- p048/C1301.java
+RoutineView.json   <- p062/C1442.java
+SELF   <- p044/C1244.java
+SHA-256   <- p092/C1972.java
+Season副本   <- p015/C0882.java
+ServerName.json   <- p062/C1437.java
+Service is already exists   <- com/lineagem/botv3/MainActivity.java
+Sp_New   <- p048/C1301.java
+Started by app or component   <- com/lineagem/botv3/service/FloatingViewService.java
+TALKING_ISLAND_DUNGEON_1   <- p062/C1461.java
+TEMPLE_FLOOR_1_R   <- p062/C1459.java
+TEMPLE_FLOOR_2_R   <- p062/C1459.java
+TEMPLE_FLOOR_3_R   <- p062/C1459.java
+TRAINING_FLOOR_1_R   <- p062/C1461.java
+TRAINING_FLOOR_2_R   <- p062/C1461.java
+TRAINING_FLOOR_3_R   <- p062/C1461.java
+Text   <- p048/C1301.java
+Text_Title   <- p015/C0882.java
+Text__Cost   <- p015/C0882.java
+Text__ItemName   <- p015/C0882.java
+TpG_nm7mhach.8xdj.vjxEAqTuXptuFMvzts.YbEXDeB7xHCrNr7VvQsWcW-XvFQ   <- com/lineagem/botv3/service/FloatingViewService.java
+UI-   <- com/lineagem/botv3/service/FloatingViewService.java
+UNBREAKABLE   <- p015/C0882.java
+UTF-8   <- com/lineagem/botv3/service/FloatingViewService.java
+Zone{name='   <- p062/C1451.java
+[   <- p015/C0882.java
+[HH:mm:ss]    <- com/lineagem/botv3/service/FloatingViewService.java
+[每日]冰之女王的冰封監獄   <- p062/C1473.java
+[每日]捕獲黃金龍   <- p062/C1473.java
+[每日]探索被佔領的沼澤   <- p062/C1473.java
+[每日]潘朵拉的寶箱   <- p062/C1473.java
+[每日]潘朵拉的藏寶圖   <- p062/C1473.java
+[每日]甦醒的冰之女王   <- p062/C1473.java
+[每日]異界的次元傳送點   <- p062/C1473.java
+[每日]萬聖節廣場   <- p015/C0882.java
+[每日]調查巨蟻女皇產卵地   <- p062/C1473.java
+[每日]迎秋敲葫蘆   <- p062/C1473.java
+[每日]重陽節打瓜   <- p062/C1473.java
+\n   <- p138/AsyncTaskC2629.java
+\|   <- p048/C1301.java
+]   <- p015/C0882.java
+^   <- p015/C0882.java
+^(.*?)\[(.*?)]$   <- p015/C0882.java
+^(.+)\[(.+)]$   <- p017/C0977.java
+^持有數量:([0-9]+)$   <- p048/C1301.java
+^捐獻\(([0-9])\/([0-9])\)$   <- p015/C0882.java
+activity   <- com/lineagem/botv3/ApplicationEx.java
+activityDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+activityDungeon0703   <- com/lineagem/botv3/service/FloatingViewService.java
+activityDungeon1002   <- com/lineagem/botv3/service/FloatingViewService.java
+activityDungeon2   <- com/lineagem/botv3/service/FloatingViewService.java
+albinoBasin   <- com/lineagem/botv3/service/FloatingViewService.java
+android.intent.action.VIEW   <- com/lineagem/botv3/MainActivity.java
+android.permission.READ_PHONE_STATE   <- com/lineagem/botv3/MainActivity.java
+android.permission.WRITE_EXTERNAL_STORAGE   <- com/lineagem/botv3/MainActivity.java
+android.settings.MANAGE_ALL_FILES_ACCESS_PERMISSION   <- com/lineagem/botv3/MainActivity.java
+android.settings.action.MANAGE_OVERLAY_PERMISSION   <- com/lineagem/botv3/MainActivity.java
+antCaveOfChaos   <- com/lineagem/botv3/service/FloatingViewService.java
+application/vnd.android.package-archive   <- com/lineagem/botv3/MainActivity.java
+arm64-v8a   <- p015/C0882.java
+blacklist   <- com/lineagem/botv3/service/FloatingViewService.java
+bmshop   <- com/lineagem/botv3/service/FloatingViewService.java
+chat_id   <- p099/C2071.java
+chmod -R 777 /data/local/tmp   <- p015/C0882.java
+circusSquare   <- com/lineagem/botv3/service/FloatingViewService.java
+classExpedition   <- com/lineagem/botv3/service/FloatingViewService.java
+clipboard   <- com/lineagem/botv3/service/FloatingViewService.java
+com.gamania.lineagem   <- com/lineagem/botv3/service/FloatingViewService.java
+com.gamania.lineagem:id/ncmop_login_left_login_list_view   <- p015/C0882.java
+content   <- p099/C2076.java
+dailyCraft   <- com/lineagem/botv3/service/FloatingViewService.java
+dailyDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+eternalSnowfield   <- com/lineagem/botv3/service/FloatingViewService.java
+failed   <- com/lineagem/botv3/verification/BackupResult.java
+fishing   <- com/lineagem/botv3/service/FloatingViewService.java
+flameDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+forgottenIsland   <- com/lineagem/botv3/service/FloatingViewService.java
+giranDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+guildAttendance   <- com/lineagem/botv3/service/FloatingViewService.java
+guildDonation   <- com/lineagem/botv3/service/FloatingViewService.java
+guildQuest   <- com/lineagem/botv3/service/FloatingViewService.java
+helper   <- com/lineagem/botv3/MainActivity.java
+hiddenDragonPlace   <- com/lineagem/botv3/service/FloatingViewService.java
+hiddenForest   <- com/lineagem/botv3/service/FloatingViewService.java
+hide   <- com/lineagem/botv3/service/FloatingViewService.java
+holyStuffExpedition   <- com/lineagem/botv3/service/FloatingViewService.java
+https://api.telegram.org/bot<REDACTED>/sendMessage   <- p099/C2071.java
+https://linkapi.gdlmg.net/api/autodown/getversionlink?id=2   <- p138/AsyncTaskC2633.java
+https://linkapi.gdlmg.net/api/autodown/getversionlink?id=3   <- p138/AsyncTaskC2633.java
+inPlaceMode   <- com/lineagem/botv3/service/FloatingViewService.java
+ingame   <- p015/C0882.java
+ingame/   <- p015/C0882.java
+inject12.bin   <- p015/C0882.java
+inject12a.bin   <- p015/C0882.java
+inject64.bin   <- p015/C0882.java
+interdimensionalRift   <- com/lineagem/botv3/service/FloatingViewService.java
+itemFilter   <- com/lineagem/botv3/service/FloatingViewService.java
+key must be between 1 and 256 bytes   <- p099/C2061.java
+landOfAbandoned   <- com/lineagem/botv3/service/FloatingViewService.java
+landOfDemon   <- com/lineagem/botv3/service/FloatingViewService.java
+layout_inflater   <- com/lineagem/botv3/service/FloatingViewService.java
+libhelper.so   <- p092/C1972.java
+libload_arm64.bin   <- p015/C0882.java
+libload_arm64.so   <- p015/C0882.java
+libload_x64.bin   <- p015/C0882.java
+libload_x64.so   <- p015/C0882.java
+libplugin64.bin   <- p015/C0882.java
+limitedTimeDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+magicDollExpedition   <- com/lineagem/botv3/service/FloatingViewService.java
+memoryIsland   <- com/lineagem/botv3/service/FloatingViewService.java
+monsterFilter   <- com/lineagem/botv3/service/FloatingViewService.java
+notInPlaceMode   <- com/lineagem/botv3/service/FloatingViewService.java
+notifyService   <- com/lineagem/botv3/service/FloatingViewService.java
+package:   <- com/lineagem/botv3/MainActivity.java
+partyDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+partyDungeonDeathKnight   <- com/lineagem/botv3/service/FloatingViewService.java
+partyLeader   <- com/lineagem/botv3/service/FloatingViewService.java
+partyMember   <- com/lineagem/botv3/service/FloatingViewService.java
+pirateIsland   <- com/lineagem/botv3/service/FloatingViewService.java
+replenish   <- com/lineagem/botv3/service/FloatingViewService.java
+rm /data/local/tmp/inject12 /data/local/tmp/inject12a /data/local/tmp/inject64 /data/local/tmp/libload_x64.so /data/local/tmp/libload_arm64.so   <- p015/C0882.java
+schedule   <- com/lineagem/botv3/service/FloatingViewService.java
+sensor   <- p099/C2062.java
+setenforce 0   <- p015/C0882.java
+specialDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+success   <- p095/C2012.java
+switchCharacter   <- com/lineagem/botv3/service/FloatingViewService.java
+tE6QRmkHv7y7qt!fsWm.xLXcmM2D*ex7sbqeij_vM7GR.fQ2uqQNYtEv*qL_8PV6   <- p015/C0882.java
+teleportable   <- com/lineagem/botv3/service/FloatingViewService.java
+text   <- p099/C2071.java
+timePicker   <- com/lineagem/botv3/service/FloatingViewService.java
+trainingDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+trialDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+trialTower   <- com/lineagem/botv3/service/FloatingViewService.java
+trialTowerHardMode   <- com/lineagem/botv3/service/FloatingViewService.java
+uiautomator dump    <- p015/C0882.java
+useItem   <- com/lineagem/botv3/service/FloatingViewService.java
+wildDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+wildMap   <- com/lineagem/botv3/service/FloatingViewService.java
+wild_map   <- com/lineagem/botv3/service/FloatingViewService.java
+window   <- com/lineagem/botv3/service/FloatingViewService.java
+worldBoss   <- com/lineagem/botv3/service/FloatingViewService.java
+worldDungeon   <- com/lineagem/botv3/service/FloatingViewService.java
+x86_64   <- p092/C1972.java
+yyyy-MM-dd HH:mm   <- p015/C0882.java
+zygote64   <- p015/C0882.java
+∞   <- p015/C0882.java
+、   <- p016/C0915.java
+【   <- p099/C2071.java
+】：   <- p099/C2071.java
+一般   <- p015/C0882.java
+一般地監時間補充寶石 (刻印)   <- p062/C1444.java
+一般地監時間補充寶石 (活動)   <- p062/C1444.java
+一般地監時間補充寶石(刻印)   <- p062/C1444.java
+一般地監時間補充寶石(期間)   <- p062/C1444.java
+一般地監時間補充寶石(活動)   <- p062/C1444.java
+一般地監時間補充寶石(綁定)   <- p062/C1444.java
+一般地監補充寶石 (刻印)   <- p062/C1444.java
+一般地監補充寶石 (活動)   <- p062/C1444.java
+一般地監補充寶石(刻印)   <- p062/C1444.java
+一般地監補充寶石(期間)   <- p062/C1444.java
+一般地監補充寶石(活動)   <- p062/C1444.java
+一般地監補充寶石(綁定)   <- p062/C1444.java
+一般捐獻   <- p015/C0882.java
+一般變身抽卡包(活動)   <- p062/C1444.java
+一般魔法娃娃抽卡包(活動)   <- p062/C1444.java
+一般魔法娃娃箱(綁定)   <- p015/C0882.java
+一鍵購買道具   <- p015/C0882.java
+丁爾   <- p062/C1465.java
+七彩爆擊   <- p062/C1439.java
+三位一體   <- p062/C1470.java
+三重矢   <- p062/C1470.java
+不朽者   <- p062/C1470.java
+不滅的庇護(1階)   <- p062/C1444.java
+不滅的庇護(2階)   <- p062/C1444.java
+不滅的庇護(3階)   <- p062/C1444.java
+世界副本   <- p015/C0882.java
+世界樹的成長徽章(活動)   <- p062/C1467.java
+世界首領   <- p015/C0882.java
+世界首領寶箱   <- p062/C1444.java
+世界首領戰鬥   <- p044/C1244.java
+世界首領戰鬥時間   <- p044/C1244.java
+世界首領打開寶箱   <- p044/C1244.java
+世界首領技能   <- p062/C1470.java
+世界首領時段一   <- p044/C1244.java
+世界首領時段三   <- p044/C1244.java
+世界首領時段二   <- p044/C1244.java
+世界首領時段五   <- p044/C1244.java
+世界首領時段六   <- p044/C1244.java
+世界首領時段四   <- p044/C1244.java
+世界首領死亡離開   <- p044/C1244.java
+世界首領死亡離開秒數   <- p044/C1244.java
+世界首領補給   <- p044/C1244.java
+世界首領跳過世界副本   <- p044/C1244.java
+世界首領進入   <- p044/C1244.java
+世界首領進入時間   <- p044/C1244.java
+世界首領過濾撿物   <- p044/C1244.java
+世界首領過濾撿物哈爾巴斯的執念   <- p044/C1244.java
+世界首領過濾撿物強化戰鬥卷軸   <- p044/C1244.java
+世界首領過濾撿物治癒藥水   <- p044/C1244.java
+世界首領過濾撿物聖物製作硬幣   <- p044/C1244.java
+世界首領過濾撿物裝備強化卷軸   <- p044/C1244.java
+世界首領過濾撿物防禦強化卷軸   <- p044/C1244.java
+世界首領過濾撿物魔法卷軸   <- p044/C1244.java
+世界首領過濾撿物魔法娃娃召喚卷軸   <- p044/C1244.java
+世界首領過濾撿物魔法娃娃箱   <- p044/C1244.java
+世界首領過濾撿物魔法娃娃製作硬幣   <- p044/C1244.java
+世界首領過濾撿物龍之珍珠   <- p044/C1244.java
+世界首領過濾撿物龍之鑽石   <- p044/C1244.java
+世界首領鎖定裝備   <- p044/C1244.java
+世界首領鎖定裝備列表   <- p044/C1244.java
+世界首領鎖定裝備組   <- p044/C1244.java
+世界首領鎖定裝備組編號   <- p044/C1244.java
+世界首領離開   <- p044/C1244.java
+世界首領離開時間   <- p044/C1244.java
+世界首領龍之珍珠   <- p044/C1244.java
+中毒   <- p062/C1467.java
+主動怪物優先攻擊   <- p015/C0882.java
+乾枯的不毛之地   <- p062/C1451.java
+乾枯的沙漠地帶   <- p062/C1451.java
+五色珍珠(恢復)   <- p015/C0882.java
+亞丁吉普賽村   <- p062/C1451.java
+亞丁商團   <- p062/C1465.java
+亞丁城地監   <- p062/C1451.java
+亞丁村莊   <- p062/C1451.java
+亞丁英雄的成長藥水   <- p062/C1444.java
+亞丁英雄的特殊成長氣息   <- p015/C0882.java
+亞丁鄉村俱樂部   <- p062/C1451.java
+亞修   <- p062/C1465.java
+亞克魔   <- p062/C1472.java
+亞特蘭提斯   <- p062/C1459.java
+亞特蘭提斯（力量）   <- p062/C1451.java
+亞特蘭提斯（智慧）   <- p062/C1451.java
+亞特蘭提斯（速度）   <- p062/C1451.java
+亞特蘭提斯（體力）   <- p062/C1451.java
+亞里巴瑪   <- p062/C1459.java
+亡者的墓穴   <- p062/C1451.java
+交易所   <- p015/C0882.java
+京城武的唯一的龍之珍珠(刻印)   <- p062/C1444.java
+京城武的禮物(龍之珍珠)(刻印)   <- p062/C1444.java
+人物扣血   <- p044/C1244.java
+人物死亡   <- p015/C0882.java
+人物資訊   <- p015/C0882.java
+仙后座的料理   <- p015/C0882.java
+仙后座的料理 (活動)   <- p062/C1444.java
+仙后座的料理(活動)   <- p062/C1444.java
+仙后座的祝福卷軸   <- p062/C1444.java
+仙后座的祝福卷軸 (活動)   <- p062/C1444.java
+仙后座的祝福卷軸(活動)   <- p062/C1444.java
+以太結晶體(刻印)   <- p062/C1444.java
+任務   <- p015/C0882.java
+任務合成卡片   <- p044/C1244.java
+任務獎勵   <- p044/C1244.java
+任務獎勵時段   <- p044/C1244.java
+任務獎勵時段一   <- p044/C1244.java
+任務獎勵時段七   <- p044/C1244.java
+任務獎勵時段三   <- p044/C1244.java
+任務獎勵時段二   <- p044/C1244.java
+任務獎勵時段五   <- p044/C1244.java
+任務獎勵時段八   <- p044/C1244.java
+任務獎勵時段六   <- p044/C1244.java
+任務獎勵時段四   <- p044/C1244.java
+任務獎勵自定時段   <- p044/C1244.java
+任務獎勵自定時段分鐘   <- p044/C1244.java
+任務獎勵自定時段小時   <- p044/C1244.java
+任務製作   <- p044/C1244.java
+任務製作道具   <- p044/C1244.java
+任務選擇獎勵   <- p048/C1301.java
+伊娃王國   <- p062/C1451.java
+伊娃王國入口   <- p062/C1451.java
+伊娃王國地監 1 樓   <- p062/C1451.java
+伊娃王國地監 2 樓   <- p062/C1451.java
+伊娃王國地監 3 樓   <- p062/C1451.java
+佩特拉後裔村   <- p062/C1451.java
+佩特拉的強化戰鬥卷軸   <- p062/C1467.java
+佩特拉的強化戰鬥卷軸(活動)   <- p062/C1444.java
+佩特拉的龍之珍珠   <- p062/C1467.java
+佩特拉的龍之珍珠(活動)   <- p062/C1444.java
+佩特拉盜賊團野營地   <- p062/C1451.java
+佩特拉綠洲   <- p062/C1451.java
+使用守護星技能    <- p015/C0882.java
+使用快捷鍵    <- p015/C0882.java
+使用裝備交換釣魚貨幣   <- p015/C0882.java
+侏儒城地監   <- p062/C1451.java
+侏儒城村莊   <- p062/C1451.java
+侏儒盜賊   <- p015/C0882.java
+侏儒部落   <- p062/C1451.java
+侏儒部落(東)   <- p062/C1451.java
+侏儒部落(西)   <- p062/C1451.java
+依詩蒂   <- p062/C1439.java
+保存備份失敗   <- com/lineagem/botv3/service/FloatingViewService.java
+保存路徑失敗   <- com/lineagem/botv3/service/FloatingViewService.java
+保管裝備   <- p015/C0882.java
+保羅   <- p062/C1459.java
+信念之塔   <- p062/C1442.java
+信念之塔 1 樓   <- p062/C1451.java
+信念之塔 1樓移動卷軸   <- p062/C1444.java
+信念之塔 1樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔 1樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔 1樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔 1樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔 2 樓   <- p062/C1451.java
+信念之塔 2樓移動卷軸   <- p062/C1444.java
+信念之塔 2樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔 2樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔 2樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔 2樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔 3 樓   <- p062/C1451.java
+信念之塔 3樓移動卷軸   <- p062/C1444.java
+信念之塔 3樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔 3樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔 3樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔 3樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔 4 樓   <- p062/C1451.java
+信念之塔 4樓移動卷軸   <- p062/C1444.java
+信念之塔 4樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔 4樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔 4樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔 4樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔1樓傳送符   <- p062/C1444.java
+信念之塔1樓支配符咒   <- p062/C1444.java
+信念之塔1樓移動卷軸   <- p062/C1444.java
+信念之塔1樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔1樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔1樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔1樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔2樓傳送符   <- p062/C1444.java
+信念之塔2樓支配符咒   <- p062/C1444.java
+信念之塔2樓移動卷軸   <- p062/C1444.java
+信念之塔2樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔2樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔2樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔2樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔3樓傳送符   <- p062/C1444.java
+信念之塔3樓支配符咒   <- p062/C1444.java
+信念之塔3樓移動卷軸   <- p062/C1444.java
+信念之塔3樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔3樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔3樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔3樓移動卷軸(活動)   <- p062/C1444.java
+信念之塔4樓傳送符   <- p062/C1444.java
+信念之塔4樓支配符咒   <- p062/C1444.java
+信念之塔4樓移動卷軸   <- p062/C1444.java
+信念之塔4樓移動卷軸 (刻印)   <- p062/C1444.java
+信念之塔4樓移動卷軸 (活動)   <- p062/C1444.java
+信念之塔4樓移動卷軸(刻印)   <- p062/C1444.java
+信念之塔4樓移動卷軸(活動)   <- p062/C1444.java
+信箱   <- p015/C0882.java
+信箱道具   <- p044/C1244.java
+信箱道具時段   <- p044/C1244.java
+信箱道具時段一   <- p044/C1244.java
+信箱道具時段七   <- p044/C1244.java
+信箱道具時段三   <- p044/C1244.java
+信箱道具時段二   <- p044/C1244.java
+信箱道具時段五   <- p044/C1244.java
+信箱道具時段八   <- p044/C1244.java
+信箱道具時段六   <- p044/C1244.java
+信箱道具時段四   <- p044/C1244.java
+信箱道具自定時段   <- p044/C1244.java
+信箱道具自定時段分鐘   <- p044/C1244.java
+信箱道具自定時段小時   <- p044/C1244.java
+修理武器   <- p044/C1244.java
+修理武器    <- p015/C0882.java
+倉庫   <- p015/C0882.java
+倉庫管理員   <- p062/C1465.java
+倫得   <- p062/C1459.java
+倫德羅   <- p062/C1465.java
+倫提斯耳環選擇箱   <- p062/C1449.java
+傑德勒   <- p062/C1465.java
+傑洛根   <- p062/C1465.java
+備份數據異常，無法成功恢復。   <- p138/AsyncTaskC2629.java
+備份發生錯誤，請稍候重試。   <- p138/AsyncTaskC2628.java
+催化石選擇箱   <- p062/C1449.java
+傭兵團已死亡，結束派遣   <- p015/C0882.java
+傭兵團派遣完成，結束派遣   <- p015/C0882.java
+傲慢之塔   <- p062/C1442.java
+傲慢之塔 1 樓   <- p062/C1451.java
+傲慢之塔 10 樓   <- p062/C1451.java
+傲慢之塔 10樓移動卷軸   <- p062/C1444.java
+傲慢之塔 10樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 10樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 10樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 10樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 2 樓   <- p062/C1451.java
+傲慢之塔 2樓移動卷軸   <- p062/C1444.java
+傲慢之塔 2樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 2樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 2樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 2樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 3 樓   <- p062/C1451.java
+傲慢之塔 3樓移動卷軸   <- p062/C1444.java
+傲慢之塔 3樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 3樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 3樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 3樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 4 樓   <- p062/C1451.java
+傲慢之塔 4樓移動卷軸   <- p062/C1444.java
+傲慢之塔 4樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 4樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 4樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 4樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 5 樓   <- p062/C1451.java
+傲慢之塔 5樓移動卷軸   <- p062/C1444.java
+傲慢之塔 5樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 5樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 5樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 5樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 6 樓   <- p062/C1451.java
+傲慢之塔 6樓移動卷軸   <- p062/C1444.java
+傲慢之塔 6樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 6樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 6樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 6樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 7 樓   <- p062/C1451.java
+傲慢之塔 7樓移動卷軸   <- p062/C1444.java
+傲慢之塔 7樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 7樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 7樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 7樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 8 樓   <- p062/C1451.java
+傲慢之塔 8樓移動卷軸   <- p062/C1444.java
+傲慢之塔 8樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 8樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 8樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 8樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔 9 樓   <- p062/C1451.java
+傲慢之塔 9樓移動卷軸   <- p062/C1444.java
+傲慢之塔 9樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔 9樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔 9樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔 9樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔10樓傳送符   <- p062/C1444.java
+傲慢之塔10樓支配符咒   <- p062/C1444.java
+傲慢之塔10樓移動卷軸   <- p062/C1444.java
+傲慢之塔10樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔10樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔10樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔10樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔1樓傳送   <- p062/C1459.java
+傲慢之塔1樓支配符咒   <- p062/C1444.java
+傲慢之塔2樓傳送符   <- p062/C1444.java
+傲慢之塔2樓支配符咒   <- p062/C1444.java
+傲慢之塔2樓移動卷軸   <- p062/C1444.java
+傲慢之塔2樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔2樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔2樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔2樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔3樓傳送符   <- p062/C1444.java
+傲慢之塔3樓支配符咒   <- p062/C1444.java
+傲慢之塔3樓移動卷軸   <- p062/C1444.java
+傲慢之塔3樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔3樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔3樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔3樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔4樓傳送符   <- p062/C1444.java
+傲慢之塔4樓支配符咒   <- p062/C1444.java
+傲慢之塔4樓移動卷軸   <- p062/C1444.java
+傲慢之塔4樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔4樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔4樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔4樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔5樓傳送符   <- p062/C1444.java
+傲慢之塔5樓支配符咒   <- p062/C1444.java
+傲慢之塔5樓移動卷軸   <- p062/C1444.java
+傲慢之塔5樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔5樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔5樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔5樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔6樓傳送符   <- p062/C1444.java
+傲慢之塔6樓支配符咒   <- p062/C1444.java
+傲慢之塔6樓移動卷軸   <- p062/C1444.java
+傲慢之塔6樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔6樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔6樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔6樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔7樓傳送符   <- p062/C1444.java
+傲慢之塔7樓支配符咒   <- p062/C1444.java
+傲慢之塔7樓移動卷軸   <- p062/C1444.java
+傲慢之塔7樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔7樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔7樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔7樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔8樓傳送符   <- p062/C1444.java
+傲慢之塔8樓支配符咒   <- p062/C1444.java
+傲慢之塔8樓移動卷軸   <- p062/C1444.java
+傲慢之塔8樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔8樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔8樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔8樓移動卷軸(活動)   <- p062/C1444.java
+傲慢之塔9樓傳送符   <- p062/C1444.java
+傲慢之塔9樓支配符咒   <- p062/C1444.java
+傲慢之塔9樓移動卷軸   <- p062/C1444.java
+傲慢之塔9樓移動卷軸 (刻印)   <- p062/C1444.java
+傲慢之塔9樓移動卷軸 (活動)   <- p062/C1444.java
+傲慢之塔9樓移動卷軸(刻印)   <- p062/C1444.java
+傲慢之塔9樓移動卷軸(活動)   <- p062/C1444.java
+傲慢及信念之塔入口   <- p062/C1451.java
+傲慢的祝福   <- p062/C1467.java
+傲慢與信念之塔   <- p062/C1459.java
+傲慢與信念之塔時間補充寶石   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石 (刻印)   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石 (活動)   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石(刻印)   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石(期間)   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石(活動)   <- p062/C1444.java
+傲慢與信念之塔時間補充寶石(綁定)   <- p062/C1444.java
+傳送到血盟任務地圖   <- p015/C0882.java
+傳送回家的卷軸(刻印)   <- p062/C1444.java
+傳送回家的卷軸(血盟)(刻印)   <- p062/C1444.java
+傳送控制戒指 (刻印)   <- p062/C1444.java
+傳送確認彈窗   <- p015/C0882.java
+優先攻擊傲慢之塔監視者   <- p044/C1244.java
+優先攻擊傲慢之塔頂樓石板   <- p044/C1244.java
+優先攻擊傲慢之塔頂樓隱藏首領   <- p044/C1244.java
+優先攻擊史萊姆   <- p044/C1244.java
+優先攻擊夢幻之島雲精靈王   <- p044/C1244.java
+優先攻擊夢魘之島四屬性首領   <- p044/C1244.java
+優先攻擊夢魘之島惡夢的獨角獸   <- p044/C1244.java
+優先攻擊夢魘之島惡夢的獨角獸技能   <- p044/C1244.java
+優先攻擊存活的黑暗妖精敗兵   <- p044/C1244.java
+優先攻擊海賊島精銳怪物   <- p044/C1244.java
+優先攻擊被遺棄的黑魔法實驗體   <- p044/C1244.java
+優化釣魚   <- p044/C1244.java
+優秀的釣竿   <- p015/C0882.java
+元素治癒   <- p062/C1470.java
+光之手環選擇箱   <- p062/C1449.java
+光之皮夾克選擇箱   <- p062/C1449.java
+光之肩甲選擇箱   <- p062/C1449.java
+光箭   <- p062/C1470.java
+光輝之光   <- p062/C1470.java
+克哈丁   <- p062/C1465.java
+兔子少女的禮物箱   <- p015/C0882.java
+入侵的艾比諾不死鳥   <- p062/C1472.java
+入場傳送門   <- p062/C1459.java
+入場傳送門 A   <- p062/C1459.java
+入場傳送門 B   <- p062/C1459.java
+入場傳送門 C   <- p062/C1459.java
+入場傳送門 D   <- p062/C1459.java
+入場傳送門 E   <- p062/C1459.java
+入場傳送門 F   <- p062/C1459.java
+入場券用完   <- p015/C0882.java
+內城門   <- p015/C0882.java
+內建橘水   <- p044/C1244.java
+內建藥水類型   <- p044/C1244.java
+全日   <- p016/C0941.java
+全部治癒術   <- p062/C1470.java
+全面恢復   <- p062/C1439.java
+全面減免   <- p062/C1439.java
+全面重生   <- p062/C1470.java
+全面重生 Lv.1   <- p062/C1470.java
+全面重生 Lv.2   <- p062/C1470.java
+全面重生 Lv.3   <- p062/C1470.java
+其他   <- p015/C0882.java
+其他地監反擊動作   <- p044/C1244.java
+其他地監尋路反擊動作   <- p044/C1244.java
+其他地監尋路逃跑動作   <- p044/C1244.java
+其他地監逃跑動作   <- p044/C1244.java
+冥想術   <- p062/C1467.java
+冥法軍王的方塊   <- p062/C1459.java
+冰之女王   <- p015/C0882.java
+冰之女王的秘密箱子(活動)   <- p015/C0882.java
+冰凍的冰之女王   <- p015/C0882.java
+冰凍的高級龍之沙漏(活動)   <- p062/C1444.java
+冰凍的高級龍之沙漏箱(活動)   <- p062/C1444.java
+冰凍的龍之沙漏(活動)   <- p062/C1444.java
+冰凍的龍之沙漏箱(活動)   <- p062/C1444.java
+冰宮的秘密地圖(活動)   <- p015/C0882.java
+冰宮的秘密鑰匙(活動)   <- p015/C0882.java
+冰宮的隱藏房間   <- p015/C0882.java
+冰湖   <- p062/C1451.java
+冰錐   <- p062/C1470.java
+凝固的熔岩地帶   <- p062/C1451.java
+凱倫   <- p062/C1465.java
+出現異常：   <- com/lineagem/botv3/service/FloatingViewService.java
+切換備份失敗   <- p015/C0882.java
+切換到 世界副本   <- p015/C0882.java
+切換到 組隊副本   <- p015/C0882.java
+切換地圖補給   <- p044/C1244.java
+切換掛機點    <- p015/C0882.java
+切換槍手快速射擊技能   <- p015/C0882.java
+切換稱號    <- p015/C0882.java
+切換至    <- p015/C0882.java
+切換至 一般等級   <- p015/C0882.java
+切換至 任務圖鑑   <- p015/C0882.java
+切換至 合成 頁面   <- p015/C0882.java
+切換至 存入道具   <- p015/C0882.java
+切換至 日常 頁面   <- p015/C0882.java
+切換至 活動   <- p015/C0882.java
+切換至 活動 頁面   <- p015/C0882.java
+切換至 血盟 頁面   <- p015/C0882.java
+切換至 領取道具   <- p015/C0882.java
+切換至備份    <- p015/C0882.java
+切換裝備組    <- p015/C0882.java
+切換角色任務獎勵   <- p044/C1244.java
+切換角色信箱道具   <- p044/C1244.java
+切換角色列表   <- p044/C1244.java
+切換角色前切換裝備組   <- p044/C1244.java
+切換角色前切換裝備組編號   <- p044/C1244.java
+切換角色後切換裝備組   <- p044/C1244.java
+切換角色後切換裝備組編號   <- p044/C1244.java
+切換角色怪物圖鑑   <- p044/C1244.java
+切換角色掛機排程完成   <- p044/C1244.java
+切換角色掛機排程完成編號   <- p044/C1244.java
+切換角色死亡   <- p044/C1244.java
+切換角色死亡次數   <- p044/C1244.java
+切換角色死亡編號   <- p044/C1244.java
+切換角色每日任務完成   <- p044/C1244.java
+切換角色每日任務完成編號   <- p044/C1244.java
+切換角色重啟遊戲   <- p044/C1244.java
+切換龍鬥士龍之精通技能   <- p015/C0882.java
+初始化   <- p015/C0882.java
+刪除道具    <- p015/C0882.java
+到達掛機地圖   <- p015/C0882.java
+到達每天進入次數上限   <- p015/C0882.java
+副本   <- p048/C1301.java
+創建隊伍   <- p015/C0882.java
+劇毒之雨   <- p062/C1467.java
+劇毒爆發   <- p062/C1467.java
+劇毒風暴   <- p062/C1467.java
+力量之血   <- p062/C1470.java
+力量銅像   <- p062/C1459.java
+加速術   <- p062/C1470.java
+助手版本：261209   <- com/lineagem/botv3/service/FloatingViewService.java
+努力的憑證(活動)   <- p062/C1467.java
+努里奇恩   <- p062/C1465.java
+勾選購買    <- p015/C0882.java
+化身   <- p062/C1470.java
+北島   <- p062/C1451.java
+北邊地區傳送師   <- p062/C1459.java
+北部沙漠地帶   <- p062/C1451.java
+半自動   <- p015/C0882.java
+半自動BUFF技能列表   <- p044/C1244.java
+半自動使用道具   <- p044/C1244.java
+半自動使用道具列表   <- p044/C1244.java
+半自動修理武器   <- p044/C1244.java
+半自動優先攻擊地龍突襲   <- p044/C1244.java
+半自動優先攻擊水龍突襲   <- p044/C1244.java
+半自動優先攻擊沙蟲突襲   <- p044/C1244.java
+半自動優先攻擊風龍突襲   <- p044/C1244.java
+半自動回魔技能一   <- p044/C1244.java
+半自動回魔技能二   <- p044/C1244.java
+半自動回魔技能反擊停止一   <- p044/C1244.java
+半自動回魔技能反擊停止二   <- p044/C1244.java
+半自動回魔技能秒數一   <- p044/C1244.java
+半自動回魔技能秒數二   <- p044/C1244.java
+半自動回魔技能編號一   <- p044/C1244.java
+半自動回魔技能編號二   <- p044/C1244.java
+半自動回魔技能血量一   <- p044/C1244.java
+半自動回魔技能血量二   <- p044/C1244.java
+半自動回魔技能魔量一   <- p044/C1244.java
+半自動回魔技能魔量二   <- p044/C1244.java
+半自動守護星依詩蒂   <- p044/C1244.java
+半自動守護星依詩蒂類型   <- p044/C1244.java
+半自動守護星塞尼斯   <- p044/C1244.java
+半自動守護星塞尼斯類型   <- p044/C1244.java
+半自動守護星宙斯   <- p044/C1244.java
+半自動守護星宙斯類型   <- p044/C1244.java
+半自動守護星格立特   <- p044/C1244.java
+半自動守護星格立特類型   <- p044/C1244.java
+半自動守護星阿頓   <- p044/C1244.java
+半自動守護星阿頓類型   <- p044/C1244.java
+半自動守護者加速術   <- p044/C1244.java
+半自動守護者加速術反擊停止   <- p044/C1244.java
+半自動守護者加速術秒數   <- p044/C1244.java
+半自動守護者加速術類型   <- p044/C1244.java
+半自動強化戰鬥卷軸   <- p044/C1244.java
+半自動指定怪物技能列表   <- p044/C1244.java
+半自動攻擊技能列表   <- p044/C1244.java
+半自動槍手魔法射擊   <- p044/C1244.java
+半自動槍手魔法射擊類型   <- p044/C1244.java
+半自動模式   <- p044/C1244.java
+半自動模式運行中   <- p015/C0882.java
+半自動橘水   <- p044/C1244.java
+半自動橘水血量   <- p044/C1244.java
+半自動死神連續技能   <- p044/C1244.java
+半自動白水   <- p044/C1244.java
+半自動白水血量   <- p044/C1244.java
+半自動範圍技能列表   <- p044/C1244.java
+半自動紅水   <- p044/C1244.java
+半自動紅水血量   <- p044/C1244.java
+半自動組隊模式   <- p044/C1244.java
+半自動聖物   <- p044/C1244.java
+半自動聖物類型   <- p044/C1244.java
+半自動血量回城   <- p044/C1244.java
+半自動血量回城血量   <- p044/C1244.java
+半自動血量守護星   <- p044/C1244.java
+半自動血量守護星技能   <- p044/C1244.java
+半自動血量守護星血量   <- p044/C1244.java
+半自動血量瞬移   <- p044/C1244.java
+半自動血量瞬移血量   <- p044/C1244.java
+半自動補充葉子   <- p044/C1244.java
+半自動補血技能一   <- p044/C1244.java
+半自動補血技能三   <- p044/C1244.java
+半自動補血技能二   <- p044/C1244.java
+半自動補血技能反擊停止一   <- p044/C1244.java
+半自動補血技能反擊停止三   <- p044/C1244.java
+半自動補血技能反擊停止二   <- p044/C1244.java
+半自動補血技能秒數一   <- p044/C1244.java
+半自動補血技能秒數三   <- p044/C1244.java
+半自動補血技能秒數二   <- p044/C1244.java
+半自動補血技能編號一   <- p044/C1244.java
+半自動補血技能編號三   <- p044/C1244.java
+半自動補血技能編號二   <- p044/C1244.java
+半自動補血技能血量一   <- p044/C1244.java
+半自動補血技能血量三   <- p044/C1244.java
+半自動補血技能血量二   <- p044/C1244.java
+半自動補血技能魔量一   <- p044/C1244.java
+半自動補血技能魔量三   <- p044/C1244.java
+半自動補血技能魔量二   <- p044/C1244.java
+半自動解毒   <- p044/C1244.java
+半自動解毒類型   <- p044/C1244.java
+半自動解石化   <- p044/C1244.java
+半自動解石化類型   <- p044/C1244.java
+半自動變身   <- p044/C1244.java
+半自動變身類型   <- p044/C1244.java
+半自動選擇玩家按鈕一   <- p044/C1244.java
+半自動選擇玩家按鈕三   <- p044/C1244.java
+半自動選擇玩家按鈕二   <- p044/C1244.java
+半自動選擇目標按鈕   <- p044/C1244.java
+半自動選擇血盟按鈕   <- p044/C1244.java
+半自動開怪技能   <- p044/C1244.java
+半自動開怪技能名稱   <- p044/C1244.java
+半自動開怪技能魔量   <- p044/C1244.java
+半自動防禦強化卷軸   <- p044/C1244.java
+半自動附魔強化   <- p044/C1244.java
+半自動附魔強化類型   <- p044/C1244.java
+半自動隱藏召喚獸   <- p044/C1244.java
+半自動隱藏技能動畫   <- p044/C1244.java
+半自動隱藏攻擊動畫   <- p044/C1244.java
+半自動隱藏狀態動畫   <- p044/C1244.java
+半自動雷神進階技能   <- p044/C1244.java
+半自動騎士專家技能   <- p044/C1244.java
+半自動魔劍士連續技能   <- p044/C1244.java
+半自動魔法娃娃   <- p044/C1244.java
+半自動魔法娃娃類型   <- p044/C1244.java
+半自動魔法屏障   <- p044/C1244.java
+半自動魔法屏障血量   <- p044/C1244.java
+半自動魔法屏障類型   <- p044/C1244.java
+半自動龍之珍珠   <- p044/C1244.java
+半自動龍鬥士連續技能   <- p044/C1244.java
+半自動龍鬥士龍之精通   <- p044/C1244.java
+半自動龍鬥士龍之精通類型   <- p044/C1244.java
+南邊地區傳送師   <- p062/C1459.java
+南部地區   <- p062/C1451.java
+南部沙漠地帶   <- p062/C1451.java
+卡伊琳   <- p062/C1465.java
+卡拉帕斯島   <- p062/C1451.java
+卡林    <- p062/C1459.java
+卡片   <- p015/C0882.java
+卡諾斯的強化戰鬥卷軸   <- p062/C1467.java
+卡諾斯的強化戰鬥卷軸(活動)   <- p062/C1444.java
+卡諾斯的龍之珍珠   <- p062/C1467.java
+卡諾斯的龍之珍珠(活動)   <- p062/C1444.java
+印章石(刻印)   <- p062/C1444.java
+印章選擇箱   <- p062/C1449.java
+卸下發射物   <- p015/C0882.java
+原地   <- com/lineagem/botv3/service/FloatingViewService.java
+原地掛機   <- p016/C0941.java
+原地掛機反擊動作   <- p044/C1244.java
+原地掛機尋路反擊動作   <- p044/C1244.java
+原地掛機尋路逃跑動作   <- p044/C1244.java
+原地掛機逃跑動作   <- p044/C1244.java
+反擊   <- p015/C0882.java
+反擊BUFF技能列表   <- p044/C1244.java
+反擊人數逃跑   <- p044/C1244.java
+反擊人數逃跑人數   <- p044/C1244.java
+反擊人數逃跑動作   <- p044/C1244.java
+反擊回魔技能一   <- p044/C1244.java
+反擊回魔技能二   <- p044/C1244.java
+反擊回魔技能秒數一   <- p044/C1244.java
+反擊回魔技能秒數二   <- p044/C1244.java
+反擊回魔技能編號一   <- p044/C1244.java
+反擊回魔技能編號二   <- p044/C1244.java
+反擊回魔技能血量一   <- p044/C1244.java
+反擊回魔技能血量二   <- p044/C1244.java
+反擊回魔技能魔量一   <- p044/C1244.java
+反擊回魔技能魔量二   <- p044/C1244.java
+反擊地龍的魔眼   <- p044/C1244.java
+反擊守護星依詩蒂   <- p044/C1244.java
+反擊守護星依詩蒂類型   <- p044/C1244.java
+反擊守護星塞尼斯   <- p044/C1244.java
+反擊守護星塞尼斯類型   <- p044/C1244.java
+反擊守護星宙斯   <- p044/C1244.java
+反擊守護星宙斯類型   <- p044/C1244.java
+反擊守護星格立特   <- p044/C1244.java
+反擊守護星格立特類型   <- p044/C1244.java
+反擊守護星阿頓   <- p044/C1244.java
+反擊守護星阿頓類型   <- p044/C1244.java
+反擊戰鬥卷軸   <- p044/C1244.java
+反擊技能列表   <- p044/C1244.java
+反擊時血量不足，回城休息後恢復掛機   <- p015/C0882.java
+反擊時血量不足，回城切換掛機地圖   <- p015/C0882.java
+反擊橘水   <- p044/C1244.java
+反擊橘水血量   <- p044/C1244.java
+反擊死神連續技能   <- p044/C1244.java
+反擊水龍的魔眼   <- p044/C1244.java
+反擊火龍的魔眼   <- p044/C1244.java
+反擊炎魔的庇護   <- p044/C1244.java
+反擊白水   <- p044/C1244.java
+反擊白水血量   <- p044/C1244.java
+反擊紅水   <- p044/C1244.java
+反擊紅水血量   <- p044/C1244.java
+反擊血量不足   <- p044/C1244.java
+反擊血量不足動作   <- p044/C1244.java
+反擊血量不足血量   <- p044/C1244.java
+反擊血量守護星   <- p044/C1244.java
+反擊血量守護星技能   <- p044/C1244.java
+反擊血量守護星血量   <- p044/C1244.java
+反擊補血技能一   <- p044/C1244.java
+反擊補血技能二   <- p044/C1244.java
+反擊補血技能秒數一   <- p044/C1244.java
+反擊補血技能秒數二   <- p044/C1244.java
+反擊補血技能編號一   <- p044/C1244.java
+反擊補血技能編號二   <- p044/C1244.java
+反擊補血技能血量一   <- p044/C1244.java
+反擊補血技能血量二   <- p044/C1244.java
+反擊補血技能魔量一   <- p044/C1244.java
+反擊補血技能魔量二   <- p044/C1244.java
+反擊超時   <- p044/C1244.java
+反擊超時動作   <- p044/C1244.java
+反擊超時時間   <- p044/C1244.java
+反擊超時，回城休息後恢復掛機   <- p015/C0882.java
+反擊超時，回城切換掛機地圖   <- p015/C0882.java
+反擊距離   <- p044/C1244.java
+反擊距離格數   <- p044/C1244.java
+反擊鎖定裝備   <- p044/C1244.java
+反擊鎖定裝備列表   <- p044/C1244.java
+反擊鎖定裝備組   <- p044/C1244.java
+反擊鎖定裝備組編號   <- p044/C1244.java
+反擊防禦強化卷軸   <- p044/C1244.java
+反擊附魔強化   <- p044/C1244.java
+反擊附魔強化血量   <- p044/C1244.java
+反擊附魔強化類型   <- p044/C1244.java
+反擊附魔武器   <- p044/C1244.java
+反擊附魔武器血量   <- p044/C1244.java
+反擊雷神進階技能   <- p044/C1244.java
+反擊頂級庇護   <- p044/C1244.java
+反擊風龍的魔眼   <- p044/C1244.java
+反擊騎士專家技能   <- p044/C1244.java
+反擊騎士淨化   <- p044/C1244.java
+反擊魔劍士連續技能   <- p044/C1244.java
+反擊魔法屏障   <- p044/C1244.java
+反擊魔法屏障血量   <- p044/C1244.java
+反擊魔法屏障類型   <- p044/C1244.java
+反擊黑名單   <- p044/C1244.java
+反擊龍之珍珠   <- p044/C1244.java
+反擊龍鬥士連續技能   <- p044/C1244.java
+取出裝備   <- p015/C0882.java
+取消勾選    <- p015/C0882.java
+受祝福的 對武器施法的卷軸(刻印)   <- p015/C0882.java
+受祝福的 對盔甲施法的卷軸(刻印)   <- p015/C0882.java
+受祝福的 瞬間移動卷軸(刻印)   <- p062/C1444.java
+受祝福的 瞬間移動卷軸(活動)   <- p062/C1444.java
+受祝福的 瞬間移動卷軸(血盟商店)   <- p062/C1444.java
+受祝福的 魔法卷軸(魔法屏障)(綠洲)   <- p062/C1444.java
+受祝福的海賊的項鍊   <- p062/C1444.java
+受詛咒的 對武器施法的卷軸(刻印)   <- p015/C0882.java
+受詛咒的 對盔甲施法的卷軸(刻印)   <- p015/C0882.java
+受詛咒的殭屍王   <- p062/C1472.java
+古代人的村莊   <- p062/C1451.java
+古代人的隱藏村莊   <- p062/C1451.java
+古代巨人墓穴   <- p062/C1451.java
+古代巨人墓穴時間補充寶石   <- p062/C1444.java
+古代巨人墓穴時間補充寶石 (刻印)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石 (活動)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石(刻印)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石(期間)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石(活動)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石(特殊副本)   <- p062/C1444.java
+古代巨人墓穴時間補充寶石(綁定)   <- p062/C1444.java
+古代硬幣(崩壞之島專用)   <- p062/C1444.java
+古代精靈墓穴   <- p062/C1451.java
+古代精靈墓穴時間補充寶石   <- p062/C1444.java
+古代精靈墓穴時間補充寶石 (刻印)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石 (活動)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石(刻印)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石(期間)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石(活動)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石(特殊副本)   <- p062/C1444.java
+古代精靈墓穴時間補充寶石(綁定)   <- p062/C1444.java
+古魯丁地監 1 樓   <- p062/C1451.java
+古魯丁地監 2 樓   <- p062/C1451.java
+古魯丁地監 3 樓   <- p062/C1451.java
+古魯丁地監 4 樓   <- p062/C1451.java
+古魯丁地監 5 樓   <- p062/C1451.java
+古魯丁地監 6 樓   <- p062/C1451.java
+古魯丁地監 7 樓   <- p062/C1451.java
+古魯丁地監入口   <- p062/C1451.java
+古魯丁村莊   <- p062/C1451.java
+古龍的聖地   <- p062/C1451.java
+只支援解析度 1280x720 DPI 240，請重新設定後再試   <- com/lineagem/botv3/service/FloatingViewService.java
+召喚聖物    <- p015/C0882.java
+召喚魔法娃娃    <- p015/C0882.java
+史奈普戒指選擇箱   <- p062/C1449.java
+吉倫之家   <- p062/C1451.java
+吉彌尼   <- p062/C1465.java
+吉爾塔斯的復活   <- p062/C1451.java
+名譽金幣   <- p015/C0882.java
+向隊員    <- p015/C0882.java
+吸魔裝備   <- p044/C1244.java
+吸魔裝備停用開怪   <- p044/C1244.java
+吸魔裝備列表   <- p044/C1244.java
+吸魔裝備最低魔量   <- p044/C1244.java
+吸魔裝備最高魔量   <- p044/C1244.java
+周末世界副本時間補充寶石   <- p062/C1444.java
+周末世界副本時間補充寶石 (刻印)   <- p062/C1444.java
+周末世界副本時間補充寶石 (活動)   <- p062/C1444.java
+周末世界副本時間補充寶石(刻印)   <- p062/C1444.java
+周末世界副本時間補充寶石(期間)   <- p062/C1444.java
+周末世界副本時間補充寶石(活動)   <- p062/C1444.java
+周末世界副本時間補充寶石(綁定)   <- p062/C1444.java
+咒術師努喬爾爾斯   <- p062/C1472.java
+哈汀的傳送至    <- p015/C0882.java
+哈爾巴斯的執念   <- p015/C0882.java
+哈金   <- p062/C1465.java
+唯一的傳送回家的卷軸(刻印)   <- p062/C1444.java
+唯一的瞬間移動卷軸(刻印)   <- p062/C1444.java
+商品資訊   <- p015/C0882.java
+商城   <- p015/C0882.java
+商城一併購買   <- p015/C0882.java
+商城加載中   <- p015/C0882.java
+商城每日免費獎勵   <- p044/C1244.java
+商城購物   <- p044/C1244.java
+商城購物一般地監補充寶石   <- p044/C1244.java
+商城購物倫提斯耳環選擇箱   <- p044/C1244.java
+商城購物催化石選擇箱   <- p044/C1244.java
+商城購物光之手環選擇箱   <- p044/C1244.java
+商城購物光之皮夾克選擇箱   <- p044/C1244.java
+商城購物光之肩甲選擇箱   <- p044/C1244.java
+商城購物印章選擇箱   <- p044/C1244.java
+商城購物史奈普戒指選擇箱   <- p044/C1244.java
+商城購物徽章選擇箱   <- p044/C1244.java
+商城購物拋棄之地補充寶石   <- p044/C1244.java
+商城購物村莊   <- p044/C1244.java
+商城購物武器卷軸箱   <- p044/C1244.java
+商城購物盔甲卷軸箱   <- p044/C1244.java
+商城購物聖物抽卡18萬   <- p044/C1244.java
+商城購物聖物抽卡24萬   <- p044/C1244.java
+商城購物聖物抽卡30萬   <- p044/C1244.java
+商城購物聖物抽卡5萬   <- p044/C1244.java
+商城購物聖物抽卡9萬   <- p044/C1244.java
+商城購物聖物抽卡週一   <- p044/C1244.java
+商城購物聖物抽卡週三   <- p044/C1244.java
+商城購物聖物抽卡週二   <- p044/C1244.java
+商城購物聖物抽卡週五   <- p044/C1244.java
+商城購物聖物抽卡週六   <- p044/C1244.java
+商城購物聖物抽卡週四   <- p044/C1244.java
+商城購物聖物抽卡週日   <- p044/C1244.java
+商城購物聖物製作硬幣箱   <- p044/C1244.java
+商城購物艾比諾盆地時間補充寶石   <- p044/C1244.java
+商城購物艾比諾盆地時間補充寶石數量   <- p044/C1244.java
+商城購物變身抽卡18萬   <- p044/C1244.java
+商城購物變身抽卡24萬   <- p044/C1244.java
+商城購物變身抽卡30萬   <- p044/C1244.java
+商城購物變身抽卡5萬   <- p044/C1244.java
+商城購物變身抽卡9萬   <- p044/C1244.java
+商城購物變身抽卡週一   <- p044/C1244.java
+商城購物變身抽卡週三   <- p044/C1244.java
+商城購物變身抽卡週二   <- p044/C1244.java
+商城購物變身抽卡週五   <- p044/C1244.java
+商城購物變身抽卡週六   <- p044/C1244.java
+商城購物變身抽卡週四   <- p044/C1244.java
+商城購物變身抽卡週日   <- p044/C1244.java
+商城購物變身製作硬幣箱   <- p044/C1244.java
+商城購物高級刻印裝備箱   <- p044/C1244.java
+商城購物魔法娃娃抽卡18萬   <- p044/C1244.java
+商城購物魔法娃娃抽卡24萬   <- p044/C1244.java
+商城購物魔法娃娃抽卡30萬   <- p044/C1244.java
+商城購物魔法娃娃抽卡5萬   <- p044/C1244.java
+商城購物魔法娃娃抽卡9萬   <- p044/C1244.java
+商城購物魔法娃娃抽卡週一   <- p044/C1244.java
+商城購物魔法娃娃抽卡週三   <- p044/C1244.java
+商城購物魔法娃娃抽卡週二   <- p044/C1244.java
+商城購物魔法娃娃抽卡週五   <- p044/C1244.java
+商城購物魔法娃娃抽卡週六   <- p044/C1244.java
+商城購物魔法娃娃抽卡週四   <- p044/C1244.java
+商城購物魔法娃娃抽卡週日   <- p044/C1244.java
+商城購物魔法娃娃製作硬幣箱   <- p044/C1244.java
+商城購物龍之水晶選擇箱   <- p044/C1244.java
+商城購物龍之珍珠   <- p044/C1244.java
+商城購物龍之珍珠數量   <- p044/C1244.java
+商城購物龍之鑽石   <- p044/C1244.java
+商城購物龍之龍玉   <- p044/C1244.java
+商城金幣   <- p044/C1244.java
+商城金幣數量   <- p044/C1244.java
+啟動操作   <- p044/C1244.java
+啟動遊戲   <- p015/C0882.java
+啟用    <- p015/C0882.java
+嘲諷   <- p062/C1470.java
+回城   <- p015/C0882.java
+回城休息   <- p044/C1244.java
+回城休息    <- p015/C0882.java
+回城休息切換地圖   <- p044/C1244.java
+回城休息時間   <- p044/C1244.java
+回城後切換掛機地圖   <- p015/C0882.java
+回城逃跑補給   <- p044/C1244.java
+回城逃跑重設   <- p044/C1244.java
+回城逃跑重設時間   <- p044/C1244.java
+回魔技能一   <- p044/C1244.java
+回魔技能二   <- p044/C1244.java
+回魔技能秒數一   <- p044/C1244.java
+回魔技能秒數二   <- p044/C1244.java
+回魔技能編號一   <- p044/C1244.java
+回魔技能編號二   <- p044/C1244.java
+回魔技能血量一   <- p044/C1244.java
+回魔技能血量二   <- p044/C1244.java
+回魔技能魔量一   <- p044/C1244.java
+回魔技能魔量二   <- p044/C1244.java
+國王的狩獵地   <- p062/C1451.java
+國王艾歐丁的強化戰鬥卷軸   <- p062/C1467.java
+國王艾歐丁的強化戰鬥卷軸(活動)   <- p062/C1444.java
+國王艾歐丁的龍之珍珠   <- p062/C1467.java
+國王艾歐丁的龍之珍珠(活動)   <- p062/C1444.java
+圖鑑   <- p015/C0882.java
+地圖   <- p015/C0882.java
+地屬性地區   <- p062/C1459.java
+地獄炎魔   <- p062/C1472.java
+地獄監督官   <- p062/C1472.java
+地監時間用完   <- p015/C0882.java
+地裂術   <- p062/C1470.java
+地龍的魔眼   <- p015/C0882.java
+埃斯卡洛斯   <- p062/C1442.java
+埃斯卡洛斯,納格巴斯的禮拜堂時間補充寶石   <- p062/C1444.java
+埃斯卡洛斯,納格巴斯的禮拜堂時間補充寶石(刻印)   <- p062/C1444.java
+埃斯卡洛斯,納格巴斯的禮拜堂時間補充寶石(期間)   <- p062/C1444.java
+埃斯卡洛斯,納格巴斯的禮拜堂時間補充寶石(活動)   <- p062/C1444.java
+埃斯卡洛斯,納格巴斯的禮拜堂時間補充寶石(綁定)   <- p062/C1444.java
+埃斯卡洛斯入口   <- p062/C1451.java
+埃斯卡洛斯時間補充寶石   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石 (刻印)   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石 (活動)   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石(刻印)   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石(期間)   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石(活動)   <- p062/C1444.java
+埃斯卡洛斯時間補充寶石(綁定)   <- p062/C1444.java
+埃斯卡洛斯（人造物 III）   <- p062/C1451.java
+埃斯卡洛斯（人造物 II）   <- p062/C1451.java
+埃斯卡洛斯（人造物 IV）   <- p062/C1451.java
+埃斯卡洛斯（人造物 I）   <- p062/C1451.java
+埃斯卡洛斯（人造物 V）   <- p062/C1451.java
+埃爾頻   <- p062/C1465.java
+城堡   <- p015/C0882.java
+城堡商店   <- p044/C1244.java
+城堡商店名譽金幣   <- p044/C1244.java
+城堡商店救護證書   <- p044/C1244.java
+城堡商店變身製作硬幣   <- p044/C1244.java
+城堡商店高級祝福粉末   <- p044/C1244.java
+城堡商店魔法娃娃製作硬幣   <- p044/C1244.java
+城堡商店龍之珍珠   <- p044/C1244.java
+堅固的釣竿   <- p015/C0882.java
+塔奇   <- p062/C1465.java
+塞尼斯   <- p062/C1439.java
+墮落的執政官   <- p062/C1459.java
+墮落的平原   <- p062/C1451.java
+墮落的平原時間補充寶石 (刻印)   <- p062/C1444.java
+墮落的平原時間補充寶石 (活動)   <- p062/C1444.java
+墮落的平原時間補充寶石(刻印)   <- p062/C1444.java
+墮落的平原時間補充寶石(期間)   <- p062/C1444.java
+墮落的平原時間補充寶石(活動)   <- p062/C1444.java
+墮落的平原時間補充寶石(綁定)   <- p062/C1444.java
+夏天刨冰箱(活動)   <- p062/C1444.java
+夏爾羅格   <- p062/C1459.java
+外城門   <- p015/C0882.java
+多重射擊   <- p062/C1470.java
+多魯嘉家族的成長徽章(活動)   <- p062/C1467.java
+夢幻之島   <- p062/C1451.java
+夢幻之島時間補充寶石   <- p062/C1444.java
+夢幻之島時間補充寶石 (刻印)   <- p062/C1444.java
+夢幻之島時間補充寶石 (活動)   <- p062/C1444.java
+夢幻之島時間補充寶石(刻印)   <- p062/C1444.java
+夢幻之島時間補充寶石(期間)   <- p062/C1444.java
+夢幻之島時間補充寶石(活動)   <- p062/C1444.java
+夢幻之島時間補充寶石(特殊副本)   <- p062/C1444.java
+夢幻之島時間補充寶石(綁定)   <- p062/C1444.java
+夢魘之島   <- p062/C1459.java
+夢魘之島(地)   <- p062/C1459.java
+夢魘之島(水)   <- p062/C1459.java
+夢魘之島(火)   <- p062/C1459.java
+夢魘之島(風)   <- p062/C1459.java
+夢魘之島（地屬性）   <- p062/C1451.java
+夢魘之島（水屬性）   <- p062/C1451.java
+夢魘之島（火屬性）   <- p062/C1451.java
+夢魘之島（風屬性）   <- p062/C1451.java
+大地捕捉   <- p015/C0882.java
+大地炸彈   <- p062/C1439.java
+大屠殺   <- p062/C1470.java
+大師副本   <- p015/C0882.java
+大熊原野   <- p062/C1451.java
+大王魷魚   <- p015/C0882.java
+天堂M助手   <- com/lineagem/botv3/MainActivity.java
+天堂M助手+   <- com/lineagem/botv3/service/FloatingViewService.java
+天鵝展翅   <- p062/C1439.java
+天鵝波動   <- p062/C1439.java
+天鵝炸彈   <- p062/C1439.java
+奇利   <- p015/C0882.java
+奇岩城內城   <- p062/C1451.java
+奇岩城地監   <- p062/C1451.java
+奇岩城地監 1 樓   <- p062/C1451.java
+奇岩城地監 2 樓   <- p062/C1451.java
+奇岩城地監 3 樓   <- p062/C1451.java
+奇岩城地監 4 樓   <- p062/C1451.java
+奇岩村莊   <- p062/C1451.java
+奇岩釣魚場   <- p062/C1451.java
+奇德尼   <- p062/C1459.java
+奧里哈魯根子彈(刻印)   <- p062/C1444.java
+奧里哈魯根箭(刻印)   <- p062/C1444.java
+奪命之雷   <- p015/C0882.java
+妖精森林村莊   <- p062/C1451.java
+妖魔城堡地監移動傳送點   <- p062/C1459.java
+妖魔森林伐木區   <- p062/C1451.java
+妖魔森林內部   <- p062/C1451.java
+妖魔瞭望塔   <- p062/C1451.java
+妖魔部落   <- p062/C1451.java
+威頓村莊   <- p062/C1451.java
+娃娃   <- p015/C0882.java
+娜魯帕   <- p015/C0882.java
+存入裝備   <- p015/C0882.java
+存入道具   <- p015/C0882.java
+守護塔   <- p015/C0882.java
+守護星   <- p015/C0882.java
+守護星依詩蒂   <- p044/C1244.java
+守護星依詩蒂類型   <- p044/C1244.java
+守護星塞尼斯   <- p044/C1244.java
+守護星塞尼斯類型   <- p044/C1244.java
+守護星宙斯   <- p044/C1244.java
+守護星宙斯類型   <- p044/C1244.java
+守護星格立特   <- p044/C1244.java
+守護星格立特類型   <- p044/C1244.java
+守護星阿頓   <- p044/C1244.java
+守護星阿頓類型   <- p044/C1244.java
+守護者加速術   <- p044/C1244.java
+守護者加速術秒數   <- p044/C1244.java
+守護者加速術類型   <- p044/C1244.java
+守護者巨大鱷魚   <- p062/C1469.java
+守護者月靈   <- p062/C1469.java
+守護者火焰之影   <- p062/C1469.java
+守護者炎魔   <- p062/C1469.java
+守護者烏格奴斯   <- p062/C1469.java
+守護者熊   <- p062/C1469.java
+守護者的成長徽章(活動)   <- p062/C1467.java
+守護者的據點港口   <- p062/C1451.java
+守護者的聖水(刻印)   <- p062/C1444.java
+守護者黑豹   <- p062/C1469.java
+安塔瑞斯的分身   <- p062/C1472.java
+安道兒   <- p062/C1465.java
+完成   <- p015/C0882.java
+完成副本   <- p015/C0882.java
+完成每日任務，結束排程   <- p015/C0882.java
+完成活動任務，結束排程   <- p015/C0882.java
+完成製作   <- p015/C0882.java
+宙斯   <- p062/C1439.java
+宙斯的石像   <- p015/C0882.java
+宙斯的石頭高崙   <- p062/C1459.java
+寄放   <- p015/C0882.java
+密林地帶   <- p062/C1451.java
+富饒的兔子王國   <- p062/C1451.java
+寒冰尖刺   <- p062/C1470.java
+寒冰擊   <- p062/C1439.java
+寒冰術   <- p062/C1439.java
+實況直播模式   <- com/lineagem/botv3/service/FloatingViewService.java
+審判   <- p062/C1470.java
+寶物島釣魚場   <- p062/C1451.java
+尊嚴   <- p062/C1470.java
+尋路   <- p015/C0882.java
+尋路反擊   <- p044/C1244.java
+尋路敵盟逃跑   <- p044/C1244.java
+尋路敵盟逃跑人數   <- p044/C1244.java
+尋路敵盟逃跑距離   <- p044/C1244.java
+尋路玩家黑名單逃跑   <- p044/C1244.java
+尋路玩家黑名單逃跑人數   <- p044/C1244.java
+尋路玩家黑名單逃跑距離   <- p044/C1244.java
+尋路血盟黑名單逃跑   <- p044/C1244.java
+尋路血盟黑名單逃跑人數   <- p044/C1244.java
+尋路血盟黑名單逃跑距離   <- p044/C1244.java
+對武器施法的卷軸(刻印)   <- p015/C0882.java
+對盔甲施法的卷軸(刻印)   <- p015/C0882.java
+尤里艾爾   <- p062/C1465.java
+崩塌的雪壁   <- p062/C1451.java
+崩壞   <- p062/C1470.java
+崩壞之島   <- p044/C1244.java
+崩壞之島入口   <- p044/C1244.java
+崩壞之島撿物   <- p044/C1244.java
+崩壞之島死亡補給   <- p044/C1244.java
+崩壞之島補給   <- p044/C1244.java
+崩壞之島龍之珍珠   <- p044/C1244.java
+巨蟻洞穴 1 樓   <- p062/C1451.java
+巨蟻洞穴 1 樓（2）   <- p062/C1451.java
+巨蟻洞穴 2 樓   <- p062/C1451.java
+巨蟻洞穴 3 樓   <- p062/C1451.java
+巨蟻洞穴 4 樓   <- p062/C1451.java
+巨蟻洞穴1樓1區域   <- p062/C1459.java
+巨蟻洞穴1樓2區域   <- p062/C1459.java
+巨蟻洞穴1樓3區域   <- p062/C1459.java
+巨蟻洞穴入口   <- p062/C1451.java
+巨蟻洞穴的卵倉庫   <- p062/C1451.java
+已保存備份   <- com/lineagem/botv3/service/FloatingViewService.java
+已保存設定備份   <- com/lineagem/botv3/service/FloatingViewService.java
+已保存路徑   <- com/lineagem/botv3/service/FloatingViewService.java
+已新增    <- com/lineagem/botv3/service/FloatingViewService.java
+已記錄移動座標   <- p138/AsyncTaskC2620.java
+已達到掛機時長，結束排程   <- p015/C0882.java
+巴克休   <- p062/C1465.java
+巴拉卡斯巢穴   <- p062/C1451.java
+巴拉卡斯的分身   <- p062/C1472.java
+布魯迪卡   <- p062/C1461.java
+希林   <- p062/C1465.java
+帝國屏障   <- p062/C1470.java
+帝國盔甲(大師)   <- p062/C1470.java
+平凡的釣竿   <- p015/C0882.java
+平靜森林   <- p062/C1451.java
+幻影之刃   <- p062/C1470.java
+幻影心靈   <- p062/C1439.java
+幻想的傲慢之塔支配符咒   <- p062/C1444.java
+幻覺   <- p062/C1470.java
+幽魂之軀   <- p062/C1470.java
+底比斯沙漠   <- p062/C1451.java
+底比斯沙漠入口   <- p062/C1451.java
+底比斯金字塔內部（中央）   <- p062/C1451.java
+底比斯金字塔內部（右側）   <- p062/C1451.java
+底比斯金字塔內部（左側）   <- p062/C1451.java
+庫傑的追隨者   <- p015/C0882.java
+庫庫爾坎的祭壇   <- p062/C1451.java
+廢墟都市入口   <- p062/C1451.java
+強力治癒藥水(刻印)   <- com/lineagem/botv3/model/C0727.java
+強化戰鬥卷軸   <- p062/C1467.java
+強化戰鬥卷軸(刻印)   <- p015/C0882.java
+強化戰鬥卷軸(嘉年華)   <- p062/C1444.java
+強化戰鬥卷軸(活動)   <- p062/C1444.java
+強化龍之珍珠(HP,MP)   <- p062/C1467.java
+強化龍之珍珠(傷害)   <- p062/C1467.java
+強化龍之珍珠(命中)   <- p062/C1467.java
+強化龍之珍珠(減免)   <- p062/C1467.java
+強化龍之珍珠(變形怪失效)   <- p062/C1467.java
+強化龍之珍珠(變形怪識破)   <- p062/C1467.java
+強化龍之珍珠(負重)   <- p062/C1467.java
+強壯牛排(刻印)   <- p062/C1444.java
+強壯的牛排   <- p015/C0882.java
+強盜   <- p015/C0882.java
+強盜巢穴   <- p062/C1451.java
+強盜森林   <- p062/C1451.java
+強盜森林時間補充寶石 (刻印)   <- p062/C1444.java
+強盜森林時間補充寶石 (活動)   <- p062/C1444.java
+強盜森林時間補充寶石(刻印)   <- p062/C1444.java
+強盜森林時間補充寶石(期間)   <- p062/C1444.java
+強盜森林時間補充寶石(活動)   <- p062/C1444.java
+強盜森林時間補充寶石(綁定)   <- p062/C1444.java
+強盜頭目   <- p015/C0882.java
+復原   <- p015/C0882.java
+徽章選擇箱   <- p062/C1449.java
+快捷鍵列表   <- p044/C1244.java
+怪物圖鑑   <- p015/C0882.java
+怪物圖鑑時段   <- p044/C1244.java
+怪物圖鑑時段一   <- p044/C1244.java
+怪物圖鑑時段七   <- p044/C1244.java
+怪物圖鑑時段三   <- p044/C1244.java
+怪物圖鑑時段二   <- p044/C1244.java
+怪物圖鑑時段五   <- p044/C1244.java
+怪物圖鑑時段八   <- p044/C1244.java
+怪物圖鑑時段六   <- p044/C1244.java
+怪物圖鑑時段四   <- p044/C1244.java
+怪物圖鑑自定時段   <- p044/C1244.java
+怪物圖鑑自自定時段分鐘   <- p044/C1244.java
+怪物圖鑑自自定時段小時   <- p044/C1244.java
+怪物瞬移黑名單   <- p044/C1244.java
+怪物過濾   <- p044/C1244.java
+怪物過濾列表   <- p044/C1244.java
+怪物黑名單   <- p044/C1244.java
+怪物黑名單範圍   <- p044/C1244.java
+怪物黑名單範圍步數   <- p044/C1244.java
+怪物黑名單被攻擊   <- p044/C1244.java
+怪物黑名單逃跑   <- p044/C1244.java
+怪物黑名單逃跑動作   <- p044/C1244.java
+恢復負重   <- p062/C1439.java
+恢復體能   <- p062/C1439.java
+情人節禮物在哪裡?   <- p062/C1473.java
+情人節秘密地圖(活動)   <- p015/C0882.java
+惡夢的獨角獸   <- p015/C0882.java
+慎重藥水   <- p015/C0882.java
+慎重藥水(刻印)   <- p062/C1444.java
+慰靈所   <- p062/C1451.java
+慾望洞穴傳送師 D   <- p062/C1459.java
+慾望洞穴傳送師 E   <- p062/C1459.java
+慾望洞穴傳送師 F   <- p062/C1459.java
+成長強化卷軸   <- p015/C0882.java
+成長強化卷軸(刻印)   <- p062/C1444.java
+成長強化秘藥   <- p015/C0882.java
+成長藥水(10%)   <- p062/C1444.java
+成長藥水(10%)(活動)   <- p062/C1444.java
+成長藥水(10%)(綠洲)   <- p062/C1444.java
+戰士   <- p015/C0882.java
+戰士隊長   <- p015/C0882.java
+戰鬥   <- p015/C0882.java
+戰鬥強化卷軸(活動)   <- p062/C1444.java
+戴捷爾   <- p015/C0882.java
+打開    <- p015/C0882.java
+打開 PASS   <- p015/C0882.java
+打開 任務   <- p015/C0882.java
+打開 信箱   <- p015/C0882.java
+打開 副本   <- p015/C0882.java
+打開 商城   <- p015/C0882.java
+打開 地圖   <- p015/C0882.java
+打開 怪物圖鑑   <- p015/C0882.java
+打開 捐獻   <- p015/C0882.java
+打開 血盟   <- p015/C0882.java
+打開 製作   <- p015/C0882.java
+打開 角色資訊   <- p015/C0882.java
+打開 變身   <- p015/C0882.java
+打開 追隨者   <- p015/C0882.java
+打開 選單   <- p015/C0882.java
+找不到    <- p015/C0882.java
+找不到備份文件   <- com/lineagem/botv3/service/FloatingViewService.java
+找不到備份設定    <- p015/C0882.java
+找不到傳送師，回城重試   <- p015/C0882.java
+找不到遊戲，請安裝後重試   <- com/lineagem/botv3/service/FloatingViewService.java
+技能卡抽卡包箱(活動)   <- p062/C1444.java
+技能卡抽卡小包箱(活動)   <- p062/C1444.java
+投擲   <- p062/C1470.java
+拉尼   <- p062/C1465.java
+拉斯塔巴德   <- p062/C1459.java
+拉斯塔巴德入口   <- p062/C1451.java
+拉斯塔巴德（中央廣場）   <- p062/C1451.java
+拉斯塔巴德（冥法軍王的職務室）   <- p062/C1451.java
+拉斯塔巴德（地下控制室）   <- p062/C1451.java
+拉斯塔巴德（地下決鬥場）   <- p062/C1451.java
+拉斯塔巴德（惡魔之路傭兵）   <- p062/C1451.java
+拉斯塔巴德（惡魔之路祭壇）   <- p062/C1451.java
+拉斯塔巴德（暗殺軍王的職務室）   <- p062/C1451.java
+拉斯塔巴德（法令軍王的職務室）   <- p062/C1451.java
+拉斯塔巴德（野獸訓練場）   <- p062/C1451.java
+拉斯塔巴德（馴獸室）   <- p062/C1451.java
+拉斯塔巴德（魔獸軍王的職務室）   <- p062/C1451.java
+拉斯塔巴德（黑魔法修練場）   <- p062/C1451.java
+拉斯塔巴德（黑魔法研究室）   <- p062/C1451.java
+拉比纳   <- p062/C1459.java
+拋棄之地   <- p062/C1451.java
+拋棄之地時間補充寶石   <- p062/C1444.java
+拋棄之地時間補充寶石 (刻印)   <- p062/C1444.java
+拋棄之地時間補充寶石 (活動)   <- p062/C1444.java
+拋棄之地時間補充寶石(刻印)   <- p062/C1444.java
+拋棄之地時間補充寶石(期間)   <- p062/C1444.java
+拋棄之地時間補充寶石(活動)   <- p062/C1444.java
+拋棄之地時間補充寶石(特殊副本)   <- p062/C1444.java
+拋棄之地時間補充寶石(綁定)   <- p062/C1444.java
+拒絕    <- p015/C0882.java
+指定傳送   <- p062/C1470.java
+指定怪物技能列表   <- p044/C1244.java
+指定怪物武器列表   <- p044/C1244.java
+捐獻   <- p015/C0882.java
+掛機反擊   <- p044/C1244.java
+掛機排程   <- p044/C1244.java
+掛機排程原地   <- p044/C1244.java
+掛機排程村莊重置   <- p044/C1244.java
+掛機排程模式   <- p044/C1244.java
+掛機排程重置   <- p044/C1244.java
+掛機排程重置分鐘   <- p044/C1244.java
+掛機排程重置小時   <- p044/C1244.java
+掛機範圍檢測頻率   <- p044/C1244.java
+掛機範圍檢測頻率秒數   <- p044/C1244.java
+掛機路徑已複製到剪貼簿   <- com/lineagem/botv3/service/FloatingViewService.java
+掛滿   <- p016/C0941.java
+探險   <- p015/C0882.java
+接受    <- p015/C0882.java
+接收獎勵   <- p015/C0882.java
+控制用   <- p015/C0882.java
+提卡爾寺院   <- p062/C1451.java
+提卡爾寺院入口   <- p062/C1451.java
+提卡爾寺院（中央）   <- p062/C1451.java
+提卡爾寺院（右側）   <- p062/C1451.java
+提卡爾寺院（左側）   <- p062/C1451.java
+提煉石 (刻印)   <- p062/C1444.java
+提艾里   <- p062/C1465.java
+換角   <- p015/C0882.java
+支配之塔入口   <- p062/C1451.java
+支配之塔頂樓移動卷軸   <- p062/C1444.java
+支配之塔頂端傳送門   <- p062/C1459.java
+支配之塔頂端傳送門 A   <- p062/C1459.java
+支配之塔頂端傳送門 B   <- p062/C1459.java
+支配之塔頂端傳送門 C   <- p062/C1459.java
+支配之塔頂端（中央傳送門）   <- p062/C1451.java
+支配之塔頂端（右邊傳送門）   <- p062/C1451.java
+支配之塔頂端（左邊傳送門）   <- p062/C1451.java
+支配之塔頂端（移動卷軸）   <- p062/C1451.java
+支配者吉爾塔斯   <- p015/C0882.java
+收購道具商人   <- p062/C1465.java
+收購道具商人 A   <- p062/C1465.java
+收購道具商人 B   <- p062/C1465.java
+攻城副本   <- p015/C0882.java
+攻城副本(亞丁)   <- p062/C1459.java
+攻城副本(奇岩)   <- p062/C1459.java
+攻城副本(肯特)   <- p062/C1459.java
+攻城副本中繼站   <- p062/C1451.java
+攻擊   <- p015/C0882.java
+攻擊技能列表   <- p044/C1244.java
+敏捷的煎鮭魚   <- p015/C0882.java
+敏捷的煎鮭魚(刻印)   <- p062/C1444.java
+救護證書   <- p062/C1444.java
+敵盟逃跑   <- p044/C1244.java
+敵盟逃跑人數   <- p044/C1244.java
+敵盟逃跑距離   <- p044/C1244.java
+文本已複製到剪貼簿   <- com/lineagem/botv3/service/FloatingViewService.java
+斯通   <- p062/C1459.java
+斷掉的橋移動卷軸(活動)   <- p062/C1444.java
+旋風   <- p062/C1470.java
+昔日的說話之島   <- p062/C1451.java
+昔日的說話之島（新篇章2.0）   <- p062/C1451.java
+昔日的說話之島（新篇章3.0）   <- p062/C1451.java
+昔日的說話之島（新篇章4.0）   <- p062/C1451.java
+昔日的說話之島（黑騎士區域）   <- p062/C1451.java
+昔日的說話之島（黑騎士區域）（新篇章2.0）   <- p062/C1451.java
+昔日的說話之島（黑騎士區域）（新篇章3.0）   <- p062/C1451.java
+昔日的說話之島（黑騎士區域）（新篇章4.0）   <- p062/C1451.java
+昔日的警衛   <- p062/C1459.java
+春節年糕湯(仙后座的料理)(活動)   <- p062/C1444.java
+春節活動商人   <- p062/C1465.java
+春節菜頭(仙后座的料理)(活動)   <- p062/C1444.java
+時間消除   <- p062/C1470.java
+普林   <- p062/C1465.java
+智慧銅像   <- p062/C1459.java
+智能補充葉子   <- p044/C1244.java
+智能補充葉子數量   <- p044/C1244.java
+暗影恢復   <- p062/C1470.java
+暗影神殿 1 樓   <- p062/C1451.java
+暗影神殿 2 樓   <- p062/C1451.java
+暗影神殿 3 樓   <- p062/C1451.java
+暗影神殿 4 樓   <- p062/C1451.java
+暗影神殿1樓   <- p062/C1459.java
+暗影神殿傳送 D   <- p062/C1459.java
+暗影神殿傳送 E   <- p062/C1459.java
+暗影神殿傳送 F   <- p062/C1459.java
+暗影神殿時間補充寶石   <- p062/C1444.java
+暗影神殿時間補充寶石 (刻印)   <- p062/C1444.java
+暗影神殿時間補充寶石 (活動)   <- p062/C1444.java
+暗影神殿時間補充寶石(刻印)   <- p062/C1444.java
+暗影神殿時間補充寶石(期間)   <- p062/C1444.java
+暗影神殿時間補充寶石(活動)   <- p062/C1444.java
+暗影神殿時間補充寶石(特殊副本)   <- p062/C1444.java
+暗影神殿時間補充寶石(綁定)   <- p062/C1444.java
+暗殺軍王的方塊   <- p062/C1459.java
+暗黑不死   <- p017/C0975.java
+暗黑之劍   <- p062/C1470.java
+暗黑呼喚   <- p062/C1439.java
+暗黑詛咒   <- p062/C1439.java
+暗黑降臨   <- p062/C1439.java
+暗黑騎士團的強化戰鬥卷軸   <- p062/C1467.java
+暗黑騎士團的戰鬥強化卷軸(活動)   <- p062/C1444.java
+暗黑騎士團的珍珠(活動)   <- p062/C1444.java
+暗黑騎士團的龍之珍珠   <- p062/C1467.java
+暗黑龍的釣竿   <- p015/C0882.java
+暗黑龍的釣竿(活動)   <- p062/C1444.java
+暫停中   <- p015/C0882.java
+暫停半自動   <- p044/C1244.java
+暫停血盟任務 30 分鐘   <- p015/C0882.java
+更新進度   <- p015/C0882.java
+曼波兔   <- p015/C0882.java
+曼波兔(胡蘿蔔)   <- p015/C0882.java
+有效期到：   <- p015/C0882.java
+木乃伊的詛咒   <- p017/C0975.java
+木乃伊的詛咒第1階段   <- p017/C0975.java
+未知之地   <- p062/C1451.java
+未知的古代沙漠   <- p062/C1451.java
+朵琳   <- p062/C1465.java
+材料/貨幣   <- p015/C0882.java
+東邊地區傳送師   <- p062/C1459.java
+東部沙漠地帶   <- p062/C1451.java
+林德拜爾的分身   <- p062/C1472.java
+枯燥的荒野   <- p062/C1451.java
+格勒西亞強化戰鬥卷軸   <- p062/C1467.java
+格勒西亞強化戰鬥卷軸(活動)   <- p062/C1444.java
+格勒西亞的龍之珍珠   <- p062/C1467.java
+格勒西亞的龍之珍珠(活動)   <- p062/C1444.java
+格立特   <- p062/C1439.java
+格立特的石像   <- p015/C0882.java
+梅林   <- p062/C1465.java
+梅貝勒   <- p062/C1465.java
+棒棒糖(活動)   <- p062/C1467.java
+椰子樹釣竿(活動)   <- p062/C1444.java
+楓葉釣竿(活動)   <- p062/C1444.java
+極道落雷   <- p062/C1470.java
+槍手魔法射擊   <- p044/C1244.java
+槍手魔法射擊類型   <- p044/C1244.java
+標題   <- p015/C0882.java
+檢測速度   <- p044/C1244.java
+檢測速度選項   <- p044/C1244.java
+櫻花釣竿(活動)   <- p062/C1444.java
+次元傳送點   <- p015/C0882.java
+歐林   <- p015/C0882.java
+歐林的痕跡   <- p015/C0882.java
+歐洲海鱸   <- p062/C1444.java
+歐瑞村莊   <- p062/C1451.java
+正在備份...   <- p138/AsyncTaskC2628.java
+正在反擊   <- p015/C0882.java
+正在檢查遊戲更新   <- p015/C0882.java
+正在清怪   <- p015/C0882.java
+正在獲取備份   <- p138/AsyncTaskC2629.java
+正在瞬移   <- p015/C0882.java
+正義神殿   <- p062/C1451.java
+死亡停止   <- p044/C1244.java
+死亡停止次數   <- p044/C1244.java
+死亡切換排程   <- p044/C1244.java
+死亡廢墟   <- p062/C1451.java
+死亡復原   <- p015/C0882.java
+死亡復原經驗確認彈窗   <- p015/C0882.java
+死亡復活休息   <- p044/C1244.java
+死亡損失   <- p015/C0882.java
+死亡次數過多，停止自動掛機   <- p015/C0882.java
+死亡的執政官   <- p062/C1459.java
+死神連續技能   <- p044/C1244.java
+每日   <- p015/C0882.java
+每日([0-9]+)\/([0-9]+)   <- p062/C1449.java
+每日副本村莊   <- p044/C1244.java
+每日副本維持葉子   <- p044/C1244.java
+每日副本維持葉子數量   <- p044/C1244.java
+每日副本葉子不足   <- p044/C1244.java
+每日操作重置   <- p044/C1244.java
+每日操作重置分鐘   <- p044/C1244.java
+每日操作重置回城   <- p044/C1244.java
+每日操作重置小時   <- p044/C1244.java
+每日簽到   <- p015/C0882.java
+毒咒   <- p062/C1467.java
+氣息衝擊   <- p062/C1470.java
+水之元氣   <- p062/C1470.java
+水屬性地區   <- p062/C1459.java
+水龍的魔眼   <- p015/C0882.java
+污濁祝福之地   <- p062/C1451.java
+沉靜的森林   <- p062/C1451.java
+沉默洞穴   <- p062/C1451.java
+沒有可用排程，停止掛機   <- p015/C0882.java
+沙子風暴   <- p062/C1470.java
+沙林   <- p015/C0882.java
+沙漠妖魔   <- p015/C0882.java
+沙漠妖魔戰士   <- p015/C0882.java
+沙漠妖魔鬥士   <- p015/C0882.java
+沙漠峽谷   <- p062/C1451.java
+沙漠綠洲   <- p062/C1451.java
+沙蟲毒幼蟲   <- p015/C0882.java
+沙蟲的劇毒   <- p062/C1467.java
+沙蟲的巢穴   <- p062/C1451.java
+治癒藥水(刻印)   <- com/lineagem/botv3/model/C0727.java
+治癒逆行   <- p017/C0975.java
+法令軍王的方塊   <- p062/C1459.java
+法利昂的分身   <- p062/C1472.java
+法師拉格納   <- p015/C0882.java
+泥龍   <- p015/C0882.java
+泰勒   <- p062/C1465.java
+活動   <- p015/C0882.java
+活動Buff雕像   <- p015/C0882.java
+活動任務寶箱一   <- p044/C1244.java
+活動任務寶箱二   <- p044/C1244.java
+活動任務村莊   <- p044/C1244.java
+活動卷軸   <- p044/C1244.java
+活動卷軸村莊   <- p044/C1244.java
+活動卷軸補給   <- p044/C1244.java
+活動商人   <- p062/C1465.java
+活動商人 B   <- p062/C1465.java
+活動村莊BUFF   <- p044/C1244.java
+活動紅色妖魔任務結束   <- p044/C1244.java
+活動紅色妖魔地圖   <- p044/C1244.java
+活動紅色妖魔拾取硬幣   <- p044/C1244.java
+活動紅色妖魔瞬移   <- p044/C1244.java
+活動製作秘笈條件一   <- p044/C1244.java
+活動製作秘笈條件七   <- p044/C1244.java
+活動製作秘笈條件三   <- p044/C1244.java
+活動製作秘笈條件二   <- p044/C1244.java
+活動製作秘笈條件五   <- p044/C1244.java
+活動製作秘笈條件六   <- p044/C1244.java
+活動製作秘笈條件四   <- p044/C1244.java
+活動試煉副本   <- p044/C1244.java
+活動試煉副本原地AUTO   <- p044/C1244.java
+活動試煉副本瞬移   <- p044/C1244.java
+派出    <- p015/C0882.java
+派出 傭兵團 進行派遣   <- p015/C0882.java
+派遣   <- p015/C0882.java
+流星   <- p062/C1470.java
+流星雨   <- p062/C1470.java
+海市蜃樓結界入口   <- p062/C1451.java
+海賊墳墓   <- p062/C1442.java
+海賊墳墓移動卷軸   <- p062/C1444.java
+海賊墳墓移動卷軸(刻印)   <- p062/C1444.java
+海賊墳墓移動卷軸(活動)   <- p062/C1444.java
+海賊島   <- p062/C1442.java
+海賊島時間補充寶石   <- p062/C1444.java
+海賊島時間補充寶石 (刻印)   <- p062/C1444.java
+海賊島時間補充寶石 (活動)   <- p062/C1444.java
+海賊島時間補充寶石(刻印)   <- p062/C1444.java
+海賊島時間補充寶石(期間)   <- p062/C1444.java
+海賊島時間補充寶石(活動)   <- p062/C1444.java
+海賊島時間補充寶石(綁定)   <- p062/C1444.java
+海賊島村莊   <- p062/C1451.java
+海賊島（劇毒沼澤地）   <- p062/C1451.java
+海賊島（受詛咒的駐屯地）   <- p062/C1451.java
+海賊島（拉巴本地區）   <- p062/C1451.java
+海賊島（海賊巢穴）   <- p062/C1451.java
+海賊島（蜥蜴人棲息地）   <- p062/C1451.java
+海賊島（野生之地）   <- p062/C1451.java
+海賊的項鍊   <- p062/C1444.java
+海音村莊   <- p062/C1451.java
+海音沼澤   <- p062/C1451.java
+涅默西斯的成長藥水   <- p062/C1444.java
+涅默西斯的成長藥水Buff   <- p015/C0882.java
+深淵的五色珍珠(地監)   <- p015/C0882.java
+清怪   <- p015/C0882.java
+減免傷害   <- p062/C1439.java
+減免攻擊   <- p062/C1439.java
+減免襲擊   <- p062/C1439.java
+減益狀態   <- p062/C1439.java
+減益能力   <- p062/C1439.java
+測試頻道   <- com/lineagem/botv3/service/FloatingViewService.java
+渾沌的巨蟻洞穴   <- p062/C1459.java
+渾沌的巨蟻洞穴 1 樓（1 區域）   <- p062/C1451.java
+渾沌的巨蟻洞穴 1 樓（2 區域）   <- p062/C1451.java
+渾沌的巨蟻洞穴 1 樓（3 區域）   <- p062/C1451.java
+渾沌的巨蟻洞穴 2 樓（1 區域）   <- p062/C1451.java
+渾沌的巨蟻洞穴 2 樓（2 區域）   <- p062/C1451.java
+渾沌的巨蟻洞穴 3 樓   <- p062/C1451.java
+渾沌的巨蟻洞穴 4 樓   <- p062/C1451.java
+渾沌的巨蟻洞穴時間補充寶石   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石 (刻印)   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石 (活動)   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石(刻印)   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石(期間)   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石(活動)   <- p062/C1444.java
+渾沌的巨蟻洞穴時間補充寶石(綁定)   <- p062/C1444.java
+渾沌的巨蟻洞穴野營區   <- p062/C1451.java
+準備開火   <- p062/C1470.java
+溶解劑(刻印)   <- p062/C1444.java
+溶解裝備   <- p044/C1244.java
+溶解裝備    <- p015/C0882.java
+溶解裝備列表   <- p044/C1244.java
+漆黑水晶   <- p062/C1461.java
+潔德   <- p062/C1459.java
+潘朵拉   <- p015/C0882.java
+潘朵拉的藏寶圖(活動)   <- p062/C1444.java
+火之副本入場券(Lv60~69)(活動)   <- p062/C1444.java
+火之副本入場券(Lv70 以上)(活動)   <- p062/C1444.java
+火屬性地區   <- p062/C1459.java
+火焰之影的執政官   <- p062/C1459.java
+火風暴   <- p062/C1470.java
+火龍的魔眼   <- p015/C0882.java
+火龍窟   <- p062/C1451.java
+炎魔的庇護   <- p015/C0882.java
+炎魔的惡魔   <- p062/C1459.java
+炭烤的火雞   <- p015/C0882.java
+炭烤的火雞(刻印)   <- p062/C1444.java
+烈炎術   <- p062/C1470.java
+烈焰地監 1 樓   <- p062/C1451.java
+烈焰地監 2 樓   <- p062/C1451.java
+烈焰地監傳送點   <- p062/C1461.java
+烈焰武器   <- p062/C1470.java
+烈焰炸彈   <- p062/C1439.java
+烈焰術   <- p062/C1439.java
+烏鵲橋移動卷軸(活動)   <- p015/C0882.java
+無法獲取備份數據，請稍後重試。   <- p138/AsyncTaskC2629.java
+無法讀取商店信息   <- p015/C0882.java
+無法讀取座標，請先啟動助手加載遊戲數據   <- p138/AsyncTaskC2620.java
+無血盟   <- p015/C0882.java
+無血盟反擊   <- p044/C1244.java
+無視白名單   <- p044/C1244.java
+無限傳送回家的卷軸(刻印)   <- p062/C1444.java
+無限瞬間移動卷軸(刻印)   <- p062/C1444.java
+煉金術師的成長秘藥   <- p015/C0882.java
+煉金術師的成長秘藥(活動)   <- p062/C1444.java
+熾天使   <- p062/C1470.java
+燃柳村莊   <- p062/C1451.java
+燃燒的火球   <- p062/C1470.java
+燈油   <- p062/C1467.java
+特殊副本   <- p015/C0882.java
+狂亂獨舞   <- p062/C1467.java
+狂暴術   <- p062/C1470.java
+猴麵包樹林   <- p062/C1451.java
+獅子心   <- p062/C1470.java
+獲得道具    <- p015/C0882.java
+玉兔月餅(活動)   <- p062/C1444.java
+玩家黑名單   <- p044/C1244.java
+玩家黑名單攻擊加入   <- p044/C1244.java
+玩家黑名單逃跑   <- p044/C1244.java
+玩家黑名單逃跑人數   <- p044/C1244.java
+玩家黑名單逃跑距離   <- p044/C1244.java
+珞維黛宴會廳   <- p062/C1451.java
+珞維黛宴會邀請函   <- p062/C1444.java
+珞維黛宴會邀請函(刻印)   <- p062/C1444.java
+琳   <- p015/C0882.java
+琴   <- p015/C0882.java
+瑟蕾娜的釣竿   <- p015/C0882.java
+瑪莉艾拉的祝福   <- p062/C1467.java
+瑪莉艾拉的祝福(刻印)   <- p062/C1444.java
+瓜   <- p015/C0882.java
+甘特之家   <- p062/C1451.java
+生命流   <- p062/C1470.java
+生命的祝福   <- p062/C1470.java
+留在海盜船的痕跡   <- p015/C0882.java
+異界的次元傳送點   <- p062/C1451.java
+異界裂縫   <- p062/C1451.java
+異界裂縫入口   <- p062/C1451.java
+疯〻菩哥哥的唯一的強化戰鬥卷軸(刻印)   <- p062/C1444.java
+疯〻菩哥哥的唯一魔法卷軸(附魔強化)(刻印)   <- p062/C1444.java
+疯〻菩哥哥的唯一魔法卷軸(魔法屏障)(刻印)   <- p062/C1444.java
+疯丷菩哥哥   <- p062/C1465.java
+疯丷菩哥哥的唯一的防禦強化卷軸(刻印)   <- p062/C1444.java
+疯丷菩哥哥的成長支援箱(活動)   <- p062/C1444.java
+登入   <- p015/C0882.java
+登入排隊   <- p015/C0882.java
+登入排隊超時重啟   <- p044/C1244.java
+登入排隊超時，重啟遊戲   <- p015/C0882.java
+白骸夫人的隱藏領地   <- p062/C1451.java
+白骸雪谷   <- p062/C1451.java
+白骸雪谷(經驗值)移動符咒(期間)   <- p062/C1444.java
+白骸雪谷(道具)移動符咒(期間)   <- p062/C1444.java
+白骸雪谷移動符咒(期間)   <- p062/C1444.java
+白骸雪谷（經驗值）   <- p062/C1451.java
+白骸雪谷（道具）   <- p062/C1451.java
+皮埃爾   <- p062/C1465.java
+皮帶   <- p015/C0882.java
+皮帶(刻印)   <- p015/C0882.java
+盛世之劍   <- p062/C1470.java
+目標血條   <- p044/C1244.java
+省電模式   <- p048/C1301.java
+看守螞蟻   <- p062/C1461.java
+真冰魔   <- p062/C1472.java
+眠龍洞穴入口   <- p062/C1451.java
+眩暈之劍   <- p062/C1470.java
+眼罩曼波兔   <- p015/C0882.java
+瞬移地監反擊動作   <- p044/C1244.java
+瞬移地監尋路反擊動作   <- p044/C1244.java
+瞬移地監尋路逃跑動作   <- p044/C1244.java
+瞬移地監攻擊超時   <- p044/C1244.java
+瞬移地監攻擊超時秒數   <- p044/C1244.java
+瞬移地監經驗超時   <- p044/C1244.java
+瞬移地監經驗超時秒數   <- p044/C1244.java
+瞬移地監逃跑動作   <- p044/C1244.java
+瞬移技能   <- p044/C1244.java
+瞬移技能魔量   <- p044/C1244.java
+瞬間移動卷軸(刻印)   <- p062/C1444.java
+破滅的奇岩地監 1 樓   <- p062/C1451.java
+破滅的奇岩地監 2 樓   <- p062/C1451.java
+破滅的奇岩地監 3 樓   <- p062/C1451.java
+破滅的奇岩地監 4 樓   <- p062/C1451.java
+破滅的庇護   <- p062/C1444.java
+破盾   <- p062/C1439.java
+確認取消彈窗   <- p015/C0882.java
+確認彈窗   <- p048/C1301.java
+磨刀石(刻印)   <- p062/C1444.java
+祝瞬   <- p015/C0882.java
+祝福粉末   <- p062/C1444.java
+祝福聖水(小)   <- p015/C0882.java
+神秘的五色珍珠(加速)   <- p015/C0882.java
+神秘的天空島   <- p062/C1451.java
+神秘的天空島入場券(活動)   <- p062/C1444.java
+神秘的無所遁形術卷軸(活動)   <- p062/C1444.java
+神秘的綠洲   <- p062/C1451.java
+神聖保護   <- p062/C1467.java
+神聖保護(預言)   <- p062/C1467.java
+神聖十字架   <- p062/C1470.java
+神聖恩典   <- p062/C1470.java
+神聖石(刻印)   <- p062/C1444.java
+神聖衝暈   <- p062/C1470.java
+神聖風暴   <- p062/C1470.java
+神聖騎士團的成長徽章(活動)   <- p062/C1467.java
+神話變身   <- p015/C0882.java
+禮拜堂移動卷軸(活動)   <- p062/C1444.java
+禮貌模式   <- p015/C0882.java
+秘密場所移動卷軸(活動)   <- p015/C0882.java
+秘密空間移動卷軸(活動)   <- p062/C1444.java
+秘笈   <- p015/C0882.java
+移動至    <- p015/C0882.java
+稱號   <- p015/C0882.java
+究極光裂術   <- p062/C1470.java
+突襲   <- p015/C0882.java
+等待    <- p015/C0882.java
+等待 HP 回滿   <- p015/C0882.java
+等待 MP 回滿   <- p015/C0882.java
+等待次元入口   <- p015/C0882.java
+等待活動開始   <- p015/C0882.java
+等待登入排隊中   <- p015/C0882.java
+等待逃生技能冷卻   <- p015/C0882.java
+等待配對   <- p015/C0882.java
+等待隊員   <- p015/C0882.java
+等待隊長   <- p015/C0882.java
+等級75以上\,每日([0-9]+)\/([0-9]+)   <- p062/C1449.java
+等離子電場   <- p062/C1470.java
+箱子   <- p015/C0882.java
+範圍技能列表   <- p044/C1244.java
+範圍開關技能   <- p044/C1244.java
+範圍開關技能二   <- p044/C1244.java
+範圍開關技能數量   <- p044/C1244.java
+範圍開關技能數量二   <- p044/C1244.java
+範圍開關技能編號   <- p044/C1244.java
+範圍開關技能編號二   <- p044/C1244.java
+簽到   <- p015/C0882.java
+簽到季節獎勵   <- p044/C1244.java
+簽到季節道具獎勵   <- p044/C1244.java
+簽到獎勵   <- p044/C1244.java
+簽到獎勵時段   <- p044/C1244.java
+簽到獎勵時段分鐘   <- p044/C1244.java
+簽到獎勵時段小時   <- p044/C1244.java
+米索莉彈(刻印)   <- p062/C1444.java
+米索莉箭(刻印)   <- p062/C1444.java
+精靈守護者   <- p062/C1469.java
+系統   <- p015/C0882.java
+紅色妖魔   <- p015/C0882.java
+紅色妖魔戰士   <- p015/C0882.java
+紅色妖魔的勳章(活動)   <- p015/C0882.java
+紅色妖魔鬥士   <- p015/C0882.java
+紅豆刨冰(活動)   <- p062/C1444.java
+紅騎士團長   <- p062/C1459.java
+紅鬼怪   <- p062/C1472.java
+納格巴斯的禮拜堂入口   <- p062/C1459.java
+納格巴斯的禮拜堂（1 區）   <- p062/C1451.java
+納格巴斯的禮拜堂（2 區）   <- p062/C1451.java
+納格巴斯的禮拜堂（3 區）   <- p062/C1451.java
+納格巴斯的禮拜堂（入口）   <- p062/C1451.java
+納貝勒   <- p062/C1465.java
+索拉雅   <- p062/C1465.java
+索連   <- p062/C1465.java
+紫名逃跑   <- p044/C1244.java
+終極屏障   <- p062/C1470.java
+終極治癒藥水(刻印)   <- com/lineagem/botv3/model/C0727.java
+終極炸彈   <- p062/C1439.java
+組隊   <- p015/C0882.java
+組隊副本   <- p015/C0882.java
+組隊副本死亡騎士   <- p044/C1244.java
+組隊副本死亡騎士角落   <- p044/C1244.java
+組隊副本死亡騎士購買次數   <- p044/C1244.java
+組隊副本死亡騎士難度   <- p044/C1244.java
+組隊副本死亡騎士龍之珍珠   <- p044/C1244.java
+組隊副本海盜船   <- p044/C1244.java
+組隊副本特別獎勵   <- p015/C0882.java
+組隊副本購買次數   <- p044/C1244.java
+組隊副本進入彈窗   <- p015/C0882.java
+組隊副本龍之珍珠   <- p044/C1244.java
+組隊加速術   <- p044/C1244.java
+組隊加速術秒數   <- p044/C1244.java
+組隊模式   <- p044/C1244.java
+組隊模式角色   <- p044/C1244.java
+組隊自動離隊   <- p044/C1244.java
+組隊補血技能一   <- p044/C1244.java
+組隊補血技能三   <- p044/C1244.java
+組隊補血技能二   <- p044/C1244.java
+組隊補血技能五   <- p044/C1244.java
+組隊補血技能四   <- p044/C1244.java
+組隊補血技能目標一   <- p044/C1244.java
+組隊補血技能目標三   <- p044/C1244.java
+組隊補血技能目標二   <- p044/C1244.java
+組隊補血技能目標五   <- p044/C1244.java
+組隊補血技能目標四   <- p044/C1244.java
+組隊補血技能編號一   <- p044/C1244.java
+組隊補血技能編號三   <- p044/C1244.java
+組隊補血技能編號二   <- p044/C1244.java
+組隊補血技能編號五   <- p044/C1244.java
+組隊補血技能編號四   <- p044/C1244.java
+組隊補血技能血量一   <- p044/C1244.java
+組隊補血技能血量三   <- p044/C1244.java
+組隊補血技能血量二   <- p044/C1244.java
+組隊補血技能血量五   <- p044/C1244.java
+組隊補血技能血量四   <- p044/C1244.java
+組隊補血技能魔量一   <- p044/C1244.java
+組隊補血技能魔量三   <- p044/C1244.java
+組隊補血技能魔量二   <- p044/C1244.java
+組隊補血技能魔量五   <- p044/C1244.java
+組隊補血技能魔量四   <- p044/C1244.java
+組隊解毒   <- p044/C1244.java
+組隊解毒編號   <- p044/C1244.java
+組隊解石化   <- p044/C1244.java
+組隊解石化編號   <- p044/C1244.java
+組隊附魔強化   <- p044/C1244.java
+組隊附魔強化秒數   <- p044/C1244.java
+組隊集火反擊   <- p044/C1244.java
+結界森林通行證   <- p062/C1451.java
+絕對屏障   <- p015/C0882.java
+絕對零度   <- p062/C1470.java
+絲莉安   <- p062/C1439.java
+絲莉安的石像   <- p015/C0882.java
+經驗   <- p015/C0882.java
+綜合小包箱(活動)   <- p062/C1444.java
+綠洲   <- p062/C1451.java
+綠洲的強化戰鬥卷軸   <- p062/C1467.java
+綠洲的強化戰鬥卷軸(活動)   <- p062/C1444.java
+綠洲的龍之珍珠   <- p062/C1467.java
+綠洲的龍之珍珠(活動)   <- p062/C1444.java
+網絡異常（RESPONSE_FAILED）。   <- com/lineagem/botv3/verification/BackupResult.java
+緊急治療   <- p062/C1470.java
+羅因   <- p062/C1459.java
+羅尼   <- p062/C1465.java
+羅瑟斯島   <- p062/C1451.java
+翠綠原野   <- p062/C1451.java
+聖潔之光   <- p062/C1470.java
+聖物   <- p015/C0882.java
+聖物抽卡   <- p015/C0882.java
+聖物抽卡(金幣)1次   <- p062/C1449.java
+聖物聖靈收集   <- p044/C1244.java
+聖物聖靈收集列表   <- p044/C1244.java
+聖物聖靈收集道具   <- p044/C1244.java
+聖物聖靈收集道具列表   <- p044/C1244.java
+聖物聖靈收集金幣   <- p044/C1244.java
+聖物聖靈收集金幣數量   <- p044/C1244.java
+聖物製作硬幣   <- p015/C0882.java
+聖物製作硬幣箱   <- p062/C1449.java
+聖結界   <- p062/C1470.java
+聖結界(古代)   <- p062/C1470.java
+聖誕節釣竿(活動)   <- p062/C1444.java
+聯合倉庫管理員   <- p062/C1465.java
+聯合倉庫管理員 A   <- p062/C1465.java
+聯合倉庫管理員 B   <- p062/C1465.java
+聯合倉庫管理員 D   <- p062/C1465.java
+職業技能   <- p044/C1244.java
+肯特城內城   <- p062/C1451.java
+肯特城地監   <- p062/C1451.java
+肯特城地監 1 樓   <- p062/C1451.java
+肯特城地監 2 樓   <- p062/C1451.java
+肯特城地監 3 樓   <- p062/C1451.java
+肯特城地監 4 樓   <- p062/C1451.java
+肯特城地監移動傳送點   <- p062/C1459.java
+肯特村莊   <- p062/C1451.java
+背包   <- p015/C0882.java
+背包沒有藏寶圖卷軸，跳過幸運商人操作   <- p015/C0882.java
+胡蘿蔔曼波兔   <- p015/C0882.java
+腥血利爪   <- p062/C1470.java
+自動使用道具   <- p044/C1244.java
+自動使用道具列表   <- p044/C1244.java
+自動登入伺服器   <- p044/C1244.java
+自動登入伺服器編號   <- p044/C1244.java
+自動登入角色   <- p044/C1244.java
+自動登入角色名稱   <- p044/C1244.java
+自動解毒   <- p044/C1244.java
+自動解毒類型   <- p044/C1244.java
+自動解石化   <- p044/C1244.java
+自動解石化類型   <- p044/C1244.java
+自己不是隊長，離開隊伍   <- p015/C0882.java
+致命射擊   <- p062/C1439.java
+致命恐慌   <- p062/C1439.java
+致命能量   <- p062/C1439.java
+致命衝擊   <- p062/C1439.java
+與亡者的戰鬥   <- p015/C0882.java
+艾依爾的強化戰鬥卷軸   <- p062/C1467.java
+艾依爾的強化戰鬥卷軸(活動)   <- p062/C1444.java
+艾依爾的龍之珍珠   <- p062/C1467.java
+艾依爾的龍之珍珠(活動)   <- p062/C1444.java
+艾斯倫   <- p062/C1465.java
+艾歐丁城堡   <- p062/C1459.java
+艾歐丁城堡入口   <- p062/C1451.java
+艾比安尼   <- p062/C1465.java
+艾比諾盆地   <- p062/C1444.java
+艾比諾盆地時間補充寶石   <- p062/C1444.java
+艾比諾盆地時間補充寶石 (刻印)   <- p062/C1444.java
+艾比諾盆地時間補充寶石 (活動)   <- p062/C1444.java
+艾比諾盆地時間補充寶石(刻印)   <- p062/C1444.java
+艾比諾盆地時間補充寶石(期間)   <- p062/C1444.java
+艾比諾盆地時間補充寶石(活動)   <- p062/C1444.java
+艾比諾盆地時間補充寶石(特殊副本)   <- p062/C1444.java
+艾比諾盆地時間補充寶石(綁定)   <- p062/C1444.java
+艾比諾盆地（孢子林）   <- p062/C1451.java
+艾比諾盆地（瀑布）   <- p062/C1451.java
+艾比諾盆地（硫磺）   <- p062/C1451.java
+艾比諾覺醒   <- p015/C0882.java
+艾爾倫   <- p062/C1459.java
+艾爾拉   <- p062/C1465.java
+艾爾摩前哨基地   <- p062/C1451.java
+艾爾摩戰場   <- p062/C1451.java
+艾米娜   <- p062/C1465.java
+花果山   <- p062/C1451.java
+花果山移動符咒(期間)   <- p062/C1444.java
+草莓巧克力(仙后座的料理)(活動)   <- p062/C1444.java
+莎莉娜   <- p062/C1465.java
+莫提斯的料理   <- p015/C0882.java
+莫提斯的料理(嘉年華)   <- p062/C1444.java
+莫提斯的料理(攻城戰)   <- p062/C1444.java
+莫提斯的料理(旗幟戰)   <- p062/C1444.java
+莫提斯的料理(活動)   <- p062/C1444.java
+莫提斯的料理(遠征隊)   <- p062/C1444.java
+莫提斯的祝福卷軸   <- p062/C1444.java
+莫提斯的祝福卷軸(嘉年華)   <- p062/C1444.java
+莫提斯的祝福卷軸(攻城戰)   <- p062/C1444.java
+莫提斯的祝福卷軸(旗幟戰)   <- p062/C1444.java
+莫提斯的祝福卷軸(活動)   <- p062/C1444.java
+莫提斯的祝福卷軸(遠征隊)   <- p062/C1444.java
+菜單   <- p015/C0882.java
+萬年雪地   <- p062/C1451.java
+萬年雪地時間補充寶石 (刻印)   <- p062/C1444.java
+萬年雪地時間補充寶石 (活動)   <- p062/C1444.java
+萬年雪地時間補充寶石(刻印)   <- p062/C1444.java
+萬年雪地時間補充寶石(期間)   <- p062/C1444.java
+萬年雪地時間補充寶石(活動)   <- p062/C1444.java
+萬年雪地時間補充寶石(綁定)   <- p062/C1444.java
+葡萄田   <- p062/C1451.java
+葫蘆   <- p015/C0882.java
+蓋亞   <- p062/C1470.java
+藍飛龍   <- p062/C1472.java
+藍鬼怪   <- p062/C1472.java
+藍鰹魚   <- p062/C1444.java
+藏寶圖   <- p015/C0882.java
+藏寶圖卷軸   <- p015/C0882.java
+藏寶圖商人   <- p044/C1244.java
+蘭姆酒(刻印)   <- p062/C1444.java
+蘭姆酒(活動)   <- p062/C1444.java
+蘿絲瑪莉的龍之珍珠   <- p062/C1467.java
+虛空的寺院   <- p062/C1459.java
+虛空的寺院 (傳送門 A)   <- p062/C1451.java
+虛空的寺院 (傳送門 B)   <- p062/C1451.java
+虛空的寺院 (傳送門 C)   <- p062/C1451.java
+虛空的寺院 (傳送門 D)   <- p062/C1451.java
+虛空的寺院 (傳送門 E)   <- p062/C1451.java
+虛空的寺院 (傳送門 F)   <- p062/C1451.java
+虛空的成長秘藥   <- p015/C0882.java
+虛空的聖域   <- p062/C1451.java
+蜘蛛森林   <- p062/C1451.java
+蜥蜴   <- p015/C0882.java
+血晶石 (刻印)   <- p062/C1444.java
+血盟   <- p015/C0882.java
+血盟任務   <- p044/C1244.java
+血盟任務主動怪物優先攻擊   <- p044/C1244.java
+血盟任務全部任務超時   <- p044/C1244.java
+血盟任務全部任務超時時間   <- p044/C1244.java
+血盟任務反擊動作   <- p044/C1244.java
+血盟任務單個任務超時   <- p044/C1244.java
+血盟任務單個任務超時時間   <- p044/C1244.java
+血盟任務幸運任務   <- p044/C1244.java
+血盟任務排除   <- p044/C1244.java
+血盟任務禮貌模式   <- p044/C1244.java
+血盟任務補給   <- p044/C1244.java
+血盟任務逃跑動作   <- p044/C1244.java
+血盟任務進行中   <- p015/C0882.java
+血盟任務重新整理   <- p044/C1244.java
+血盟任務重新整理跨服任務   <- p044/C1244.java
+血盟任務龍之珍珠   <- p044/C1244.java
+血盟反擊黑名單   <- p044/C1244.java
+血盟商店   <- p044/C1244.java
+血盟商店變身卡片箱   <- p044/C1244.java
+血盟商店變身製作硬幣   <- p044/C1244.java
+血盟商店魔法娃娃箱   <- p044/C1244.java
+血盟商店魔法娃娃製作硬幣   <- p044/C1244.java
+血盟捐獻   <- p015/C0882.java
+血盟捐獻時段   <- p044/C1244.java
+血盟捐獻時段分鐘   <- p044/C1244.java
+血盟捐獻時段小時   <- p044/C1244.java
+血盟捐獻次數   <- p044/C1244.java
+血盟捐獻葉子   <- p044/C1244.java
+血盟突襲   <- p044/C1244.java
+血盟突襲不撿物   <- p044/C1244.java
+血盟突襲優先攻擊地龍   <- p044/C1244.java
+血盟突襲優先攻擊水龍   <- p044/C1244.java
+血盟突襲優先攻擊沙蟲   <- p044/C1244.java
+血盟突襲優先攻擊風龍   <- p044/C1244.java
+血盟突襲分鐘   <- p044/C1244.java
+血盟突襲卡點清怪   <- p044/C1244.java
+血盟突襲參與等級   <- p044/C1244.java
+血盟突襲小時   <- p044/C1244.java
+血盟突襲戰   <- p015/C0882.java
+血盟突襲戰鬥卷軸   <- p044/C1244.java
+血盟突襲日期   <- p044/C1244.java
+血盟突襲模式   <- p044/C1244.java
+血盟突襲沿路清怪   <- p044/C1244.java
+血盟突襲沿路清怪等級   <- p044/C1244.java
+血盟突襲等級   <- p044/C1244.java
+血盟突襲補充葉子   <- p044/C1244.java
+血盟突襲補給   <- p044/C1244.java
+血盟突襲補給魔屏卷軸   <- p044/C1244.java
+血盟突襲補給魔屏卷軸數量   <- p044/C1244.java
+血盟突襲鎖定裝備組   <- p044/C1244.java
+血盟突襲鎖定裝備組編號   <- p044/C1244.java
+血盟突襲開門   <- p044/C1244.java
+血盟突襲開門順序   <- p044/C1244.java
+血盟突襲關閉AUTO   <- p044/C1244.java
+血盟突襲附魔強化   <- p044/C1244.java
+血盟突襲附魔強化類型   <- p044/C1244.java
+血盟突襲魔法屏障   <- p044/C1244.java
+血盟突襲魔法屏障類型   <- p044/C1244.java
+血盟突襲龍之珍珠   <- p044/C1244.java
+血盟簽到   <- p044/C1244.java
+血盟黑名單   <- p044/C1244.java
+血盟黑名單包括敵盟   <- p044/C1244.java
+血盟黑名單逃跑   <- p044/C1244.java
+血盟黑名單逃跑人數   <- p044/C1244.java
+血盟黑名單逃跑距離   <- p044/C1244.java
+血盟：   <- p015/C0882.java
+血量不足，回城休息後恢復掛機   <- p015/C0882.java
+血量不足，正在瞬移   <- p015/C0882.java
+血量回城   <- p044/C1244.java
+血量回城切換地圖   <- p044/C1244.java
+血量回城秒數   <- p044/C1244.java
+血量回城血量   <- p044/C1244.java
+血量回城補給   <- p044/C1244.java
+血量守護星   <- p044/C1244.java
+血量守護星技能   <- p044/C1244.java
+血量守護星血量   <- p044/C1244.java
+血量橘水   <- p044/C1244.java
+血量橘水血量   <- p044/C1244.java
+血量白水   <- p044/C1244.java
+血量白水血量   <- p044/C1244.java
+血量紅水   <- p044/C1244.java
+血量紅水血量   <- p044/C1244.java
+衝擊之暈   <- p062/C1470.java
+衝突之地   <- p062/C1451.java
+被    <- p015/C0882.java
+被汙染的妖精森林   <- p062/C1451.java
+被玩家    <- p015/C0882.java
+被遺忘的不死鳥   <- p062/C1472.java
+被遺忘的冰之女王   <- p062/C1472.java
+被遺忘的巴拉卡斯   <- p015/C0882.java
+被雷擊中的枯樹   <- p062/C1451.java
+裂縫中心   <- p062/C1451.java
+裂縫的瞬間移動卷軸(刻印)   <- p015/C0882.java
+補給   <- p015/C0882.java
+補給復原死亡懲罰   <- p044/C1244.java
+補給恢復經驗   <- p044/C1244.java
+補給村莊設定   <- p044/C1244.java
+補給條件負重   <- p044/C1244.java
+補給條件負重數值   <- p044/C1244.java
+補給藥水用完   <- p044/C1244.java
+補給販賣道具   <- p044/C1244.java
+補給道具   <- p044/C1244.java
+補血技能一   <- p044/C1244.java
+補血技能三   <- p044/C1244.java
+補血技能二   <- p044/C1244.java
+補血技能秒數一   <- p044/C1244.java
+補血技能秒數三   <- p044/C1244.java
+補血技能秒數二   <- p044/C1244.java
+補血技能編號一   <- p044/C1244.java
+補血技能編號三   <- p044/C1244.java
+補血技能編號二   <- p044/C1244.java
+補血技能血量一   <- p044/C1244.java
+補血技能血量三   <- p044/C1244.java
+補血技能血量二   <- p044/C1244.java
+補血技能魔量一   <- p044/C1244.java
+補血技能魔量三   <- p044/C1244.java
+補血技能魔量二   <- p044/C1244.java
+裝備   <- p015/C0882.java
+裝備發射物   <- p015/C0882.java
+裝備發射物選項   <- p044/C1244.java
+製作   <- p015/C0882.java
+製作冰宮的秘密地圖   <- p015/C0882.java
+製作冰宮的秘密鑰匙   <- p015/C0882.java
+製作秘笈   <- p015/C0882.java
+製作秘笈保留金幣   <- p044/C1244.java
+製作秘笈保留金幣數量   <- p044/C1244.java
+製作秘笈祝武   <- p044/C1244.java
+製作秘笈祝防   <- p044/C1244.java
+製作秘笈紅武   <- p044/C1244.java
+製作秘笈紅防   <- p044/C1244.java
+製作秘笈道具一   <- p044/C1244.java
+製作秘笈道具三   <- p044/C1244.java
+製作秘笈道具二   <- p044/C1244.java
+製作秘笈道具五   <- p044/C1244.java
+製作秘笈道具列表一   <- p044/C1244.java
+製作秘笈道具列表三   <- p044/C1244.java
+製作秘笈道具列表二   <- p044/C1244.java
+製作秘笈道具列表五   <- p044/C1244.java
+製作秘笈道具列表四   <- p044/C1244.java
+製作秘笈道具四   <- p044/C1244.java
+製作道具    <- p015/C0882.java
+製作道具：   <- p015/C0882.java
+西邊地區傳送師   <- p062/C1459.java
+西部沙漠地帶   <- p062/C1451.java
+要購買票劵嗎?   <- p015/C0882.java
+親衛兵漢森   <- p062/C1459.java
+覺醒:安塔瑞斯   <- p062/C1470.java
+覺醒:巴拉卡斯   <- p062/C1470.java
+覺醒:林德拜爾   <- p062/C1470.java
+覺醒:法利昂   <- p062/C1470.java
+覺醒的粉末   <- p062/C1444.java
+覺醒的粉末(活動)   <- p062/C1444.java
+角色名字變紫   <- p015/C0882.java
+解放的哈爾巴斯   <- p015/C0882.java
+解放的暗黑成長徽章(活動)   <- p062/C1467.java
+解毒劑(刻印)   <- p062/C1444.java
+解毒術   <- p062/C1470.java
+討伐世界首領   <- p015/C0882.java
+討伐杜佩爾奈諾殘黨   <- p062/C1451.java
+記憶之島   <- p062/C1451.java
+記憶之島專用商人   <- p062/C1465.java
+記憶之島成長強化秘藥   <- p062/C1444.java
+記憶之島時間補充寶石   <- p062/C1444.java
+記憶之島時間補充寶石 (刻印)   <- p062/C1444.java
+記憶之島時間補充寶石 (活動)   <- p062/C1444.java
+記憶之島時間補充寶石(刻印)   <- p062/C1444.java
+記憶之島時間補充寶石(期間)   <- p062/C1444.java
+記憶之島時間補充寶石(活動)   <- p062/C1444.java
+記憶之島時間補充寶石(綁定)   <- p062/C1444.java
+記憶之島（1 區）   <- p062/C1451.java
+記憶座標   <- p015/C0882.java
+記憶體不足重啟遊戲   <- p044/C1244.java
+記憶體不足重啟遊戲回城   <- p044/C1244.java
+記憶體不足，自動重啟遊戲   <- p015/C0882.java
+記錄掛機中心   <- p015/C0882.java
+設定   <- com/lineagem/botv3/service/FloatingViewService.java
+設定    <- com/lineagem/botv3/service/FloatingViewService.java
+試煉   <- p015/C0882.java
+試煉之塔   <- p015/C0882.java
+試煉之塔BUFF1   <- p044/C1244.java
+試煉之塔BUFF1樓層   <- p044/C1244.java
+試煉之塔BUFF2   <- p044/C1244.java
+試煉之塔BUFF2樓層   <- p044/C1244.java
+試煉之塔BUFF3   <- p044/C1244.java
+試煉之塔BUFF3樓層   <- p044/C1244.java
+試煉之塔停用回魔技能   <- p044/C1244.java
+試煉之塔刪除藥水   <- p044/C1244.java
+試煉之塔困難   <- p044/C1244.java
+試煉之塔困難BUFF1   <- p044/C1244.java
+試煉之塔困難BUFF1樓層   <- p044/C1244.java
+試煉之塔困難BUFF2   <- p044/C1244.java
+試煉之塔困難BUFF2樓層   <- p044/C1244.java
+試煉之塔困難BUFF3   <- p044/C1244.java
+試煉之塔困難BUFF3樓層   <- p044/C1244.java
+試煉之塔困難停用回魔技能   <- p044/C1244.java
+試煉之塔困難刪除藥水   <- p044/C1244.java
+試煉之塔困難戰鬥卷軸   <- p044/C1244.java
+試煉之塔困難最高樓層   <- p044/C1244.java
+試煉之塔困難等待血量   <- p044/C1244.java
+試煉之塔困難等待魔量   <- p044/C1244.java
+試煉之塔困難葉子   <- p044/C1244.java
+試煉之塔困難葉子數量   <- p044/C1244.java
+試煉之塔困難補給   <- p044/C1244.java
+試煉之塔困難角落   <- p044/C1244.java
+試煉之塔困難速度模式   <- p044/C1244.java
+試煉之塔困難防禦卷軸   <- p044/C1244.java
+試煉之塔困難附魔強化   <- p044/C1244.java
+試煉之塔困難魔屏   <- p044/C1244.java
+試煉之塔困難魔屏類型   <- p044/C1244.java
+試煉之塔困難龍之珍珠   <- p044/C1244.java
+試煉之塔戰鬥卷軸   <- p044/C1244.java
+試煉之塔最高樓層   <- p044/C1244.java
+試煉之塔等待血量   <- p044/C1244.java
+試煉之塔等待魔量   <- p044/C1244.java
+試煉之塔葉子   <- p044/C1244.java
+試煉之塔葉子數量   <- p044/C1244.java
+試煉之塔補給   <- p044/C1244.java
+試煉之塔角落   <- p044/C1244.java
+試煉之塔速度模式   <- p044/C1244.java
+試煉之塔防禦卷軸   <- p044/C1244.java
+試煉之塔附魔強化   <- p044/C1244.java
+試煉之塔魔屏   <- p044/C1244.java
+試煉之塔魔屏類型   <- p044/C1244.java
+試煉之塔龍之珍珠   <- p044/C1244.java
+試煉副本   <- p015/C0882.java
+試煉副本一   <- p044/C1244.java
+試煉副本二   <- p044/C1244.java
+試煉副本箱子   <- p044/C1244.java
+試煉副本購買次數   <- p044/C1244.java
+試煉副本進入彈窗   <- p048/C1301.java
+試煉副本龍之珍珠   <- p044/C1244.java
+試煉森林   <- p062/C1451.java
+試煉箱子   <- p015/C0882.java
+說話之島地監 1 樓   <- p062/C1451.java
+說話之島地監 2 樓   <- p062/C1451.java
+說話之島地監入口   <- p062/C1451.java
+說話之島村莊   <- p062/C1451.java
+請先停止助手再錄製路徑   <- com/lineagem/botv3/service/FloatingViewService.java
+請先打開並授權 Root 權限後再試   <- com/lineagem/botv3/MainActivity.java
+請完成路線錄製後再啟動助手   <- com/lineagem/botv3/service/FloatingViewService.java
+請手動打開製作秘笈   <- p015/C0882.java
+請手動放入材料   <- p015/C0882.java
+請打開儲存權限   <- com/lineagem/botv3/MainActivity.java
+請打開管理通話權限   <- com/lineagem/botv3/MainActivity.java
+請購買傳送回家的卷軸(血盟)(刻印)   <- p015/C0882.java
+請點擊地板移動   <- p138/AsyncTaskC2620.java
+諾丁   <- p062/C1465.java
+諾克斯   <- p062/C1459.java
+警衛科爾森   <- p062/C1459.java
+讀取備份成功   <- com/lineagem/botv3/service/FloatingViewService.java
+變成廢墟的神殿   <- p062/C1451.java
+變身   <- p015/C0882.java
+變身傭兵派遣   <- p044/C1244.java
+變身傭兵派遣列表   <- p044/C1244.java
+變身傭兵派遣道具   <- p044/C1244.java
+變身傭兵派遣道具列表   <- p044/C1244.java
+變身傭兵派遣金幣   <- p044/C1244.java
+變身傭兵派遣金幣數量   <- p044/C1244.java
+變身抽卡   <- p015/C0882.java
+變身抽卡(金幣)1次   <- p062/C1449.java
+變身為    <- p015/C0882.java
+變身製作硬幣   <- p015/C0882.java
+變身製作硬幣箱   <- p062/C1449.java
+象牙塔 4 樓   <- p062/C1451.java
+象牙塔 5 樓   <- p062/C1451.java
+象牙塔 6 樓   <- p062/C1451.java
+象牙塔 7 樓   <- p062/C1451.java
+象牙塔 8 樓   <- p062/C1451.java
+象牙塔4樓   <- p062/C1459.java
+象牙塔7樓   <- p062/C1459.java
+象牙塔入口   <- p062/C1451.java
+貝拉的成長徽章(活動)   <- p062/C1467.java
+貝拉的成長徽章I(活動)   <- p062/C1467.java
+貝拉的成長徽章II(活動)   <- p062/C1467.java
+貝爾克   <- p062/C1465.java
+負重魔力技能   <- p044/C1244.java
+貨幣不足彈窗   <- p015/C0882.java
+販賣商人   <- p015/C0882.java
+貪婪的成長藥水   <- p015/C0882.java
+貪婪的成長藥水(活動)   <- p062/C1444.java
+購買以下道具：
+   <- p015/C0882.java
+購買道具   <- p015/C0882.java
+赤馬釣竿(活動)   <- p062/C1444.java
+起死回生術   <- p062/C1470.java
+超出掛機範圍，回城後重新開始尋路   <- p015/C0882.java
+超出掛機範圍，返回掛機中心   <- p015/C0882.java
+超級聲波   <- p062/C1470.java
+跨國副本   <- p015/C0882.java
+路丁   <- p062/C1465.java
+路徑   <- com/lineagem/botv3/service/FloatingViewService.java
+路徑    <- com/lineagem/botv3/service/FloatingViewService.java
+路徑不存在   <- com/lineagem/botv3/service/FloatingViewService.java
+跳過每日操作   <- p044/C1244.java
+轉到指定道具，停止助手   <- p015/C0882.java
+辛德勒   <- p062/C1465.java
+迎春節放天燈套組(活動)   <- p062/C1444.java
+返回   <- p015/C0882.java
+返回標題畫面   <- p015/C0882.java
+返回遺忘之島   <- p062/C1470.java
+逃生技能   <- p044/C1244.java
+逃生技能冷卻   <- p044/C1244.java
+逃生技能編號   <- p044/C1244.java
+逃生技能血量   <- p044/C1244.java
+通信管道異常，啟動失敗   <- com/lineagem/botv3/service/FloatingViewService.java
+通知服務世界首領   <- p044/C1244.java
+通知服務人物死亡   <- p044/C1244.java
+通知服務代號   <- p044/C1244.java
+通知服務切換角色   <- p044/C1244.java
+通知服務回城補給   <- p044/C1244.java
+通知服務掛機數據   <- p044/C1244.java
+通知服務掛機數據時間   <- p044/C1244.java
+通知服務攻擊   <- p044/C1244.java
+通知服務獲得藍裝   <- p044/C1244.java
+通知服務聖物聖靈收集   <- p044/C1244.java
+通知服務血量不足   <- p044/C1244.java
+通知服務變身傭兵派遣   <- p044/C1244.java
+通知服務開始掛機   <- p044/C1244.java
+通知服務魔法娃娃探險   <- p044/C1244.java
+通知服務黑名單   <- p044/C1244.java
+速度銅像   <- p062/C1459.java
+進入 歐林副本   <- p015/C0882.java
+進入副本   <- p015/C0882.java
+進入副本    <- p015/C0882.java
+進入副本 試煉之塔   <- p015/C0882.java
+進入活動地圖   <- p015/C0882.java
+進入試煉之塔    <- p015/C0882.java
+進入試煉之塔（困難模式）    <- p015/C0882.java
+進階黑名單列表   <- p044/C1244.java
+遇到怪物瞬移黑名單，正在瞬移   <- p015/C0882.java
+遇到怪物黑名單    <- p015/C0882.java
+遇到隱斗黑名單   <- p015/C0882.java
+遊戲卡死，正在重啟遊戲   <- p015/C0882.java
+遊戲更新超時，重啟遊戲   <- p015/C0882.java
+遊戲版本不匹配，請更新後重試   <- com/lineagem/botv3/service/FloatingViewService.java
+遊戲畫面卡死，正在重啟遊戲   <- p015/C0882.java
+遊戲畫面數據已保存到    <- com/lineagem/botv3/service/FloatingViewService.java
+遊戲畫面數據已複製到剪貼簿   <- com/lineagem/botv3/service/FloatingViewService.java
+遊戲維護   <- p044/C1244.java
+遊戲維護中   <- p015/C0882.java
+遊戲維護日期   <- p044/C1244.java
+遊戲維護結束分鐘   <- p044/C1244.java
+遊戲維護結束小時   <- p044/C1244.java
+遊戲維護開始分鐘   <- p044/C1244.java
+遊戲維護開始小時   <- p044/C1244.java
+遊戲網路異常，正在重啟遊戲   <- p015/C0882.java
+道具過濾   <- p044/C1244.java
+道具過濾列表   <- p044/C1244.java
+達利昂的成長徽章(活動)   <- p062/C1467.java
+選擇伺服器   <- p015/C0882.java
+選擇伺服器超時，重啟遊戲   <- p015/C0882.java
+選擇分類    <- p015/C0882.java
+選擇副本    <- p015/C0882.java
+選擇合成材料   <- p015/C0882.java
+選擇角色   <- p015/C0882.java
+選擇角色超時，重啟遊戲   <- p015/C0882.java
+選擇記憶座標    <- p015/C0882.java
+選擇道具    <- p015/C0882.java
+遺忘之傳送回家的卷軸(刻印)   <- p062/C1444.java
+遺忘之島   <- p062/C1442.java
+遺忘之島傳送師   <- p062/C1459.java
+遺忘之島時間補充寶石   <- p062/C1444.java
+遺忘之島時間補充寶石 (刻印)   <- p062/C1444.java
+遺忘之島時間補充寶石 (活動)   <- p062/C1444.java
+遺忘之島時間補充寶石(刻印)   <- p062/C1444.java
+遺忘之島時間補充寶石(期間)   <- p062/C1444.java
+遺忘之島時間補充寶石(活動)   <- p062/C1444.java
+遺忘之島時間補充寶石(綁定)   <- p062/C1444.java
+遺忘之島港口   <- p062/C1451.java
+遺忘之島等待村莊   <- p062/C1451.java
+遺忘之島（北邊區域）   <- p062/C1451.java
+遺忘之島（南邊區域）   <- p062/C1451.java
+遺忘之島（東邊區域）   <- p062/C1451.java
+遺忘之島（西邊區域）   <- p062/C1451.java
+遺棄的村莊   <- p062/C1451.java
+邀請隊員    <- p015/C0882.java
+邪惡神殿   <- p062/C1451.java
+都浣熊   <- p062/C1465.java
+都浣熊的製作秘笈(活動)   <- p062/C1444.java
+重新整理血盟任務    <- p015/C0882.java
+重新開始   <- p048/C1301.java
+重生之心   <- p062/C1470.java
+重生之身   <- p062/C1470.java
+野外掛機反擊動作   <- p044/C1244.java
+野外掛機尋路反擊動作   <- p044/C1244.java
+野外掛機尋路逃跑動作   <- p044/C1244.java
+野外掛機逃跑動作   <- p044/C1244.java
+野蠻的森林地帶   <- p062/C1451.java
+金光高級龍之沙漏(活動)   <- p062/C1444.java
+金光高級龍之沙漏箱(活動)   <- p062/C1444.java
+金光龍之沙漏(活動)   <- p062/C1444.java
+金光龍之沙漏箱(活動)   <- p062/C1444.java
+金字塔地下室（中央）   <- p062/C1451.java
+金字塔地下室（右側）   <- p062/C1451.java
+金字塔地下室（左側）   <- p062/C1451.java
+金幣   <- p062/C1444.java
+金幣不足，停止助手   <- p015/C0882.java
+金楓的唯一魔法卷軸(魔法屏障)(刻印)   <- p062/C1444.java
+釣魚交換   <- p044/C1244.java
+釣魚交換裝備列表   <- p044/C1244.java
+釣魚大賽邀請函   <- p015/C0882.java
+釣魚拉杆   <- p044/C1244.java
+釣魚拉杆大小   <- p044/C1244.java
+釣魚自動拉杆   <- p044/C1244.java
+釣魚自動拉杆大小   <- p044/C1244.java
+銀光古代硬幣(崩壞之島專用)   <- p062/C1444.java
+銀光飛刀(刻印)   <- p062/C1444.java
+銀彈(刻印)   <- p062/C1444.java
+銀箭(刻印)   <- p062/C1444.java
+銀騎士村莊   <- p062/C1451.java
+銀騎士村莊北邊森林   <- p062/C1451.java
+銀騎士村莊南邊森林   <- p062/C1451.java
+銀騎士村莊周圍   <- p062/C1451.java
+銀騎士村莊周圍時間補充寶石(活動)   <- p062/C1444.java
+銀騎士村莊東邊森林   <- p062/C1451.java
+鎖定白天   <- p044/C1244.java
+鎖定稱號   <- p044/C1244.java
+鎖定稱號名稱   <- p044/C1244.java
+鎖定聖物   <- p044/C1244.java
+鎖定聖物類型   <- p044/C1244.java
+鎖定裝備   <- p044/C1244.java
+鎖定裝備列表   <- p044/C1244.java
+鎖定裝備組   <- p044/C1244.java
+鎖定裝備組編號   <- p044/C1244.java
+鎖定變身   <- p044/C1244.java
+鎖定變身類型   <- p044/C1244.java
+鎖定魔法娃娃   <- p044/C1244.java
+鎖定魔法娃娃類型   <- p044/C1244.java
+鎖鏈火焰   <- p062/C1470.java
+鎖鏈襲擊   <- p062/C1470.java
+鎖鏈閃光   <- p062/C1470.java
+鎧甲護持   <- p062/C1467.java
+鏡子森林   <- p062/C1451.java
+鐮刀束縛   <- p062/C1470.java
+閃亮的成長藥水   <- p015/C0882.java
+閃亮的成長藥水(10%)(Season Pass)   <- p062/C1444.java
+閃亮的成長藥水(10%)(活動)   <- p062/C1444.java
+閃耀的對武器施法卷軸箱   <- p062/C1449.java
+閃耀的對盔甲施法卷軸箱   <- p062/C1449.java
+閃電的唯一的防禦強化卷軸(刻印)   <- p062/C1444.java
+閃電石(刻印)   <- p062/C1444.java
+開啟 SELF   <- p015/C0882.java
+開啟傳送點   <- p015/C0882.java
+開啟後將不會執行其他排程   <- p016/C0941.java
+開始   <- p015/C0882.java
+開始更新   <- p048/C1301.java
+開始補給（世界首領）   <- p015/C0882.java
+開始補給（切換地圖）   <- p015/C0882.java
+開始補給（啟動操作）   <- p015/C0882.java
+開始補給（背包已滿）   <- p015/C0882.java
+開始補給（背包超重）   <- p015/C0882.java
+開始補給（血盟任務）   <- p015/C0882.java
+開始補給（血量不足）   <- p015/C0882.java
+開始補給（被玩家攻擊）   <- p015/C0882.java
+開始補給（道具用完）   <- p015/C0882.java
+開始配對   <- p015/C0882.java
+開怪技能   <- p044/C1244.java
+開怪技能名稱   <- p044/C1244.java
+開怪技能魔量   <- p044/C1244.java
+開關技能   <- p044/C1244.java
+開關技能編號   <- p044/C1244.java
+開關技能魔量   <- p044/C1244.java
+關閉    <- p015/C0882.java
+關閉 SELF   <- p015/C0882.java
+防禦強化卷軸   <- p062/C1467.java
+防禦強化卷軸(刻印)   <- p015/C0882.java
+防禦強化卷軸(活動)   <- p062/C1444.java
+防衛   <- p015/C0882.java
+阿修羅   <- p062/C1472.java
+阿頓   <- p062/C1439.java
+阿頓的石像   <- p015/C0882.java
+附近沒有任務怪物，正在瞬移   <- p015/C0882.java
+附魔強化   <- p062/C1467.java
+附魔武器   <- p062/C1467.java
+附魔武器:混亂   <- p062/C1470.java
+附魔武器:混亂Lv1   <- p062/C1470.java
+附魔武器:混亂Lv2   <- p062/C1470.java
+附魔武器:混亂Lv3   <- p062/C1470.java
+附魔武器:狂襲   <- p062/C1470.java
+附魔武器:狂襲Lv1   <- p062/C1470.java
+附魔武器:狂襲Lv2   <- p062/C1470.java
+附魔武器:狂襲Lv3   <- p062/C1470.java
+降低迴避率(ER)   <- p062/C1439.java
+陰森之地   <- p062/C1451.java
+陰森之地時間補充寶石 (刻印)   <- p062/C1444.java
+陰森之地時間補充寶石 (活動)   <- p062/C1444.java
+陰森之地時間補充寶石(刻印)   <- p062/C1444.java
+陰森之地時間補充寶石(期間)   <- p062/C1444.java
+陰森之地時間補充寶石(活動)   <- p062/C1444.java
+陰森之地時間補充寶石(綁定)   <- p062/C1444.java
+隊員主動怪物反擊   <- p044/C1244.java
+隊員只向隊長施放技能   <- p044/C1244.java
+隊員接受組隊   <- p044/C1244.java
+隊員接受組隊隊長名稱   <- p044/C1244.java
+隊員撿物   <- p044/C1244.java
+隊員等待隊長停止掛機   <- p044/C1244.java
+隊員被玩家    <- p015/C0882.java
+隊員跟隨模式   <- p044/C1244.java
+隊長人數不足停止掛機   <- p044/C1244.java
+隊長人數不足停止掛機人數   <- p044/C1244.java
+隊長創建隊伍   <- p044/C1244.java
+隊長創建隊伍道具分配模式   <- p044/C1244.java
+隊長創建隊伍隊員名單   <- p044/C1244.java
+隊長標記集火目標   <- p044/C1244.java
+隱斗黑名單   <- p044/C1244.java
+隱藏技能特效   <- p044/C1244.java
+隱藏的結界森林   <- p062/C1451.java
+隱藏的結界森林入口   <- p062/C1451.java
+隱藏的龍之地   <- p062/C1451.java
+隱藏的龍之地入場券(活動)   <- p062/C1444.java
+隱藏稱號   <- p044/C1244.java
+隱藏粒子特效   <- p044/C1244.java
+隱藏粒子特效數量   <- p044/C1244.java
+隱藏魔法娃娃   <- p044/C1244.java
+雅莉亞   <- p062/C1459.java
+集體聖結界   <- p062/C1470.java
+雜貨商   <- p015/C0882.java
+雜貨商 A   <- p062/C1465.java
+雜貨商 B   <- p062/C1465.java
+雜貨商人   <- p015/C0882.java
+雜貨商人 A   <- p062/C1465.java
+雜貨商人 B   <- p062/C1465.java
+雞   <- p015/C0882.java
+離開掛機地圖，停止掛機   <- p015/C0882.java
+離開當前隊伍   <- p015/C0882.java
+離開隊伍   <- p015/C0882.java
+雨傘鬼   <- p062/C1472.java
+雪壁   <- p062/C1451.java
+雪壁營地   <- p062/C1451.java
+雪花釣竿(活動)   <- p062/C1444.java
+雲端備份   <- p138/AsyncTaskC2628.java
+雲精靈   <- p015/C0882.java
+雲精靈王   <- p015/C0882.java
+雷亞斯   <- p062/C1465.java
+雷德羅   <- p062/C1465.java
+雷神進階技能   <- p044/C1244.java
+雷電一閃   <- p062/C1470.java
+電報通知服務   <- p044/C1244.java
+電報通知服務通知碼   <- p044/C1244.java
+需要幫助的牛郎   <- p015/C0882.java
+露娜   <- p062/C1465.java
+靈魂石(刻印)   <- p062/C1444.java
+青蛇釣竿(活動)   <- p062/C1444.java
+青蛙釣竿(活動)   <- p062/C1444.java
+青龍之地   <- p062/C1451.java
+靜態場   <- p062/C1470.java
+頂級庇護(1階)   <- p062/C1444.java
+頂級庇護(2階)   <- p062/C1444.java
+頂級庇護(3階)   <- p062/C1444.java
+領取   <- p015/C0882.java
+領取任務獎勵   <- p015/C0882.java
+領取信箱道具   <- p015/C0882.java
+領取免費獎勵   <- p015/C0882.java
+領取獎勵   <- p015/C0882.java
+領取經驗值   <- p015/C0882.java
+領取裝備   <- p015/C0882.java
+領取道具   <- p015/C0882.java
+風屬性地區   <- p062/C1459.java
+風木之城地監   <- p062/C1451.java
+風木之城地監移動傳送點   <- p062/C1459.java
+風木村莊   <- p062/C1451.java
+風木荒蕪地   <- p062/C1451.java
+風鼬   <- p062/C1472.java
+風龍的傷痕   <- p062/C1451.java
+風龍的寶箱(刻印)   <- p015/C0882.java
+風龍的聖地   <- p062/C1451.java
+風龍的魔眼   <- p015/C0882.java
+風龍窟   <- p062/C1451.java
+飾品   <- p015/C0882.java
+首領   <- p015/C0882.java
+馬上進入   <- p015/C0882.java
+馬伊貝勒   <- p062/C1465.java
+馬勒帕的強化戰鬥卷軸   <- p062/C1467.java
+馬勒帕的強化戰鬥卷軸(活動)   <- p062/C1444.java
+馬勒帕的龍之珍珠   <- p062/C1467.java
+馬勒帕的龍之珍珠(活動)   <- p062/C1444.java
+馬可的成長秘藥   <- p015/C0882.java
+馬可的特製釣竿   <- p015/C0882.java
+馬夏   <- p062/C1465.java
+馬戲團廣場   <- p062/C1451.java
+馬戲團廣場入場券(活動)   <- p062/C1444.java
+騎士專家技能   <- p044/C1244.java
+驗證異常（   <- com/lineagem/botv3/verification/VerifyResponse.java
+驗證碼   <- com/lineagem/botv3/service/FloatingViewService.java
+體力回復術   <- p062/C1470.java
+體力銅像   <- p062/C1459.java
+高崙守護者   <- p062/C1472.java
+高崙研究所   <- p062/C1442.java
+高崙研究所（南邊區域）   <- p062/C1451.java
+高崙研究所（東邊區域）   <- p062/C1451.java
+高崙研究所（西邊區域）   <- p062/C1451.java
+高特   <- p062/C1465.java
+高級刻印裝備箱 1個   <- p062/C1449.java
+高級原石   <- p015/C0882.java
+高級奧里哈魯根子彈(刻印)   <- p062/C1444.java
+高級奧里哈魯根箭(刻印)   <- p062/C1444.java
+高級布   <- p015/C0882.java
+高級治癒術   <- p062/C1470.java
+高級皮革   <- p015/C0882.java
+高級祝福粉末   <- p062/C1444.java
+高級聖物抽卡(金幣)1次   <- p062/C1449.java
+高級變身卡箱(血盟商店)   <- p062/C1444.java
+高級變身抽卡(金幣)1次   <- p062/C1449.java
+高級變身抽卡包(活動)   <- p062/C1444.java
+高級變身抽卡小包(活動)   <- p062/C1444.java
+高級金屬板   <- p015/C0882.java
+高級魔法娃娃抽卡(金幣)1次   <- p062/C1449.java
+高級魔法娃娃抽卡包(活動)   <- p062/C1444.java
+高級魔法娃娃抽卡小包(活動)   <- p062/C1444.java
+高級魔法娃娃箱(血盟商店)   <- p062/C1444.java
+高級龍之沙漏   <- p062/C1444.java
+高級龍之沙漏箱(活動)   <- p062/C1444.java
+高級龍之鑽石   <- p062/C1444.java
+高級龍之鑽石 (刻印)   <- p062/C1444.java
+高級龍之鑽石 (探險)   <- p062/C1444.java
+高級龍之鑽石(Season Pass)   <- p062/C1444.java
+高級龍之鑽石(SeasonPass)   <- p062/C1444.java
+高級龍之鑽石(刻印)   <- p062/C1444.java
+高級龍之鑽石(活動)   <- p062/C1444.java
+高級龍之鑽石(綁定)   <- p062/C1444.java
+高級龍之鑽石(通行證)   <- p062/C1444.java
+高級龍的沙漏   <- p062/C1444.java
+高級龍的沙漏(活動)   <- p062/C1444.java
+高級龍的沙漏箱(活動)   <- p062/C1444.java
+鬥犬牧場   <- p062/C1451.java
+魂體轉換   <- p062/C1470.java
+魔劍士連續技能   <- p044/C1244.java
+魔力回復藥水   <- p015/C0882.java
+魔力回復藥水(刻印)   <- p062/C1444.java
+魔力奪取   <- p062/C1470.java
+魔力轉換   <- p062/C1470.java
+魔女洞穴   <- p062/C1451.java
+魔族之地   <- p062/C1459.java
+魔族之地入口   <- p062/C1451.java
+魔族之地（慾望洞穴中央入口）   <- p062/C1451.java
+魔族之地（慾望洞穴右邊入口）   <- p062/C1451.java
+魔族之地（慾望洞穴左邊入口）   <- p062/C1451.java
+魔族之地（暗影神殿中央入口）   <- p062/C1451.java
+魔族之地（暗影神殿右邊入口）   <- p062/C1451.java
+魔族之地（暗影神殿左邊入口）   <- p062/C1451.java
+魔族武器製作秘笈碎片   <- p015/C0882.java
+魔法卷軸(強力無所遁形術)(刻印)   <- p062/C1444.java
+魔法卷軸(無所遁形術)(刻印)   <- p062/C1444.java
+魔法卷軸(聖潔之光)(刻印)   <- p062/C1444.java
+魔法卷軸(負重強化)(刻印)   <- p015/C0882.java
+魔法卷軸(鎧甲護持)(刻印)   <- p062/C1444.java
+魔法卷軸(附魔強化)(刻印)   <- p015/C0882.java
+魔法卷軸(附魔武器)(刻印)   <- p062/C1444.java
+魔法卷軸(魔法屏障)(刻印)   <- p015/C0882.java
+魔法卷軸商人   <- p062/C1465.java
+魔法卷軸商人 A   <- p062/C1465.java
+魔法卷軸商人 B   <- p062/C1465.java
+魔法大師   <- p062/C1470.java
+魔法娃娃   <- p015/C0882.java
+魔法娃娃召喚卷軸(刻印)   <- p015/C0882.java
+魔法娃娃抽卡   <- p015/C0882.java
+魔法娃娃抽卡(金幣)1次   <- p062/C1449.java
+魔法娃娃探險   <- p044/C1244.java
+魔法娃娃探險列表   <- p044/C1244.java
+魔法娃娃探險道具   <- p044/C1244.java
+魔法娃娃探險道具列表   <- p044/C1244.java
+魔法娃娃探險金幣   <- p044/C1244.java
+魔法娃娃探險金幣數量   <- p044/C1244.java
+魔法娃娃製作硬幣   <- p015/C0882.java
+魔法娃娃製作硬幣箱   <- p062/C1449.java
+魔法寶石(刻印)   <- p062/C1444.java
+魔法屏障   <- p015/C0882.java
+魔法師的研究室   <- p062/C1451.java
+魔獸軍王的方塊   <- p062/C1459.java
+魔量不足，回城休息後恢復掛機   <- p015/C0882.java
+魔量回城   <- p044/C1244.java
+魔量回城秒數   <- p044/C1244.java
+魔量回城魔量   <- p044/C1244.java
+魔量慎水   <- p044/C1244.java
+魔量慎水魔量   <- p044/C1244.java
+魔量藍水   <- p044/C1244.java
+魔量藍水魔量   <- p044/C1244.java
+魯特   <- p062/C1459.java
+鰹魚   <- p062/C1444.java
+麥田   <- p062/C1451.java
+黃昏山脈   <- p062/C1451.java
+黃金騎士   <- p062/C1472.java
+黑兔之森   <- p062/C1451.java
+黑名單靠近   <- p015/C0882.java
+黑暗之矛   <- p062/C1439.java
+黑暗修煉地監 1 樓   <- p062/C1451.java
+黑暗修煉地監 2 樓   <- p062/C1451.java
+黑暗修煉地監 3 樓   <- p062/C1451.java
+黑暗修煉地監 4 樓   <- p062/C1451.java
+黑暗地獄之門   <- p062/C1439.java
+黑暗末日   <- p062/C1439.java
+黑暗森林內部   <- p062/C1451.java
+黑暗浪潮   <- p062/C1470.java
+黑暗的伊弗利特   <- p062/C1472.java
+黑暗的修練地監入口   <- p062/C1451.java
+黑暗落雷   <- p062/C1470.java
+黑騎士團港口   <- p062/C1451.java
+黑騎士團野營區   <- p062/C1451.java
+黑騎士戰鬥基地   <- p062/C1451.java
+黑騎士秘密基地   <- p062/C1451.java
+黑魔法結晶體 (刻印)   <- p062/C1444.java
+黑鱸   <- p062/C1444.java
+龍之丘   <- p062/C1459.java
+龍之力   <- p062/C1470.java
+龍之守護   <- p015/C0882.java
+龍之守護不補充葉子   <- p044/C1244.java
+龍之水晶選擇箱   <- p062/C1449.java
+龍之沙漏   <- p062/C1444.java
+龍之沙漏箱(活動)   <- p062/C1444.java
+龍之珍珠   <- p015/C0882.java
+龍之珍珠 (世界首領)   <- p062/C1444.java
+龍之珍珠(嘉年華)   <- p062/C1444.java
+龍之珍珠(活動)   <- p062/C1444.java
+龍之珍珠(綁定)   <- p015/C0882.java
+龍之珍珠(血盟商店)   <- p062/C1444.java
+龍之珍珠(血盟突襲)   <- p062/C1444.java
+龍之紅寶石   <- p062/C1444.java
+龍之紅寶石 (探險)   <- p062/C1444.java
+龍之紅寶石 (活動)   <- p062/C1444.java
+龍之紅寶石(刻印)   <- p062/C1444.java
+龍之紅寶石(活動)   <- p062/C1444.java
+龍之紅寶石(綁定)   <- p062/C1444.java
+龍之聖水   <- p044/C1244.java
+龍之聖水 (活動)   <- p062/C1444.java
+龍之聖水(Season Pass)   <- p062/C1444.java
+龍之聖水(Season Pass)(刻印)   <- p062/C1444.java
+龍之聖水(SeasonPass)   <- p062/C1444.java
+龍之聖水(刻印)   <- p062/C1444.java
+龍之聖水(商店)   <- p062/C1444.java
+龍之聖水(活動)   <- p062/C1444.java
+龍之聖水(綁定)   <- p062/C1444.java
+龍之聖水(通行證)   <- p062/C1444.java
+龍之聖水(點名活動)   <- p062/C1444.java
+龍之藍寶石   <- p062/C1444.java
+龍之藍寶石 (探險)   <- p062/C1444.java
+龍之藍寶石 (活動)   <- p062/C1444.java
+龍之藍寶石(刻印)   <- p062/C1444.java
+龍之藍寶石(活動)   <- p062/C1444.java
+龍之藍寶石(綁定)   <- p062/C1444.java
+龍之谷三岔路   <- p062/C1451.java
+龍之谷地監 1 樓   <- p062/C1451.java
+龍之谷地監 2 樓   <- p062/C1451.java
+龍之谷地監 3 樓   <- p062/C1451.java
+龍之谷地監 4 樓   <- p062/C1451.java
+龍之谷地監 5 樓   <- p062/C1451.java
+龍之谷地監 6 樓   <- p062/C1451.java
+龍之谷地監 7 樓   <- p062/C1451.java
+龍之谷地監中央入口   <- p062/C1451.java
+龍之谷地監北邊入口   <- p062/C1451.java
+龍之谷地監東邊入口   <- p062/C1451.java
+龍之谷地監西邊入口   <- p062/C1451.java
+龍之鑽石   <- p062/C1444.java
+龍之鑽石 (刻印)   <- p062/C1444.java
+龍之鑽石 (探險)   <- p062/C1444.java
+龍之鑽石 (活動)   <- p062/C1444.java
+龍之鑽石(Season Pass)   <- p062/C1444.java
+龍之鑽石(刻印)   <- p015/C0882.java
+龍之鑽石(商店)   <- p062/C1444.java
+龍之鑽石(嘉年華)   <- p062/C1444.java
+龍之鑽石(探險)   <- p062/C1444.java
+龍之鑽石(活動)   <- p062/C1444.java
+龍之鑽石(簽到)   <- p062/C1444.java
+龍之鑽石(綁定)   <- p062/C1444.java
+龍之鑽石(製作)   <- p062/C1444.java
+龍之龍玉   <- p044/C1244.java
+龍之龍玉 (護照)   <- p062/C1444.java
+龍之龍玉(10日)   <- p062/C1444.java
+龍之龍玉(10日)(活動)   <- p062/C1444.java
+龍之龍玉(15日)   <- p062/C1444.java
+龍之龍玉(15日)(活動)   <- p062/C1444.java
+龍之龍玉(1日)   <- p062/C1444.java
+龍之龍玉(5日)   <- p062/C1444.java
+龍之龍玉(期間)   <- p062/C1444.java
+龍之龍玉(活動)   <- p062/C1444.java
+龍之龍玉(護照)   <- p062/C1444.java
+龍之龍玉(金幣)(活動)   <- p062/C1444.java
+龍大師的強化戰鬥卷軸   <- p062/C1467.java
+龍大師的強化戰鬥卷軸(活動)   <- p062/C1444.java
+龍大師的龍之珍珠   <- p062/C1467.java
+龍大師的龍之珍珠(活動)   <- p062/C1444.java
+龍的沙漏   <- p062/C1444.java
+龍的沙漏(活動)   <- p062/C1444.java
+龍的沙漏箱(活動)   <- p062/C1444.java
+龍的沙漏選擇箱(活動)   <- p062/C1444.java
+龍鬥士連續技能   <- p044/C1244.java
+龍鬥士龍之精通   <- p044/C1244.java
+龍鬥士龍之精通類型   <- p044/C1244.java
+（   <- p015/C0882.java
+（無血盟），   <- p015/C0882.java
+（血盟：   <- p015/C0882.java
+（路徑    <- p016/C0941.java
+）   <- com/lineagem/botv3/verification/VerifyResponse.java
+）攻擊，   <- p015/C0882.java
+）攻擊，回城休息後恢復掛機   <- p015/C0882.java
+）攻擊，回城切換掛機地圖   <- p015/C0882.java
+）攻擊，正在反擊   <- p015/C0882.java
+）攻擊，正在瞬移   <- p015/C0882.java
+），   <- p015/C0882.java
+，回城休息後恢復掛機   <- p015/C0882.java
+，回城切換掛機地圖   <- p015/C0882.java
+，暫停血盟任務 30 分鐘   <- p015/C0882.java
+，正在瞬移   <- p015/C0882.java
+：   <- p015/C0882.java
+：49.9%
+   <- p015/C0882.java
+：82.9%
+   <- p015/C0882.java

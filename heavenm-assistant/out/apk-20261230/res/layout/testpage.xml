@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/OpenUIButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="開啟UI Log" />
+            <Button android:id="@id/CloseUIButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="關閉UI Log" />
+            <Button android:id="@id/DumpSOButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dump Game So" />
+        </LinearLayout>
+        <com.framework.starlib.control.EditTextEx android:id="@id/TreeStr" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip" android:minWidth="500.0sp" android:hint="UI Tree Str" app:defaultText="" app:uniqueKey="TreeStr" style="?android:editTextStyle" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/GetChildUI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="Get Child UI" />
+            <Button android:id="@id/GetChildAllUI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="Get All Child UI" />
+            <Button android:id="@id/ClearUITreeTxt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清除Txt" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/TestReadBagItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="讀取背包" />
+            <Button android:id="@id/GetAllTextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="獲取全部有字串" />
+            <Button android:id="@id/CopyContentButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="複製Content" />
+        </LinearLayout>
+        <com.framework.starlib.control.CheckBoxEx android:id="@id/測試功能" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="測試功能" app:defaultValue="false" app:uniqueKey="測試功能" style="?android:checkboxStyle" />
+        <com.framework.starlib.control.CheckBoxEx android:id="@id/调试模式" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="調試模式" app:defaultValue="false" app:uniqueKey="调试模式" style="?android:checkboxStyle" />
+        <com.framework.starlib.control.EditTextEx android:id="@id/SendPluginStr" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip" android:minWidth="500.0sp" android:hint="Send Plugin Message" app:defaultText="" app:uniqueKey="SendPluginStr" style="?android:editTextStyle" />
+        <Button android:id="@id/SendPluginMessageButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:text="發送" />
+        <com.framework.starlib.control.EditTextEx android:id="@id/RecvPluginStr" android:background="@drawable/shape2_bg" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_margin="5.0dip" android:minWidth="500.0sp" android:hint="" app:defaultText="" app:uniqueKey="RecvPluginStr" style="?android:editTextStyle" />
+    </LinearLayout>
+</ScrollView>

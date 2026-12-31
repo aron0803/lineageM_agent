@@ -1,0 +1,19 @@
+package p018;
+
+/* JADX INFO: renamed from: ఓ.ᡋ, reason: contains not printable characters */
+/* JADX INFO: loaded from: classes.dex */
+public class C0988 {
+    /* JADX INFO: renamed from: Ⲩ, reason: contains not printable characters */
+    public static void m4907(android.animation.AnimatorSet animatorSet, java.util.List<android.animation.Animator> list) {
+        int size = list.size();
+        long jMax = 0;
+        for (int i = 0; i < size; i++) {
+            android.animation.Animator animator = list.get(i);
+            jMax = java.lang.Math.max(jMax, animator.getStartDelay() + animator.getDuration());
+        }
+        android.animation.ValueAnimator valueAnimatorOfInt = android.animation.ValueAnimator.ofInt(0, 0);
+        valueAnimatorOfInt.setDuration(jMax);
+        list.add(0, valueAnimatorOfInt);
+        animatorSet.playTogether(list);
+    }
+}
